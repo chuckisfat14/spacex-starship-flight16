@@ -1,0 +1,490 @@
+{
+  "asset": "Tower 2 cinematic impact kit",
+  "scope": "Offline geometry, Luau playback in a math harness, Blender evaluation, and FBX imports. The main Roblox place has separate integration tests.",
+  "detection": {
+    "shipSphereSamples": 207,
+    "boosterSphereSamples": 272,
+    "orientedMemberBoxes": 1405,
+    "byType": {
+      "foundation": 34,
+      "apron": 100,
+      "portal": 61,
+      "upright": 120,
+      "track": 132,
+      "deck": 184,
+      "brace": 176,
+      "roof": 86,
+      "walkway": 18,
+      "carriage": 93,
+      "crown": 9,
+      "suspension": 10,
+      "bearing": 6,
+      "arm": 156,
+      "rail": 24,
+      "drive": 4,
+      "mount": 16,
+      "umbilical": 107,
+      "conduit": 69
+    },
+    "minimumSpeedMps": 0.65,
+    "collapseSpeedMps": 40,
+    "closedLaunchInterfacesIgnoredUntilSeconds": 1.55
+  },
+  "exportComparison": {
+    "DF": {
+      "originalVertexSamples": 967236,
+      "within0.04Stud": 967177,
+      "worstDistanceStuds": 0.150783,
+      "method": "Nearest vertex in replacement meshes at the same launch pose. Splits and re-capped line ends can differ locally."
+    },
+    "EF": {
+      "originalVertexSamples": 132978,
+      "within0.04Stud": 132909,
+      "worstDistanceStuds": 0.150782,
+      "method": "Nearest vertex in replacement meshes at the same launch pose. Splits and re-capped line ends can differ locally."
+    }
+  },
+  "fbx": {
+    "Tower2_Sections_L0": {
+      "meshes": 290,
+      "materials": 1,
+      "maps": [
+        "MZ2_Surface_BaseColor.png",
+        "MZ2_Surface_Normal.png",
+        "MZ2_Surface_Roughness.png",
+        "MZ2_Surface_Metallic.png"
+      ],
+      "maximumDimensionsErrorStuds": 1.571093747543273e-05,
+      "triangles": 651536,
+      "peakMeshTriangles": 8444,
+      "nativeImport": {
+        "meshes": 290,
+        "triangles": 651536,
+        "peakMeshTriangles": 8444,
+        "positionErrorStuds": 3.087988278593912e-05,
+        "sizeErrorStuds": 3.070898437584901e-05,
+        "maxBasisError": 3.5762786865234375e-07,
+        "heightStuds": 512.0500515699387
+      },
+      "pythonImport": {
+        "meshes": 290,
+        "triangles": 651536,
+        "peakMeshTriangles": 8444,
+        "positionErrorStuds": 3.087988278593912e-05,
+        "sizeErrorStuds": 3.070898437584901e-05,
+        "maxBasisError": 3.5762786865234375e-07,
+        "heightStuds": 512.0500515699387
+      }
+    },
+    "Tower2_Fragments_L0": {
+      "meshes": 20,
+      "materials": 1,
+      "maps": [
+        "MZ2_Surface_BaseColor.png",
+        "MZ2_Surface_Normal.png",
+        "MZ2_Surface_Roughness.png",
+        "MZ2_Surface_Metallic.png"
+      ],
+      "maximumDimensionsErrorStuds": 6.9561004600871e-07,
+      "triangles": 2180,
+      "peakMeshTriangles": 192,
+      "nativeImport": {
+        "meshes": 20,
+        "triangles": 2180,
+        "peakMeshTriangles": 192,
+        "positionErrorStuds": 1.0490417476916036e-06,
+        "sizeErrorStuds": 1.5126953121225029e-06,
+        "maxBasisError": 0.0,
+        "heightStuds": 2.091249942779541
+      },
+      "pythonImport": {
+        "meshes": 20,
+        "triangles": 2180,
+        "peakMeshTriangles": 192,
+        "positionErrorStuds": 1.0490417476916036e-06,
+        "sizeErrorStuds": 1.5126953121225029e-06,
+        "maxBasisError": 0.0,
+        "heightStuds": 2.091249942779541
+      }
+    },
+    "Tower2_Sections_L1": {
+      "meshes": 290,
+      "materials": 1,
+      "maps": [
+        "MZ2_Surface_BaseColor.png",
+        "MZ2_Surface_Normal.png",
+        "MZ2_Surface_Roughness.png",
+        "MZ2_Surface_Metallic.png"
+      ],
+      "maximumDimensionsErrorStuds": 1.8602630614594773e-05,
+      "triangles": 102148,
+      "peakMeshTriangles": 1766,
+      "nativeImport": {
+        "meshes": 290,
+        "triangles": 102148,
+        "peakMeshTriangles": 1766,
+        "positionErrorStuds": 3.087988278593912e-05,
+        "sizeErrorStuds": 3.061328125042451e-05,
+        "maxBasisError": 3.5762786865234375e-07,
+        "heightStuds": 512.0500515699387
+      },
+      "pythonImport": {
+        "meshes": 290,
+        "triangles": 102148,
+        "peakMeshTriangles": 1766,
+        "positionErrorStuds": 3.087988278593912e-05,
+        "sizeErrorStuds": 3.061328125042451e-05,
+        "maxBasisError": 3.5762786865234375e-07,
+        "heightStuds": 512.0500515699387
+      }
+    },
+    "Tower2_Fragments_L1": {
+      "meshes": 20,
+      "materials": 1,
+      "maps": [
+        "MZ2_Surface_BaseColor.png",
+        "MZ2_Surface_Normal.png",
+        "MZ2_Surface_Roughness.png",
+        "MZ2_Surface_Metallic.png"
+      ],
+      "maximumDimensionsErrorStuds": 6.9561004600871e-07,
+      "triangles": 1488,
+      "peakMeshTriangles": 128,
+      "nativeImport": {
+        "meshes": 20,
+        "triangles": 1488,
+        "peakMeshTriangles": 128,
+        "positionErrorStuds": 1.0490417476916036e-06,
+        "sizeErrorStuds": 1.5126953121225029e-06,
+        "maxBasisError": 0.0,
+        "heightStuds": 2.091249942779541
+      },
+      "pythonImport": {
+        "meshes": 20,
+        "triangles": 1488,
+        "peakMeshTriangles": 128,
+        "positionErrorStuds": 1.0490417476916036e-06,
+        "sizeErrorStuds": 1.5126953121225029e-06,
+        "maxBasisError": 0.0,
+        "heightStuds": 2.091249942779541
+      }
+    }
+  },
+  "blender": {
+    "blenderVersion": "5.3.0",
+    "scenes": 6,
+    "packedMaps": 4,
+    "studies": [
+      {
+        "scene": "01   Ship strike",
+        "frameCount": 265,
+        "impactFrame": 25,
+        "stage": "S43",
+        "section": "Mast22_2",
+        "speedMps": 206.47124464574924,
+        "released": 289,
+        "fragments": 244,
+        "fixedEdges": 0,
+        "checkedPoses": 132312,
+        "maxComponentError": 6.539481034906203e-06,
+        "secondsToRest": 8.348298490403273,
+        "cameraCount": 1
+      },
+      {
+        "scene": "02   Booster strike",
+        "frameCount": 265,
+        "impactFrame": 25,
+        "stage": "B23",
+        "section": "ArmL1Top",
+        "speedMps": 165.51591578036005,
+        "released": 289,
+        "fragments": 244,
+        "fixedEdges": 0,
+        "checkedPoses": 133085,
+        "maxComponentError": 6.539481034906203e-06,
+        "secondsToRest": 8.668644138881803,
+        "cameraCount": 1
+      },
+      {
+        "scene": "03   Ship scrape",
+        "frameCount": 217,
+        "impactFrame": 25,
+        "stage": "S43",
+        "section": "Mast08_0",
+        "speedMps": 7.0002178081683955,
+        "released": 1,
+        "fragments": 25,
+        "fixedEdges": 17,
+        "checkedPoses": 8322,
+        "maxComponentError": 1.6348702587265507e-06,
+        "secondsToRest": 5.10251780584494,
+        "cameraCount": 2
+      },
+      {
+        "scene": "04   Booster scrape",
+        "frameCount": 217,
+        "impactFrame": 25,
+        "stage": "B23",
+        "section": "Mast09_0",
+        "speedMps": 7.002858707969805,
+        "released": 1,
+        "fragments": 25,
+        "fixedEdges": 18,
+        "checkedPoses": 8521,
+        "maxComponentError": 1.6348702587265507e-06,
+        "secondsToRest": 5.637728102655501,
+        "cameraCount": 2
+      }
+    ],
+    "totalChecks": 282240
+  },
+  "luau": {
+    "testMethod": "Official Luau CLI with simulated Vector3, CFrame, Instance, RunService and Workspace methods. Uses the production contact and motion modules.",
+    "ratesFps": [
+      15,
+      30,
+      60
+    ],
+    "forwardReverseSeekReplayReset": "pass",
+    "normalLaunchUntriggeredBothLODs": true,
+    "sequentialEvents": [
+      "two local hits",
+      "local followed by full collapse"
+    ],
+    "additionalCastsPerStage": 15,
+    "additionalCastsCover": [
+      "2000-stud single-frame sweep",
+      "mixed crossing speeds",
+      "threshold bounds",
+      "unarmed subthreshold touch",
+      "both arms",
+      "footing",
+      "roof",
+      "service arm",
+      "open corridor",
+      "miss above and beside",
+      "pure rotation"
+    ],
+    "standaloneDemoCases": 8,
+    "stockLibraryAndCellTests": "pass",
+    "modeTests": [
+      {
+        "lod": 0,
+        "mode": 2,
+        "timeSeconds": 26.79865,
+        "speedMps": 7.0,
+        "released": 1,
+        "chips": 25,
+        "disabledOriginalProxies": 1,
+        "settledPileEnvelopes": 1,
+        "settledAtSeconds": 31.901
+      },
+      {
+        "lod": 0,
+        "mode": 3,
+        "timeSeconds": 26.27056,
+        "speedMps": 7.0,
+        "released": 1,
+        "chips": 25,
+        "disabledOriginalProxies": 1,
+        "settledPileEnvelopes": 1,
+        "settledAtSeconds": 31.908
+      },
+      {
+        "lod": 0,
+        "mode": 4,
+        "timeSeconds": 54.54074,
+        "speedMps": 206.47,
+        "released": 289,
+        "chips": 244,
+        "disabledOriginalProxies": 33,
+        "settledPileEnvelopes": 83,
+        "settledAtSeconds": 62.889
+      },
+      {
+        "lod": 0,
+        "mode": 5,
+        "timeSeconds": 43.96698,
+        "speedMps": 165.52,
+        "released": 289,
+        "chips": 244,
+        "disabledOriginalProxies": 33,
+        "settledPileEnvelopes": 69,
+        "settledAtSeconds": 52.636
+      },
+      {
+        "lod": 1,
+        "mode": 2,
+        "timeSeconds": 26.79865,
+        "speedMps": 7.0,
+        "released": 1,
+        "chips": 25,
+        "disabledOriginalProxies": 1,
+        "settledPileEnvelopes": 1,
+        "settledAtSeconds": 31.901
+      },
+      {
+        "lod": 1,
+        "mode": 3,
+        "timeSeconds": 26.27056,
+        "speedMps": 7.0,
+        "released": 1,
+        "chips": 25,
+        "disabledOriginalProxies": 1,
+        "settledPileEnvelopes": 1,
+        "settledAtSeconds": 31.908
+      },
+      {
+        "lod": 1,
+        "mode": 4,
+        "timeSeconds": 54.54074,
+        "speedMps": 206.47,
+        "released": 289,
+        "chips": 244,
+        "disabledOriginalProxies": 33,
+        "settledPileEnvelopes": 82,
+        "settledAtSeconds": 62.647
+      },
+      {
+        "lod": 1,
+        "mode": 5,
+        "timeSeconds": 43.96698,
+        "speedMps": 165.52,
+        "released": 289,
+        "chips": 244,
+        "disabledOriginalProxies": 33,
+        "settledPileEnvelopes": 68,
+        "settledAtSeconds": 52.37
+      }
+    ]
+  },
+  "restingGeometry": {
+    "level": "L0",
+    "method": "Full mesh vertex support against the terrain model and sampled neighboring surfaces for both bundled high-speed paths. Intersections are permitted for the cinematic stack. This is a geometric proximity check, not a rigid-body simulation.",
+    "cases": [
+      {
+        "mode": 4,
+        "secondsFromHit": 8.7,
+        "maximumShardGradeDeviationStuds": 0.000215,
+        "maximumGapToTerrainOrNeighborStuds": 0.952141,
+        "maximumStructuralTerrainOverlapStuds": 5.379354,
+        "terrainOverlapAbove0.25Stud": 6
+      },
+      {
+        "mode": 5,
+        "secondsFromHit": 8.7,
+        "maximumShardGradeDeviationStuds": 0.000145,
+        "maximumGapToTerrainOrNeighborStuds": 0.588911,
+        "maximumStructuralTerrainOverlapStuds": 2.85315,
+        "terrainOverlapAbove0.25Stud": 12
+      }
+    ]
+  },
+  "files": [
+    {
+      "file": "FBX/Tower2_Fragments_L0.fbx",
+      "bytes": 191404,
+      "sha256": "9ca3e38b402aa746e758f3e8855eef23c7790b7dc3afca593019f9cfab8205f7"
+    },
+    {
+      "file": "FBX/Tower2_Fragments_L1.fbx",
+      "bytes": 158844,
+      "sha256": "171ede83032e8e0574267e552d1d388259dc1c7f7bc1ef7828ee2900a8d5a857"
+    },
+    {
+      "file": "FBX/Tower2_Sections_L0.fbx",
+      "bytes": 33399900,
+      "sha256": "b64a534ff1f887979a152c4207769bc97b3f6d7bd66499948b4d521ed4b2ebba"
+    },
+    {
+      "file": "FBX/Tower2_Sections_L1.fbx",
+      "bytes": 6129004,
+      "sha256": "000a74a006324a58cb47c07788be5d8c0464a7b918c8d6fc9a77ad18ad0ed72e"
+    },
+    {
+      "file": "Guide.md",
+      "bytes": 8167,
+      "sha256": "c308dab154bb0149b17cdf50053861369b0f91423180ddf6e3f6eb0bac05f22f"
+    },
+    {
+      "file": "Previews/BoosterScrape_179.png",
+      "bytes": 2360938,
+      "sha256": "b5d3a8daf31962a3fe631155a09edfaf87fe14342c48af667e0430adb4900377"
+    },
+    {
+      "file": "Previews/BoosterStrike_057.png",
+      "bytes": 2164399,
+      "sha256": "195363cbefa94d749e7b1aa8cec71d8298d972ebc7c4c2f2af898509362b80b8"
+    },
+    {
+      "file": "Previews/FragmentKit_001.png",
+      "bytes": 1531862,
+      "sha256": "5d10b64a4943567bac29976524403979e75ac4026e8a5bc37ac82c38398fa55f"
+    },
+    {
+      "file": "Previews/ShipScrape_052.png",
+      "bytes": 2489951,
+      "sha256": "d38835bb22308885fc2b74db9a56c301819391ec31d56f6b3c9309b2ef8caee8"
+    },
+    {
+      "file": "Previews/ShipStrike_001.png",
+      "bytes": 2011788,
+      "sha256": "23c5479e9f478422ceea75da05228f588b540647db50065067e62a9da20f376f"
+    },
+    {
+      "file": "Previews/ShipStrike_096.png",
+      "bytes": 2263939,
+      "sha256": "3df7da87f24870532da97daaef7e6250920c3d3524ae47821dc7f5278fc29463"
+    },
+    {
+      "file": "Previews/ShipStrike_238.png",
+      "bytes": 2185140,
+      "sha256": "6b5322e6286db55e69e859579d6b1490d05d254358001c591a336ea2f16e6cdb"
+    },
+    {
+      "file": "Roblox/Flight.luau",
+      "bytes": 7742,
+      "sha256": "7aab376db493781316f30dd0b23d7ea470a2898302199f73a3e4e0d02c4590b0"
+    },
+    {
+      "file": "Roblox/MechazillaController.luau",
+      "bytes": 51178,
+      "sha256": "54b10f24fc682804d41e2eff9d4b0fa633d7ecdf471a44817b338f0aa6c6002e"
+    },
+    {
+      "file": "Roblox/TowerDamage.luau",
+      "bytes": 37860,
+      "sha256": "b91ed95c0fdad60e48d6afd2a641ac959f70689ef8370ed7988adf5880035c90"
+    },
+    {
+      "file": "Roblox/TowerDemo.client.luau",
+      "bytes": 2185,
+      "sha256": "661b8d6c3da70784955d3a3a1c956f368d5bc26d35b3cff700095ec5e6acc90a"
+    },
+    {
+      "file": "Roblox/TowerMap.luau",
+      "bytes": 187288,
+      "sha256": "3524c1a1a34e1fde7a933d78f1af705801488520e95abaace1fac0112e51d808"
+    },
+    {
+      "file": "Roblox/TowerStock.luau",
+      "bytes": 45139,
+      "sha256": "fe84e9e00b621022e6ba99f2cc0e28827139b3367885f459e50912c9b0bd5402"
+    },
+    {
+      "file": "Sections.json",
+      "bytes": 641369,
+      "sha256": "3e1f8460ca43912f4ab48e0ed72339f8a61a106ff80be4b00720983a0b80b34c"
+    },
+    {
+      "file": "Timing.json",
+      "bytes": 73476,
+      "sha256": "27de171c83d717c1d33fbe4abea0a1a2c284cece66b25502f87d12c22f0c7316"
+    },
+    {
+      "file": "Tower2_Damage.blend",
+      "bytes": 74936453,
+      "sha256": "af06d06f54e7416cad917339ab452bd7ebeec47897dae56bfb8f59f0d94d2d22"
+    }
+  ]
+}

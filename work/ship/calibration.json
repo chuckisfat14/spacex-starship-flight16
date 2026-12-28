@@ -1,0 +1,71 @@
+{
+  "height": 52.1,
+  "diameter": 9.0,
+  "studs_per_metre": 3.5,
+  "barrel_top": 38.43,
+  "estimated_profile_radius": 24.85203457446809,
+  "crown_radius": 0.74,
+  "nose_stations": [
+    38.43,
+    40.15,
+    41.95,
+    43.8,
+    45.65,
+    47.52,
+    49.32,
+    50.71,
+    52.1
+  ],
+  "catch_x": [
+    -4.82,
+    4.82
+  ],
+  "catch_z": 38.55,
+  "qd": [
+    0,
+    4.7,
+    4.1
+  ],
+  "forward": [
+    [
+      4.405,
+      42.13
+    ],
+    [
+      7.13,
+      41.39
+    ],
+    [
+      7.13,
+      43.48
+    ],
+    [
+      2.703640000000001,
+      48.25
+    ]
+  ],
+  "aft": [
+    [
+      5.015,
+      0.045
+    ],
+    [
+      8.27,
+      0.045
+    ],
+    [
+      8.27,
+      7.25
+    ],
+    [
+      5.015,
+      12.63
+    ]
+  ],
+  "fit_meshes": 5,
+  "hinge_min_clearance_m": 0.10592320234310248,
+  "material": "Temporary swatches",
+  "datums": 5,
+  "scale": "metres",
+  "watertight": true
+}

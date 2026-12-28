@@ -1,0 +1,26 @@
+{
+  "objects": 36,
+  "vertices": 60236,
+  "triangles": 105484,
+  "assetChecks": {
+    "usedImages": 4,
+    "packed": 4,
+    "missing": [],
+    "libraries": []
+  },
+  "materials": [
+    "Pad2"
+  ],
+  "maps": "2048 x 2048 PNG",
+  "uniqueMeshes": 36,
+  "fbxReload": true,
+  "maxComponentTriangles": 13216,
+  "maxPivotErrorStuds": 0,
+  "collisionTest": {
+    "lowerBoosterMeshes": 62,
+    "stationaryMountMeshes": 14,
+    "movingMountMeshes": 22,
+    "motionSamples": 32,
+    "intersections": 0
+  }
+}

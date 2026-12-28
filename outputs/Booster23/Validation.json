@@ -1,0 +1,2249 @@
+{
+  "asset": "Flight 16 • Super Heavy Booster 23",
+  "summary": {
+    "result": "PASS",
+    "blender_version": "5.3.0",
+    "packed_projects": 2,
+    "fbx_files": 6,
+    "fbx_meshes": 420,
+    "largest_single_mesh": 17600,
+    "max_pivot_error_studs": 4.197250573094442e-05,
+    "max_bounds_error_studs": 4.464988674438334e-05,
+    "fbx_error_threshold_studs": 0.001,
+    "pbr_images": 12,
+    "review_images": 14,
+    "ship_seat_z_m": 76.0,
+    "catch_surface_z_m": 129.0,
+    "ship_and_tower_clear_after_one_mm_lift": true,
+    "local_luau_vector_checks": 2454,
+    "stage": 11,
+    "label": "Assembly, export and verification",
+    "summary": "Both packed projects and all six FBXs passed. Ship 43 and Tower 2 each touch the booster only at their intended seats. A 1 mm lift clears both static tests.",
+    "checked_utc": "2026-12-26 17:33:41 UTC"
+  },
+  "scope": [
+    "Blender project, FBX geometry, source registration and static assembly checks.",
+    "The Studio helper was exercised in a Luau command-line harness. Engine-specific import, collision cooking, frame time and physics are outside this report.",
+    "The fit tests describe the delivered digital geometry. See References.md for the limits of the photograph-based reconstruction."
+  ],
+  "stages": [
+    {
+      "meshes": 8,
+      "nominal_height": 72.3,
+      "diameter": 9.0,
+      "nozzle_gap": 0.0672372244516175,
+      "nominal_catch": 64.7,
+      "fin_pivots": [
+        [
+          -4.69,
+          8.61539023200163e-16,
+          65.46
+        ],
+        [
+          4.69,
+          -2.8717967440005434e-16,
+          65.46
+        ],
+        [
+          0.0,
+          -4.69,
+          65.46
+        ]
+      ],
+      "engine_positions": [
+        [
+          1,
+          "Core",
+          0,
+          [
+            0.0,
+            -1.1,
+            0.0
+          ]
+        ],
+        [
+          2,
+          "Core",
+          108,
+          [
+            1.046162167924669,
+            0.3399186938124421,
+            0.0
+          ]
+        ],
+        [
+          3,
+          "Core",
+          252,
+          [
+            -1.0461621679246689,
+            0.33991869381244233,
+            0.0
+          ]
+        ],
+        [
+          4,
+          "Inner",
+          18,
+          [
+            0.7818129957686168,
+            -2.4061729862267383,
+            0.3
+          ]
+        ],
+        [
+          5,
+          "Inner",
+          54,
+          [
+            2.046812995768617,
+            -1.487096688299957,
+            0.3
+          ]
+        ],
+        [
+          6,
+          "Inner",
+          90,
+          [
+            2.53,
+            -1.5491782009214017e-16,
+            0.3
+          ]
+        ],
+        [
+          7,
+          "Inner",
+          126,
+          [
+            2.046812995768617,
+            1.4870966882999566,
+            0.3
+          ]
+        ],
+        [
+          8,
+          "Inner",
+          162,
+          [
+            0.7818129957686172,
+            2.4061729862267383,
+            0.3
+          ]
+        ],
+        [
+          9,
+          "Inner",
+          198,
+          [
+            -0.7818129957686166,
+            2.4061729862267387,
+            0.3
+          ]
+        ],
+        [
+          10,
+          "Inner",
+          234,
+          [
+            -2.0468129957686165,
+            1.4870966882999572,
+            0.3
+          ]
+        ],
+        [
+          11,
+          "Inner",
+          270,
+          [
+            -2.53,
+            4.647534602764205e-16,
+            0.3
+          ]
+        ],
+        [
+          12,
+          "Inner",
+          306,
+          [
+            -2.046812995768617,
+            -1.4870966882999563,
+            0.3
+          ]
+        ],
+        [
+          13,
+          "Inner",
+          342,
+          [
+            -0.7818129957686175,
+            -2.4061729862267383,
+            0.3
+          ]
+        ],
+        [
+          14,
+          "Outer",
+          9,
+          [
+            0.6836186122258089,
+            -4.316198048400752,
+            0.5
+          ]
+        ],
+        [
+          15,
+          "Outer",
+          27,
+          [
+            1.9839384838618193,
+            -3.893698510703168,
+            0.5
+          ]
+        ],
+        [
+          16,
+          "Outer",
+          45,
+          [
+            3.090056633785213,
+            -3.090056633785213,
+            0.5
+          ]
+        ],
+        [
+          17,
+          "Outer",
+          63,
+          [
+            3.8936985107031674,
+            -1.9839384838618195,
+            0.5
+          ]
+        ],
+        [
+          18,
+          "Outer",
+          81,
+          [
+            4.316198048400752,
+            -0.6836186122258091,
+            0.5
+          ]
+        ],
+        [
+          19,
+          "Outer",
+          99,
+          [
+            4.316198048400752,
+            0.6836186122258087,
+            0.5
+          ]
+        ],
+        [
+          20,
+          "Outer",
+          117,
+          [
+            3.893698510703168,
+            1.9839384838618193,
+            0.5
+          ]
+        ],
+        [
+          21,
+          "Outer",
+          135,
+          [
+            3.090056633785213,
+            3.0900566337852124,
+            0.5
+          ]
+        ],
+        [
+          22,
+          "Outer",
+          153,
+          [
+            1.98393848386182,
+            3.8936985107031674,
+            0.5
+          ]
+        ],
+        [
+          23,
+          "Outer",
+          171,
+          [
+            0.6836186122258094,
+            4.316198048400752,
+            0.5
+          ]
+        ],
+        [
+          24,
+          "Outer",
+          189,
+          [
+            -0.6836186122258083,
+            4.316198048400752,
+            0.5
+          ]
+        ],
+        [
+          25,
+          "Outer",
+          207,
+          [
+            -1.9839384838618188,
+            3.893698510703168,
+            0.5
+          ]
+        ],
+        [
+          26,
+          "Outer",
+          225,
+          [
+            -3.0900566337852124,
+            3.0900566337852133,
+            0.5
+          ]
+        ],
+        [
+          27,
+          "Outer",
+          243,
+          [
+            -3.8936985107031674,
+            1.9839384838618201,
+            0.5
+          ]
+        ],
+        [
+          28,
+          "Outer",
+          261,
+          [
+            -4.316198048400752,
+            0.6836186122258097,
+            0.5
+          ]
+        ],
+        [
+          29,
+          "Outer",
+          279,
+          [
+            -4.316198048400752,
+            -0.6836186122258081,
+            0.5
+          ]
+        ],
+        [
+          30,
+          "Outer",
+          297,
+          [
+            -3.8936985107031683,
+            -1.9839384838618188,
+            0.5
+          ]
+        ],
+        [
+          31,
+          "Outer",
+          315,
+          [
+            -3.0900566337852133,
+            -3.090056633785212,
+            0.5
+          ]
+        ],
+        [
+          32,
+          "Outer",
+          333,
+          [
+            -1.9839384838618204,
+            -3.8936985107031674,
+            0.5
+          ]
+        ],
+        [
+          33,
+          "Outer",
+          351,
+          [
+            -0.6836186122258099,
+            -4.316198048400752,
+            0.5
+          ]
+        ]
+      ],
+      "ring_pitch": 1.8347222222222221,
+      "units": "metres",
+      "material": "two study swatches",
+      "topology": "closed",
+      "stage": 1,
+      "label": "Dimensions and fit",
+      "summary": "The 72.30 m envelope and 9 m body passed. Eight closed study meshes establish three fin pivots, the stage plane and 33 engine centres. The tightest nominal nozzle gap is 67 mm.",
+      "checked_utc": "2026-12-26 16:52:59 UTC"
+    },
+    {
+      "visual_meshes": 16,
+      "primary": 16,
+      "proxies": 16,
+      "bounds_m": {
+        "min": [
+          -4.504000186920166,
+          -4.504000186920166,
+          6.919444561004639
+        ],
+        "max": [
+          4.504000186920166,
+          4.504000186920166,
+          69.30000305175781
+        ]
+      },
+      "material_sets": [
+        "B23_Shell"
+      ],
+      "triangles": 109824,
+      "largest_mesh": 9216,
+      "source_keys": [
+        "F16-CATCH, F16-LIFT, V3-BARREL"
+      ],
+      "checks": [
+        "Closed oriented manifold edges and positive volume at creation",
+        "Unique mesh data and name",
+        "One material and one UV set",
+        "Assembly and pivot transforms",
+        "Reference coordinates in metres",
+        "Primary-to-proxy links"
+      ],
+      "stage": 2,
+      "label": "Steel tank sections",
+      "summary": "Sixteen removable steel sections cover 34 ring courses from the aft joint to the tank crown. All have closed return edges, a full PBR assignment and a separate 24-sided collision proxy.",
+      "checked_utc": "2026-12-26 16:57:30 UTC"
+    },
+    {
+      "visual_meshes": 23,
+      "primary": 18,
+      "proxies": 18,
+      "bounds_m": {
+        "min": [
+          -4.685500144958496,
+          -4.685500144958496,
+          6.919444561004639
+        ],
+        "max": [
+          4.685500144958496,
+          4.685500144958496,
+          72.30000305175781
+        ]
+      },
+      "material_sets": [
+        "B23_Shell",
+        "B23_Structure"
+      ],
+      "triangles": 163824,
+      "largest_mesh": 11520,
+      "source_keys": [
+        "F16-CATCH, F16-LIFT, V3-BARREL",
+        "F16-CATCH, F16-STACK, V3-TRUSS"
+      ],
+      "checks": [
+        "Closed oriented manifold edges and positive volume at creation",
+        "Unique mesh data and name",
+        "One material and one UV set",
+        "Assembly and pivot transforms",
+        "Reference coordinates in metres",
+        "Primary-to-proxy links"
+      ],
+      "apex_m": 71.19915771484375,
+      "ship_plane_m": 72.3,
+      "struts": 40,
+      "paired_connections": 20,
+      "stage": 3,
+      "label": "Dome and hot-stage truss",
+      "summary": "The open truss has 40 struts, 20 paired connections, a 72.30 m flange and a plated dome with 1.10 m of centre clearance to the Ship joint.",
+      "checked_utc": "2026-12-26 17:00:41 UTC"
+    },
+    {
+      "visual_meshes": 35,
+      "primary": 21,
+      "proxies": 21,
+      "bounds_m": {
+        "min": [
+          -8.640000343322754,
+          -8.640000343322754,
+          6.919444561004639
+        ],
+        "max": [
+          8.640000343322754,
+          4.685500144958496,
+          72.30000305175781
+        ]
+      },
+      "material_sets": [
+        "B23_Shell",
+        "B23_Structure"
+      ],
+      "triangles": 219244,
+      "largest_mesh": 11520,
+      "source_keys": [
+        "F16-CATCH, F16-LIFT, V3-BARREL",
+        "F16-CATCH, F16-STACK, V3-FIN",
+        "F16-CATCH, F16-STACK, V3-TRUSS"
+      ],
+      "checks": [
+        "Closed oriented manifold edges and positive volume at creation",
+        "Unique mesh data and name",
+        "One material and one UV set",
+        "Assembly and pivot transforms",
+        "Reference coordinates in metres",
+        "Primary-to-proxy links"
+      ],
+      "span_m": 17.28,
+      "contact_z_m": 64.7,
+      "fins": 3,
+      "lift_pins": 2,
+      "stage": 4,
+      "label": "Three grid fins and catch pads",
+      "summary": "Three grid fins have radial pivots and open diamond cells with scalloped lower edges. Both catch bars sit at 64.70 m and overlap their Tower 2 rail datums.",
+      "checked_utc": "2026-12-26 17:02:02 UTC"
+    },
+    {
+      "visual_meshes": 57,
+      "primary": 26,
+      "proxies": 26,
+      "bounds_m": {
+        "min": [
+          -8.640000343322754,
+          -8.640000343322754,
+          5.414999961853027
+        ],
+        "max": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ]
+      },
+      "material_sets": [
+        "B23_Shell",
+        "B23_Structure"
+      ],
+      "triangles": 251060,
+      "largest_mesh": 11520,
+      "source_keys": [
+        "F16-CATCH, F16-LIFT, V3-BARREL",
+        "F16-CATCH, F16-LIFT, V3-CHINE",
+        "F16-CATCH, F16-STACK, V3-FIN",
+        "F16-CATCH, F16-STACK, V3-TRUSS"
+      ],
+      "checks": [
+        "Closed oriented manifold edges and positive volume at creation",
+        "Unique mesh data and name",
+        "One material and one UV set",
+        "Assembly and pivot transforms",
+        "Reference coordinates in metres",
+        "Primary-to-proxy links"
+      ],
+      "tip_heights_m": [
+        36.95,
+        36.95,
+        28.77,
+        28.77
+      ],
+      "positions_deg": [
+        160,
+        200,
+        59,
+        301
+      ],
+      "stage": 5,
+      "label": "Four chines and raceway",
+      "summary": "Two tall and two short chines are separately removable, with the single raceway on the tower side. Lower pipe sections follow their tank joints.",
+      "checked_utc": "2026-12-26 17:03:08 UTC"
+    },
+    {
+      "visual_meshes": 70,
+      "primary": 27,
+      "proxies": 27,
+      "bounds_m": {
+        "min": [
+          -8.640000343322754,
+          -8.640000343322754,
+          2.5719995498657227
+        ],
+        "max": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ]
+      },
+      "material_sets": [
+        "B23_Shell",
+        "B23_Structure"
+      ],
+      "triangles": 353468,
+      "largest_mesh": 17600,
+      "source_keys": [
+        "F16-CATCH, F16-ENG, V3-AFT",
+        "F16-CATCH, F16-LIFT, V3-BARREL",
+        "F16-CATCH, F16-LIFT, V3-CHINE",
+        "F16-CATCH, F16-STACK, V3-FIN",
+        "F16-CATCH, F16-STACK, V3-TRUSS",
+        "F16-CATCH, V3-QD"
+      ],
+      "checks": [
+        "Closed oriented manifold edges and positive volume at creation",
+        "Unique mesh data and name",
+        "One material and one UV set",
+        "Assembly and pivot transforms",
+        "Reference coordinates in metres",
+        "Primary-to-proxy links"
+      ],
+      "outer_mounts": 20,
+      "inner_mounts": 13,
+      "junctions": 40,
+      "paired_plates": 2,
+      "stage": 6,
+      "label": "Thrust plate and aft skirt",
+      "summary": "A tapered, shielded thrust plate sits inside the skirt. The five main pipes, 40 junction housings and paired foil-faced disconnects are separate from the engine assemblies.",
+      "checked_utc": "2026-12-26 17:04:45 UTC"
+    },
+    {
+      "visual_meshes": 103,
+      "primary": 60,
+      "proxies": 60,
+      "bounds_m": {
+        "min": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ]
+      },
+      "material_sets": [
+        "B23_Raptor",
+        "B23_Shell",
+        "B23_Structure"
+      ],
+      "triangles": 898376,
+      "largest_mesh": 17600,
+      "source_keys": [
+        "F16-CATCH, F16-ENG, V3-AFT",
+        "F16-CATCH, F16-LIFT, V3-BARREL",
+        "F16-CATCH, F16-LIFT, V3-CHINE",
+        "F16-CATCH, F16-STACK, V3-FIN",
+        "F16-CATCH, F16-STACK, V3-TRUSS",
+        "F16-CATCH, V3-QD",
+        "F16-ENG, V3-ARRAY, V3-AFT, V3-RAPTOR"
+      ],
+      "checks": [
+        "Closed oriented manifold edges and positive volume at creation",
+        "Unique mesh data and name",
+        "One material and one UV set",
+        "Assembly and pivot transforms",
+        "Reference coordinates in metres",
+        "Primary-to-proxy links"
+      ],
+      "exits_m": [
+        [
+          0.0,
+          -1.1,
+          0.0
+        ],
+        [
+          1.046162167924669,
+          0.3399186938124421,
+          0.0
+        ],
+        [
+          -1.0461621679246689,
+          0.33991869381244233,
+          0.0
+        ],
+        [
+          0.7818129957686168,
+          -2.4061729862267383,
+          0.3
+        ],
+        [
+          2.046812995768617,
+          -1.487096688299957,
+          0.3
+        ],
+        [
+          2.53,
+          -1.5491782009214017e-16,
+          0.3
+        ],
+        [
+          2.046812995768617,
+          1.4870966882999566,
+          0.3
+        ],
+        [
+          0.7818129957686172,
+          2.4061729862267383,
+          0.3
+        ],
+        [
+          -0.7818129957686166,
+          2.4061729862267387,
+          0.3
+        ],
+        [
+          -2.0468129957686165,
+          1.4870966882999572,
+          0.3
+        ],
+        [
+          -2.53,
+          4.647534602764205e-16,
+          0.3
+        ],
+        [
+          -2.046812995768617,
+          -1.4870966882999563,
+          0.3
+        ],
+        [
+          -0.7818129957686175,
+          -2.4061729862267383,
+          0.3
+        ],
+        [
+          0.6836186122258089,
+          -4.316198048400752,
+          0.5
+        ],
+        [
+          1.9839384838618193,
+          -3.893698510703168,
+          0.5
+        ],
+        [
+          3.090056633785213,
+          -3.090056633785213,
+          0.5
+        ],
+        [
+          3.8936985107031674,
+          -1.9839384838618195,
+          0.5
+        ],
+        [
+          4.316198048400752,
+          -0.6836186122258091,
+          0.5
+        ],
+        [
+          4.316198048400752,
+          0.6836186122258087,
+          0.5
+        ],
+        [
+          3.893698510703168,
+          1.9839384838618193,
+          0.5
+        ],
+        [
+          3.090056633785213,
+          3.0900566337852124,
+          0.5
+        ],
+        [
+          1.98393848386182,
+          3.8936985107031674,
+          0.5
+        ],
+        [
+          0.6836186122258094,
+          4.316198048400752,
+          0.5
+        ],
+        [
+          -0.6836186122258083,
+          4.316198048400752,
+          0.5
+        ],
+        [
+          -1.9839384838618188,
+          3.893698510703168,
+          0.5
+        ],
+        [
+          -3.0900566337852124,
+          3.0900566337852133,
+          0.5
+        ],
+        [
+          -3.8936985107031674,
+          1.9839384838618201,
+          0.5
+        ],
+        [
+          -4.316198048400752,
+          0.6836186122258097,
+          0.5
+        ],
+        [
+          -4.316198048400752,
+          -0.6836186122258081,
+          0.5
+        ],
+        [
+          -3.8936985107031683,
+          -1.9839384838618188,
+          0.5
+        ],
+        [
+          -3.0900566337852133,
+          -3.090056633785212,
+          0.5
+        ],
+        [
+          -1.9839384838618204,
+          -3.8936985107031674,
+          0.5
+        ],
+        [
+          -0.6836186122258099,
+          -4.316198048400752,
+          0.5
+        ]
+      ],
+      "engine_tris": [
+        [
+          1,
+          16876
+        ],
+        [
+          2,
+          16876
+        ],
+        [
+          3,
+          16876
+        ],
+        [
+          4,
+          16876
+        ],
+        [
+          5,
+          16876
+        ],
+        [
+          6,
+          16876
+        ],
+        [
+          7,
+          16876
+        ],
+        [
+          8,
+          16876
+        ],
+        [
+          9,
+          16876
+        ],
+        [
+          10,
+          16876
+        ],
+        [
+          11,
+          16876
+        ],
+        [
+          12,
+          16876
+        ],
+        [
+          13,
+          16876
+        ],
+        [
+          14,
+          16276
+        ],
+        [
+          15,
+          16276
+        ],
+        [
+          16,
+          16276
+        ],
+        [
+          17,
+          16276
+        ],
+        [
+          18,
+          16276
+        ],
+        [
+          19,
+          16276
+        ],
+        [
+          20,
+          16276
+        ],
+        [
+          21,
+          16276
+        ],
+        [
+          22,
+          16276
+        ],
+        [
+          23,
+          16276
+        ],
+        [
+          24,
+          16276
+        ],
+        [
+          25,
+          16276
+        ],
+        [
+          26,
+          16276
+        ],
+        [
+          27,
+          16276
+        ],
+        [
+          28,
+          16276
+        ],
+        [
+          29,
+          16276
+        ],
+        [
+          30,
+          16276
+        ],
+        [
+          31,
+          16276
+        ],
+        [
+          32,
+          16276
+        ],
+        [
+          33,
+          16276
+        ]
+      ],
+      "inter_engine_intersections": [],
+      "stage": 7,
+      "label": "33 individual Raptor 3 engines",
+      "summary": "All 33 engines have independent pivots, open bells, collision proxies and named exhaust sockets. The three centre, ten inner and twenty outer meshes have no mutual intersections.",
+      "checked_utc": "2026-12-26 17:06:45 UTC"
+    },
+    {
+      "visual_meshes": 110,
+      "primary": 60,
+      "proxies": 60,
+      "bounds_m": {
+        "min": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ]
+      },
+      "material_sets": [
+        "B23_Raptor",
+        "B23_Shell",
+        "B23_Structure"
+      ],
+      "triangles": 917912,
+      "largest_mesh": 17600,
+      "source_keys": [
+        "F16-CATCH",
+        "F16-CATCH, F16-ENG, V3-AFT",
+        "F16-CATCH, F16-LIFT, V3-BARREL",
+        "F16-CATCH, F16-LIFT, V3-CHINE",
+        "F16-CATCH, F16-STACK, V3-FIN",
+        "F16-CATCH, F16-STACK, V3-TRUSS",
+        "F16-CATCH, V3-QD",
+        "F16-ENG, V3-ARRAY, V3-AFT, V3-RAPTOR",
+        "V3-FIN"
+      ],
+      "checks": [
+        "Closed oriented manifold edges and positive volume at creation",
+        "Unique mesh data and name",
+        "One material and one UV set",
+        "Assembly and pivot transforms",
+        "Reference coordinates in metres",
+        "Primary-to-proxy links"
+      ],
+      "stage": 8,
+      "label": "Flight 16 exterior details",
+      "summary": "The serial, upper ribbed band, port faces and crown strip follow the selected reference views. All 60 major components have their own mesh, pivot, assembly and collision proxy.",
+      "checked_utc": "2026-12-26 17:09:06 UTC"
+    },
+    {
+      "visual_meshes": 110,
+      "primary": 60,
+      "proxies": 60,
+      "bounds_m": {
+        "min": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ]
+      },
+      "material_sets": [
+        "B23_Raptor",
+        "B23_Shell",
+        "B23_Structure"
+      ],
+      "triangles": 917912,
+      "largest_mesh": 17600,
+      "source_keys": [
+        "F16-CATCH",
+        "F16-CATCH, F16-ENG, V3-AFT",
+        "F16-CATCH, F16-LIFT, V3-BARREL",
+        "F16-CATCH, F16-LIFT, V3-CHINE",
+        "F16-CATCH, F16-STACK, V3-FIN",
+        "F16-CATCH, F16-STACK, V3-TRUSS",
+        "F16-CATCH, V3-QD",
+        "F16-ENG, V3-ARRAY, V3-AFT, V3-RAPTOR",
+        "V3-FIN"
+      ],
+      "checks": [
+        "Closed oriented manifold edges and positive volume at creation",
+        "Unique mesh data and name",
+        "One material and one UV set",
+        "Assembly and pivot transforms",
+        "Reference coordinates in metres",
+        "Primary-to-proxy links"
+      ],
+      "LOD0": {
+        "meshes": 110,
+        "detachable": 60,
+        "by_subassembly": {
+          "B23_02_Barrel": 109824,
+          "B23_03_Staging": 54000,
+          "B23_04_Fins": 55420,
+          "B23_05_Chines": 31816,
+          "B23_06_Aft": 102408,
+          "B23_07_Raptor_Core": 50628,
+          "B23_07_Raptor_Inner": 168760,
+          "B23_07_Raptor_Outer": 325520,
+          "B23_08_Surface": 19536
+        },
+        "largest_mesh": 17600,
+        "min_m": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max_m": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ],
+        "triangles": 917912,
+        "uv_min": 0.0005000000237487257,
+        "uv_max": 0.9994999766349792,
+        "zero_area_faces": 0,
+        "zero_uv_faces": 0,
+        "smallest_triangle": 1.199779762828257e-05
+      },
+      "LOD1": {
+        "meshes": 92,
+        "detachable": 60,
+        "by_subassembly": {
+          "L1_B23_02_Barrel": 33600,
+          "L1_B23_03_Staging": 5616,
+          "L1_B23_04_Fins": 3864,
+          "L1_B23_05_Chines": 5824,
+          "L1_B23_06_Aft": 22408,
+          "L1_B23_07_Raptor_Core": 5532,
+          "L1_B23_07_Raptor_Inner": 18440,
+          "L1_B23_07_Raptor_Outer": 35760,
+          "L1_B23_08_Surface": 4192
+        },
+        "largest_mesh": 5800,
+        "min_m": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max_m": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ],
+        "triangles": 135236,
+        "uv_min": 0.0005000000237487257,
+        "uv_max": 0.9994999766349792,
+        "zero_area_faces": 0,
+        "zero_uv_faces": 0,
+        "smallest_triangle": 7.149094017222524e-05
+      },
+      "LOD2": {
+        "meshes": 86,
+        "detachable": 60,
+        "by_subassembly": {
+          "L2_B23_02_Barrel": 10496,
+          "L2_B23_03_Staging": 2144,
+          "L2_B23_04_Fins": 1968,
+          "L2_B23_05_Chines": 408,
+          "L2_B23_06_Aft": 6624,
+          "L2_B23_07_Raptor_Core": 1416,
+          "L2_B23_07_Raptor_Inner": 4720,
+          "L2_B23_07_Raptor_Outer": 8800,
+          "L2_B23_08_Surface": 632
+        },
+        "largest_mesh": 1920,
+        "min_m": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max_m": [
+          8.640000343322754,
+          5.6258015632629395,
+          72.30000305175781
+        ],
+        "triangles": 37208,
+        "uv_min": 0.0005000000237487257,
+        "uv_max": 0.9994999766349792,
+        "zero_area_faces": 0,
+        "zero_uv_faces": 0,
+        "smallest_triangle": 0.00015669665299355984
+      },
+      "collision": {
+        "triangles": 6060,
+        "uv_min": 0.0,
+        "uv_max": 1.0,
+        "zero_area_faces": 0,
+        "zero_uv_faces": 0,
+        "smallest_triangle": 0.003632995765656233,
+        "meshes": 60,
+        "largest_mesh": 640
+      },
+      "stage": 9,
+      "label": "Distance models and collision review",
+      "summary": "All 60 primary pivots, 33 exhaust sockets and the full 72.30 m profile match in three models. Their triangle counts are 917,912, 135,236, 37,208 from near to far.",
+      "checked_utc": "2026-12-26 17:10:17 UTC"
+    },
+    {
+      "triangles": 8180,
+      "uv_min": 0.001500000013038516,
+      "uv_max": 0.9994999766349792,
+      "zero_area_faces": 0,
+      "zero_uv_faces": 0,
+      "smallest_triangle": 6.46171611151658e-06,
+      "proxy_triangles": 432,
+      "templates": 36,
+      "linked_examples": 288,
+      "proxy_count": 36,
+      "max_tris": 508,
+      "class_counts": {
+        "Large": 12,
+        "Medium": 12,
+        "Small": 12
+      },
+      "stage": 10,
+      "label": "Separate breakup library",
+      "summary": "The independent breakup library contains 12 large, 12 medium and 12 small pieces. A hidden example shares those 36 meshes across 288 visual fragments. Each template has its own proxy.",
+      "checked_utc": "2026-12-26 17:15:58 UTC"
+    },
+    {
+      "result": "PASS",
+      "blender_version": "5.3.0",
+      "packed_projects": 2,
+      "fbx_files": 6,
+      "fbx_meshes": 420,
+      "largest_single_mesh": 17600,
+      "max_pivot_error_studs": 4.197250573094442e-05,
+      "max_bounds_error_studs": 4.464988674438334e-05,
+      "fbx_error_threshold_studs": 0.001,
+      "pbr_images": 12,
+      "review_images": 14,
+      "ship_seat_z_m": 76.0,
+      "catch_surface_z_m": 129.0,
+      "ship_and_tower_clear_after_one_mm_lift": true,
+      "local_luau_vector_checks": 2454,
+      "stage": 11,
+      "label": "Assembly, export and verification",
+      "summary": "Both packed projects and all six FBXs passed. Ship 43 and Tower 2 each touch the booster only at their intended seats. A 1 mm lift clears both static tests.",
+      "checked_utc": "2026-12-26 17:33:41 UTC"
+    }
+  ],
+  "packed_blender": {
+    "master": {
+      "packed": {
+        "png_maps": 12,
+        "embedded_studio": true,
+        "byte_matches": 12
+      },
+      "LOD0": {
+        "meshes": 110,
+        "detachable": 60,
+        "by_subassembly": {
+          "B23_02_Barrel": 109824,
+          "B23_03_Staging": 54000,
+          "B23_04_Fins": 55420,
+          "B23_05_Chines": 31816,
+          "B23_06_Aft": 102408,
+          "B23_07_Raptor_Core": 50628,
+          "B23_07_Raptor_Inner": 168760,
+          "B23_07_Raptor_Outer": 325520,
+          "B23_08_Surface": 19536
+        },
+        "largest_mesh": 17600,
+        "min_m": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max_m": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ],
+        "triangles": 917912,
+        "uv_min": 0.0005000000237487257,
+        "uv_max": 0.9994999766349792,
+        "zero_area_faces": 0,
+        "zero_uv_faces": 0,
+        "smallest_triangle": 1.199779762828257e-05
+      },
+      "LOD1": {
+        "meshes": 92,
+        "detachable": 60,
+        "by_subassembly": {
+          "L1_B23_02_Barrel": 33600,
+          "L1_B23_03_Staging": 5616,
+          "L1_B23_04_Fins": 3864,
+          "L1_B23_05_Chines": 5824,
+          "L1_B23_06_Aft": 22408,
+          "L1_B23_07_Raptor_Core": 5532,
+          "L1_B23_07_Raptor_Inner": 18440,
+          "L1_B23_07_Raptor_Outer": 35760,
+          "L1_B23_08_Surface": 4192
+        },
+        "largest_mesh": 5800,
+        "min_m": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max_m": [
+          8.640000343322754,
+          5.627073764801025,
+          72.30000305175781
+        ],
+        "triangles": 135236,
+        "uv_min": 0.0005000000237487257,
+        "uv_max": 0.9994999766349792,
+        "zero_area_faces": 0,
+        "zero_uv_faces": 0,
+        "smallest_triangle": 7.149094017222524e-05
+      },
+      "LOD2": {
+        "meshes": 86,
+        "detachable": 60,
+        "by_subassembly": {
+          "L2_B23_02_Barrel": 10496,
+          "L2_B23_03_Staging": 2144,
+          "L2_B23_04_Fins": 1968,
+          "L2_B23_05_Chines": 408,
+          "L2_B23_06_Aft": 6624,
+          "L2_B23_07_Raptor_Core": 1416,
+          "L2_B23_07_Raptor_Inner": 4720,
+          "L2_B23_07_Raptor_Outer": 8800,
+          "L2_B23_08_Surface": 632
+        },
+        "largest_mesh": 1920,
+        "min_m": [
+          -8.640000343322754,
+          -8.640000343322754,
+          0.0
+        ],
+        "max_m": [
+          8.640000343322754,
+          5.6258015632629395,
+          72.30000305175781
+        ],
+        "triangles": 37208,
+        "uv_min": 0.0005000000237487257,
+        "uv_max": 0.9994999766349792,
+        "zero_area_faces": 0,
+        "zero_uv_faces": 0,
+        "smallest_triangle": 0.00015669665299355984
+      },
+      "geometry": {
+        "meshes": 348,
+        "closed_solids": 9917,
+        "bad_edges": 0,
+        "nonpositive_volumes": 0,
+        "min_local_signed_volume": 1.2624744747660385e-06
+      },
+      "translation_test": {
+        "primaries": 60,
+        "moved_nodes": 203,
+        "max_shift_error_m": 1.9020626007002437e-06
+      },
+      "fin_hinge_axes": 3,
+      "tested_steerable_engines": 13,
+      "tested_fixed_engines": 20
+    },
+    "fragments": {
+      "packed": {
+        "png_maps": 12,
+        "embedded_studio": true,
+        "byte_matches": 12
+      },
+      "linked_count": 288,
+      "visual_assets": 36,
+      "geometry": {
+        "meshes": 72,
+        "closed_solids": 235,
+        "bad_edges": 0,
+        "nonpositive_volumes": 0,
+        "min_local_signed_volume": 3.262779361277993e-07
+      },
+      "stock": {
+        "triangles": 8180,
+        "uv_min": 0.001500000013038516,
+        "uv_max": 0.9994999766349792,
+        "zero_area_faces": 0,
+        "zero_uv_faces": 0,
+        "smallest_triangle": 6.46171611151658e-06
+      }
+    }
+  },
+  "fbx": {
+    "B23_Collision.fbx": {
+      "raw": {
+        "version": 7400,
+        "unit_factor": 100.0,
+        "axis_up": "Y",
+        "nodes": 60,
+        "meshes": 60,
+        "max_pivot_error_studs": 0.0,
+        "max_bounds_error_studs": 9.76576006905816e-06,
+        "triangles": 6060,
+        "largest_mesh": 640
+      },
+      "roundtrip": {
+        "nodes": 60,
+        "materials": 1,
+        "png_maps": 0,
+        "max_pivot_error_studs": 5.784854930304174e-14,
+        "max_bounds_error_studs": 1.7993891014207083e-05,
+        "triangles": 6060,
+        "zero_uv_triangles": 0,
+        "zero_area_triangles": 0,
+        "uv_bounds": [
+          0.0,
+          1.0
+        ],
+        "solids": 104,
+        "edge_errors": 0,
+        "nonpositive_volumes": 0
+      }
+    },
+    "B23_FragmentCollision.fbx": {
+      "raw": {
+        "version": 7400,
+        "unit_factor": 100.0,
+        "axis_up": "Y",
+        "nodes": 36,
+        "meshes": 36,
+        "max_pivot_error_studs": 0.0,
+        "max_bounds_error_studs": 1.430511474609375e-06,
+        "triangles": 432,
+        "largest_mesh": 12
+      },
+      "roundtrip": {
+        "nodes": 36,
+        "materials": 1,
+        "png_maps": 0,
+        "max_pivot_error_studs": 3.552713678800501e-15,
+        "max_bounds_error_studs": 4.108831391242525e-06,
+        "triangles": 432,
+        "zero_uv_triangles": 0,
+        "zero_area_triangles": 0,
+        "uv_bounds": [
+          0.0,
+          1.0
+        ],
+        "solids": 36,
+        "edge_errors": 0,
+        "nonpositive_volumes": 0
+      }
+    },
+    "B23_Fragments.fbx": {
+      "raw": {
+        "version": 7400,
+        "unit_factor": 100.0,
+        "axis_up": "Y",
+        "nodes": 37,
+        "meshes": 36,
+        "max_pivot_error_studs": 3.598103146379382e-06,
+        "max_bounds_error_studs": 3.95445433465369e-06,
+        "triangles": 8180,
+        "largest_mesh": 508
+      },
+      "roundtrip": {
+        "nodes": 37,
+        "materials": 3,
+        "png_maps": 12,
+        "max_pivot_error_studs": 3.598103146379382e-06,
+        "max_bounds_error_studs": 5.565937771763207e-06,
+        "triangles": 8180,
+        "zero_uv_triangles": 0,
+        "zero_area_triangles": 0,
+        "uv_bounds": [
+          0.001500000013038516,
+          0.9994999766349792
+        ],
+        "solids": 199,
+        "edge_errors": 0,
+        "nonpositive_volumes": 0
+      }
+    },
+    "B23_LOD0.fbx": {
+      "raw": {
+        "version": 7400,
+        "unit_factor": 100.0,
+        "axis_up": "Y",
+        "nodes": 148,
+        "meshes": 110,
+        "max_pivot_error_studs": 4.197250573094442e-05,
+        "max_bounds_error_studs": 4.111388745720035e-05,
+        "triangles": 917912,
+        "largest_mesh": 17600
+      },
+      "roundtrip": {
+        "nodes": 148,
+        "materials": 3,
+        "png_maps": 12,
+        "max_pivot_error_studs": 4.197250573094442e-05,
+        "max_bounds_error_studs": 4.375484370023522e-05,
+        "triangles": 917912,
+        "zero_uv_triangles": 0,
+        "zero_area_triangles": 0,
+        "uv_bounds": [
+          0.0005000000237487257,
+          0.9994999766349792
+        ],
+        "solids": 8107,
+        "edge_errors": 0,
+        "nonpositive_volumes": 0
+      }
+    },
+    "B23_LOD1.fbx": {
+      "raw": {
+        "version": 7400,
+        "unit_factor": 100.0,
+        "axis_up": "Y",
+        "nodes": 130,
+        "meshes": 92,
+        "max_pivot_error_studs": 4.122707797955794e-05,
+        "max_bounds_error_studs": 4.1227077502981047e-05,
+        "triangles": 135236,
+        "largest_mesh": 5800
+      },
+      "roundtrip": {
+        "nodes": 130,
+        "materials": 3,
+        "png_maps": 12,
+        "max_pivot_error_studs": 4.122707797955794e-05,
+        "max_bounds_error_studs": 4.464988674438334e-05,
+        "triangles": 135236,
+        "zero_uv_triangles": 0,
+        "zero_area_triangles": 0,
+        "uv_bounds": [
+          0.0005000000237487257,
+          0.9994999766349792
+        ],
+        "solids": 1169,
+        "edge_errors": 0,
+        "nonpositive_volumes": 0
+      }
+    },
+    "B23_LOD2.fbx": {
+      "raw": {
+        "version": 7400,
+        "unit_factor": 100.0,
+        "axis_up": "Y",
+        "nodes": 124,
+        "meshes": 86,
+        "max_pivot_error_studs": 4.122707797955794e-05,
+        "max_bounds_error_studs": 4.1227077502981047e-05,
+        "triangles": 37208,
+        "largest_mesh": 1920
+      },
+      "roundtrip": {
+        "nodes": 124,
+        "materials": 3,
+        "png_maps": 12,
+        "max_pivot_error_studs": 4.122707797955794e-05,
+        "max_bounds_error_studs": 4.375484370023522e-05,
+        "triangles": 37208,
+        "zero_uv_triangles": 0,
+        "zero_area_triangles": 0,
+        "uv_bounds": [
+          0.0005000000237487257,
+          0.9994999766349792
+        ],
+        "solids": 537,
+        "edge_errors": 0,
+        "nonpositive_volumes": 0
+      }
+    }
+  },
+  "manifest_cross_checks": {
+    "all_visual_levels_mesh_count": 288,
+    "registered_sources": [
+      "F16-CATCH",
+      "F16-ENG",
+      "F16-LIFT",
+      "F16-STACK",
+      "V3-AFT",
+      "V3-ARRAY",
+      "V3-BARREL",
+      "V3-CHINE",
+      "V3-FIN",
+      "V3-QD",
+      "V3-RAPTOR",
+      "V3-TRUSS"
+    ],
+    "matched_owners_per_level": 60,
+    "matched_proxies": 60,
+    "nozzle_rows_per_level": 33,
+    "engine_pivots_above_exits_studs": 9.1,
+    "contact_markers_per_level": 2,
+    "registered_material_images": 12,
+    "fragment_templates": 36,
+    "linked_examples": 288
+  },
+  "controller": {
+    "runtime": "Luau 0.751 CLI",
+    "scope": "Local transform and object-tree harness with simulated Roblox objects. Excludes Studio asset import, physics and performance.",
+    "module_source_matches_xml": true,
+    "compile": true,
+    "vector_comparisons": 2454,
+    "cases": [
+      {
+        "lod": 0,
+        "local_Z_up": true,
+        "visual_meshes": 110
+      },
+      {
+        "lod": 1,
+        "local_Z_up": true,
+        "visual_meshes": 92
+      },
+      {
+        "lod": 2,
+        "local_Z_up": true,
+        "visual_meshes": 86
+      },
+      {
+        "lod": 0,
+        "local_Z_up": false,
+        "visual_meshes": 110
+      },
+      {
+        "lod": 1,
+        "local_Z_up": false,
+        "visual_meshes": 92
+      },
+      {
+        "lod": 2,
+        "local_Z_up": false,
+        "visual_meshes": 86
+      }
+    ],
+    "checks": [
+      "Clone source meshes",
+      "Reconstruct poses and pivots",
+      "With and without collision meshes",
+      "Create sockets and markers",
+      "Rotate and reset fins and steerable engines",
+      "Release components",
+      "Create and center 36 fragment templates"
+    ]
+  },
+  "static_fit": {
+    "method": "Triangle comparisons on close-up models in Blender metres. Contact rows contain two objects and a count of overlapping triangle pairs. For Ship they also show the highest booster and lowest Ship vertices at the joint.",
+    "ship_43": {
+      "ship_stage": "11",
+      "booster_stage": "Booster23",
+      "stacked": {
+        "booster_count": 110,
+        "ship_count": 242,
+        "ship_lowest": [
+          76.0,
+          "S43_B01_Skirt_Heel"
+        ],
+        "booster_highest": [
+          76.0,
+          "B23_HotStage"
+        ],
+        "touched": [
+          [
+            "B23_HotStage",
+            "S43_B01_Skirt_Heel",
+            3498,
+            76.0,
+            76.0
+          ]
+        ],
+        "interface_m": {
+          "B23_HotStage": [
+            75.69999694824219,
+            76.0
+          ],
+          "B23_HotStage_Struts": [
+            72.92586517333984,
+            75.7418441772461
+          ],
+          "B23_HotStage_UpperSockets": [
+            75.61798858642578,
+            75.77799987792969
+          ],
+          "S43_AftFlap_L": [
+            76.04800415039062,
+            88.61924743652344
+          ],
+          "S43_AftFlap_L_Return": [
+            76.04700469970703,
+            88.62283325195312
+          ],
+          "S43_AftAero_L": [
+            76.04499816894531,
+            90.20999908447266
+          ],
+          "S43_AftAero_L_Pivots": [
+            76.04499816894531,
+            88.6300048828125
+          ],
+          "S43_AftFlap_R": [
+            76.04800415039062,
+            88.61924743652344
+          ],
+          "S43_AftFlap_R_Return": [
+            76.04700469970703,
+            88.62283325195312
+          ],
+          "S43_AftAero_R": [
+            76.04499816894531,
+            90.20999908447266
+          ],
+          "S43_AftAero_R_Pivots": [
+            76.04499816894531,
+            88.6300048828125
+          ],
+          "S43_AftFlap_L_Blanket": [
+            76.04800415039062,
+            88.61924743652344
+          ],
+          "S43_AftFlap_L_LeadingEdge": [
+            76.05941009521484,
+            88.6264877319336
+          ],
+          "S43_AftAero_L_Seal": [
+            76.04625701904297,
+            90.19400024414062
+          ],
+          "S43_AftFlap_L_Tiles_01": [
+            76.04800415039062,
+            88.61924743652344
+          ],
+          "S43_AftFlap_R_Blanket": [
+            76.04800415039062,
+            88.61924743652344
+          ],
+          "S43_AftFlap_R_LeadingEdge": [
+            76.05941009521484,
+            88.6264877319336
+          ],
+          "S43_AftAero_R_Seal": [
+            76.04625701904297,
+            90.19400024414062
+          ],
+          "S43_AftFlap_R_Tiles_01": [
+            76.04800415039062,
+            88.61924743652344
+          ],
+          "S43_B01_Skirt_Underlay": [
+            76.00180053710938,
+            77.82820129394531
+          ],
+          "S43_B01_Skirt_TPS_01": [
+            76.00193786621094,
+            77.82806396484375
+          ],
+          "S43_B01_Skirt": [
+            76.00199890136719,
+            77.8280029296875
+          ],
+          "S43_B01_Skirt_Lining": [
+            76.05999755859375,
+            77.85449981689453
+          ],
+          "S43_B01_Skirt_Stringers": [
+            76.09600067138672,
+            77.81300354003906
+          ],
+          "S43_B01_Skirt_Heel": [
+            76.0,
+            76.1094970703125
+          ],
+          "S43_E01_Vacuum": [
+            76.12200164794922,
+            78.54199981689453
+          ],
+          "S43_E01_Vacuum_Rim": [
+            76.13197326660156,
+            78.13151550292969
+          ],
+          "S43_E01_Vacuum_Channels": [
+            76.1319808959961,
+            78.11100769042969
+          ],
+          "S43_E02_Vacuum": [
+            76.12200164794922,
+            78.54199981689453
+          ],
+          "S43_E02_Vacuum_Rim": [
+            76.13197326660156,
+            78.13151550292969
+          ],
+          "S43_E02_Vacuum_Channels": [
+            76.1319808959961,
+            78.11100769042969
+          ],
+          "S43_E03_Vacuum": [
+            76.12200164794922,
+            78.54199981689453
+          ],
+          "S43_E03_Vacuum_Rim": [
+            76.13197326660156,
+            78.13151550292969
+          ],
+          "S43_E03_Vacuum_Channels": [
+            76.1319808959961,
+            78.11100769042969
+          ],
+          "S43_E04_SeaLevel": [
+            76.36499786376953,
+            77.84199523925781
+          ],
+          "S43_E04_SeaLevel_Rim": [
+            76.36829376220703,
+            77.54452514648438
+          ],
+          "S43_E05_SeaLevel": [
+            76.36499786376953,
+            77.84199523925781
+          ],
+          "S43_E05_SeaLevel_Rim": [
+            76.36829376220703,
+            77.54452514648438
+          ],
+          "S43_E06_SeaLevel": [
+            76.36499786376953,
+            77.84199523925781
+          ],
+          "S43_E06_SeaLevel_Rim": [
+            76.36829376220703,
+            77.54452514648438
+          ],
+          "S43_B01_Skirt_Marks_L": [
+            76.34100341796875,
+            76.45899963378906
+          ],
+          "S43_B01_Skirt_Marks_R": [
+            76.34100341796875,
+            76.45899963378906
+          ]
+        }
+      },
+      "raised_1mm": {
+        "booster_count": 110,
+        "ship_count": 242,
+        "ship_lowest": [
+          76.0009994506836,
+          "S43_B01_Skirt_Heel"
+        ],
+        "booster_highest": [
+          76.0,
+          "B23_HotStage"
+        ],
+        "touched": [],
+        "interface_m": {
+          "B23_HotStage": [
+            75.69999694824219,
+            76.0
+          ],
+          "B23_HotStage_Struts": [
+            72.92586517333984,
+            75.7418441772461
+          ],
+          "B23_HotStage_UpperSockets": [
+            75.61798858642578,
+            75.77799987792969
+          ],
+          "S43_AftFlap_L": [
+            76.04900360107422,
+            88.62024688720703
+          ],
+          "S43_AftFlap_L_Return": [
+            76.04800415039062,
+            88.62383270263672
+          ],
+          "S43_AftAero_L": [
+            76.0459976196289,
+            90.21099853515625
+          ],
+          "S43_AftAero_L_Pivots": [
+            76.0459976196289,
+            88.6310043334961
+          ],
+          "S43_AftFlap_R": [
+            76.04900360107422,
+            88.62024688720703
+          ],
+          "S43_AftFlap_R_Return": [
+            76.04800415039062,
+            88.62383270263672
+          ],
+          "S43_AftAero_R": [
+            76.0459976196289,
+            90.21099853515625
+          ],
+          "S43_AftAero_R_Pivots": [
+            76.0459976196289,
+            88.6310043334961
+          ],
+          "S43_AftFlap_L_Blanket": [
+            76.04900360107422,
+            88.62024688720703
+          ],
+          "S43_AftFlap_L_LeadingEdge": [
+            76.06040954589844,
+            88.62748718261719
+          ],
+          "S43_AftAero_L_Seal": [
+            76.04725646972656,
+            90.19499969482422
+          ],
+          "S43_AftFlap_L_Tiles_01": [
+            76.04900360107422,
+            88.62024688720703
+          ],
+          "S43_AftFlap_R_Blanket": [
+            76.04900360107422,
+            88.62024688720703
+          ],
+          "S43_AftFlap_R_LeadingEdge": [
+            76.06040954589844,
+            88.62748718261719
+          ],
+          "S43_AftAero_R_Seal": [
+            76.04725646972656,
+            90.19499969482422
+          ],
+          "S43_AftFlap_R_Tiles_01": [
+            76.04900360107422,
+            88.62024688720703
+          ],
+          "S43_B01_Skirt_Underlay": [
+            76.00279998779297,
+            77.8292007446289
+          ],
+          "S43_B01_Skirt_TPS_01": [
+            76.0029296875,
+            77.82906341552734
+          ],
+          "S43_B01_Skirt": [
+            76.00299835205078,
+            77.8290023803711
+          ],
+          "S43_B01_Skirt_Lining": [
+            76.06099700927734,
+            77.85549926757812
+          ],
+          "S43_B01_Skirt_Stringers": [
+            76.09700012207031,
+            77.81400299072266
+          ],
+          "S43_B01_Skirt_Heel": [
+            76.0009994506836,
+            76.11050415039062
+          ],
+          "S43_E01_Vacuum": [
+            76.12300109863281,
+            78.54299926757812
+          ],
+          "S43_E01_Vacuum_Rim": [
+            76.13297271728516,
+            78.13251495361328
+          ],
+          "S43_E01_Vacuum_Channels": [
+            76.13298034667969,
+            78.11200714111328
+          ],
+          "S43_E02_Vacuum": [
+            76.12300109863281,
+            78.54299926757812
+          ],
+          "S43_E02_Vacuum_Rim": [
+            76.13297271728516,
+            78.13251495361328
+          ],
+          "S43_E02_Vacuum_Channels": [
+            76.13298034667969,
+            78.11200714111328
+          ],
+          "S43_E03_Vacuum": [
+            76.12300109863281,
+            78.54299926757812
+          ],
+          "S43_E03_Vacuum_Rim": [
+            76.13297271728516,
+            78.13251495361328
+          ],
+          "S43_E03_Vacuum_Channels": [
+            76.13298034667969,
+            78.11200714111328
+          ],
+          "S43_E04_SeaLevel": [
+            76.36599731445312,
+            77.8429946899414
+          ],
+          "S43_E04_SeaLevel_Rim": [
+            76.36929321289062,
+            77.54552459716797
+          ],
+          "S43_E05_SeaLevel": [
+            76.36599731445312,
+            77.8429946899414
+          ],
+          "S43_E05_SeaLevel_Rim": [
+            76.36929321289062,
+            77.54552459716797
+          ],
+          "S43_E06_SeaLevel": [
+            76.36599731445312,
+            77.8429946899414
+          ],
+          "S43_E06_SeaLevel_Rim": [
+            76.36929321289062,
+            77.54552459716797
+          ],
+          "S43_B01_Skirt_Marks_L": [
+            76.34200286865234,
+            76.45999908447266
+          ],
+          "S43_B01_Skirt_Marks_R": [
+            76.34200286865234,
+            76.45999908447266
+          ]
+        }
+      }
+    },
+    "tower_2": {
+      "tower_checkpoint": "11",
+      "booster_checkpoint": "Booster23",
+      "units": "metres",
+      "contact_L": [
+        -4.820000171661377,
+        -33.5,
+        129.0
+      ],
+      "contact_R": [
+        4.820000171661377,
+        -33.5,
+        129.0
+      ],
+      "touching": [
+        [
+          "B23_Fin_L",
+          "T2_L_Contact_Tread",
+          32
+        ],
+        [
+          "B23_Fin_R",
+          "T2_R_Contact_Tread",
+          32
+        ]
+      ],
+      "one_mm_clear": []
+    }
+  },
+  "png_verification": {
+    "Textures/B23_Raptor_BaseColor.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    },
+    "Textures/B23_Raptor_Metallic.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "mode": "L"
+    },
+    "Textures/B23_Raptor_Normal.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    },
+    "Textures/B23_Raptor_Roughness.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "mode": "L"
+    },
+    "Textures/B23_Shell_BaseColor.png": {
+      "pixels": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "Textures/B23_Shell_Metallic.png": {
+      "pixels": [
+        4096,
+        4096
+      ],
+      "mode": "L"
+    },
+    "Textures/B23_Shell_Normal.png": {
+      "pixels": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "Textures/B23_Shell_Roughness.png": {
+      "pixels": [
+        4096,
+        4096
+      ],
+      "mode": "L"
+    },
+    "Textures/B23_Structure_BaseColor.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    },
+    "Textures/B23_Structure_Metallic.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "mode": "L"
+    },
+    "Textures/B23_Structure_Normal.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "mode": "RGB"
+    },
+    "Textures/B23_Structure_Roughness.png": {
+      "pixels": [
+        2048,
+        2048
+      ],
+      "mode": "L"
+    },
+    "Review/01_Flight16.png": {
+      "pixels": [
+        1260,
+        2600
+      ],
+      "mode": "RGB"
+    },
+    "Review/02_Raptors.png": {
+      "pixels": [
+        1820,
+        1480
+      ],
+      "mode": "RGB"
+    },
+    "Review/03_HotStage.png": {
+      "pixels": [
+        1710,
+        1420
+      ],
+      "mode": "RGB"
+    },
+    "Review/04_CatchBar.png": {
+      "pixels": [
+        1680,
+        1260
+      ],
+      "mode": "RGB"
+    },
+    "Review/05_Serial.png": {
+      "pixels": [
+        1680,
+        1270
+      ],
+      "mode": "RGB"
+    },
+    "Review/06_Nozzles.png": {
+      "pixels": [
+        1600,
+        1600
+      ],
+      "mode": "RGB"
+    },
+    "Review/07_Fins.png": {
+      "pixels": [
+        1800,
+        1430
+      ],
+      "mode": "RGB"
+    },
+    "Review/08_Manifolds.png": {
+      "pixels": [
+        1750,
+        1250
+      ],
+      "mode": "RGB"
+    },
+    "Review/09_Portside.png": {
+      "pixels": [
+        1100,
+        2380
+      ],
+      "mode": "RGB"
+    },
+    "Review/10_UpperBelt.png": {
+      "pixels": [
+        1680,
+        1150
+      ],
+      "mode": "RGB"
+    },
+    "Review/11_Detached.png": {
+      "pixels": [
+        1250,
+        2670
+      ],
+      "mode": "RGB"
+    },
+    "Review/12_LODs.png": {
+      "pixels": [
+        1440,
+        1770
+      ],
+      "mode": "RGB"
+    },
+    "Review/13_Library.png": {
+      "pixels": [
+        1980,
+        1100
+      ],
+      "mode": "RGB"
+    },
+    "Review/14_Breakup.png": {
+      "pixels": [
+        1760,
+        1060
+      ],
+      "mode": "RGB"
+    }
+  },
+  "verified_relative_document_links": 56,
+  "file_sha256_excluding_report": {
+    "Booster23.blend": "885924c3d940c5f6cf37a24fb36d3cce695ee31b04e0fda0b0cbd68cc9aeed44",
+    "Booster23_Fragments.blend": "6139e13fbad84775a2e400f266ac529bf2c90d68d168f6400258063af7abd683",
+    "Guide.md": "8caa1411b1df34597fc29e72c4670340fc1bab238e1f7cdbfc4534a2ca3b7cc4",
+    "Progress.md": "45688e52c4475b7c22774f2f3ef1fc6ce00a9c66a9e4e9c744eee4f19767429f",
+    "Progress.png": "a4d6ecca7e2918dd314c8d76a36755e21f544122f9d91b71b10409452b67f231",
+    "References.md": "f3f5d81dba6474bccd459aa121d4a447aa5d939c9643e9c74adf81bd0bf60517",
+    "Review/01_Flight16.png": "927921576f7db43dbc2f2e91e01ce182f2d2930729cfc9612a00bdd381f61552",
+    "Review/02_Raptors.png": "bb7bf40e88f005c0e8fad9f2fb91dbc80a1612d11079be3941f4ff0f1e79df8a",
+    "Review/03_HotStage.png": "44ba174d3852a62251d3301f5cf151aa79770dee44d8ca1739c830852af17f54",
+    "Review/04_CatchBar.png": "ae11f6f1d01ec701eccd4f8009bd3938116fa7bff330b020c3a3f5edb028c7e1",
+    "Review/05_Serial.png": "ab724d9a150c1e726bba949f8f4f963a2359bfc4b25a1015ac78d1184946949d",
+    "Review/06_Nozzles.png": "c0acbb4dccfcfc2ace4ce4f92b48ab4822e8d11222b3d6ea1fbf742f7d08aea9",
+    "Review/07_Fins.png": "3f803773b26276b8638977ebea31b30ca78680c852b4e95b928dec47c9a0de59",
+    "Review/08_Manifolds.png": "d210bd545a941240566527a228b3ae9dc6c290eac3ad8ffabdc3f39126cc0c05",
+    "Review/09_Portside.png": "59ba91db0768aaf6c71963033e4eff0826ab14ed1ec21ef0b0b2df13356ba64c",
+    "Review/10_UpperBelt.png": "d43294d9dfbe7ffccfbfd1e2dac22890c2943af70aadd00e698f64144ccec6d8",
+    "Review/11_Detached.png": "85e7d15f75c313500af9f4f332a61d922e0828f3a82df076794b01e761740b3e",
+    "Review/12_LODs.png": "a4d6ecca7e2918dd314c8d76a36755e21f544122f9d91b71b10409452b67f231",
+    "Review/13_Library.png": "f8ca2786b025cceebc6d534742b36d43d905421f0c7bab4655f59e134cb818c5",
+    "Review/14_Breakup.png": "18aa9da5aa690b62a036fbd01454cb53b8cf2c0b8f4c3f7dc9349dfa09dede6b",
+    "Studio/B23_Collision.fbx": "2e27c90ebff16096ac77f51d5bcf9258fa9242e6f5eb4afab43a7f1386efc5aa",
+    "Studio/B23_FragmentCollision.fbx": "29300d8d7b02fb2e63d8968942be013c3b053f591bb08e76166fcc9ba635793f",
+    "Studio/B23_Fragments.fbx": "ad751b5fab0f2c980ae5e4f0f8694bee09efa493968b7846abb222d1b4decc4d",
+    "Studio/B23_LOD0.fbx": "3991dd94618754424f112b06c8883dcbb3f8c6a3418e3d054910749cf9ff3dcc",
+    "Studio/B23_LOD1.fbx": "44b5efb135ebe63949c3c4dad21eba67cbe3ed76b9e67f9ce29f68123614cd3a",
+    "Studio/B23_LOD2.fbx": "a76e03ef0387e042285b39020e9d8659359d28b73d9be3c26296086bb47d1821",
+    "Studio/Booster23.json": "9ac9dd3060fca975d19b37f8ae4b741faada6d4eb8f3970ea3d6eed88bb26614",
+    "Studio/Booster23Controller.luau": "14ce3ca45efb416d267624c4355e1eabb8a288bd5fcf3084eab4ace5072a6e1d",
+    "Studio/Booster23Controller.rbxmx": "731401e4a40ab7569093a22bf263481ed0e4d14c4732f45efe970180b05bdbf1",
+    "Studio/Components.csv": "9bc6cd725941151fde6708dc468919d7d2fe0f0edfdb59c58a2a9590628ee0e4",
+    "Studio/Fragments.json": "7b8e3e7e179d8031f1c82abac70c2915b01bf6386e58ac511b2b561e795a1e1e",
+    "Studio/Nozzles.csv": "5d3ec7ea3a6d865bc7df496bb23d31f39dc276866792018af70fceccc7edda70",
+    "Studio/StudioGuide.md": "c28076d5b97f2ec32ca6a3d55bf9ce39d1e281309812de80184fb42965fdf711",
+    "Textures/B23_Raptor_BaseColor.png": "c1b0f2682916977b215cfbc01b9fc419f497954d405a4d99d61971a5c9cabd4b",
+    "Textures/B23_Raptor_Metallic.png": "5ab4f9ca87be7ae690bdef23a35794e0218b9a6552483c0649873a050db3d239",
+    "Textures/B23_Raptor_Normal.png": "d312d3ea1436063d31a9a30252abcb1def86cead38b9d7fd2d5afc75d8902f39",
+    "Textures/B23_Raptor_Roughness.png": "babdaa0e2d573da3cd7ca22a1b3b9ef7fe7380dbdb9e0577d33c56fcf6b6d508",
+    "Textures/B23_Shell_BaseColor.png": "0caa8ef5a3e1bff94d2a77135b0b6ce7a4b150f115f5625550275fe4af90feb2",
+    "Textures/B23_Shell_Metallic.png": "cd83ab3d0c073ce4dee62431c2114ada93b850f4efd2f03d2dce60419e67ede0",
+    "Textures/B23_Shell_Normal.png": "89588077395b9d2bc9c74bd796bf92aef3fc1e71e932df51b234414738e03fb4",
+    "Textures/B23_Shell_Roughness.png": "ffcf030be676ba334742a86db8ef935519004714a00c5c3cc707c256322f2d08",
+    "Textures/B23_Structure_BaseColor.png": "e9cbd80906b5214697a03c0f8ad54ce6db812becc85c68d07f880550e41d65cf",
+    "Textures/B23_Structure_Metallic.png": "0bc6776c7df244a52ef067e696af987229510519cb56f261152a42120554c0e6",
+    "Textures/B23_Structure_Normal.png": "16e790f4a1a70cd19b088cd0eef8255e3186d45abc56cf967a950030f644c06d",
+    "Textures/B23_Structure_Roughness.png": "97c967aede510ba4130f1b4097858a42768bae0e3733a42546692765bb138e84"
+  }
+}

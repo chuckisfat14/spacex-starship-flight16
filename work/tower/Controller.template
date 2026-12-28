@@ -1,0 +1,312 @@
+-- Mechazilla | Starbase Pad 2 | Flight 16 reconstruction
+-- Import one Tower2_LOD*.fbx file as separate MeshParts. Keep the model's original mesh names.
+-- Require this ModuleScript once for each independent model. All placement is absolute and drift-free.
+-- The public pose uses metres and degrees. World placements and Attachments use Studio studs.
+local RunService = game:GetService("RunService")
+local Tower = {}
+Tower.__index = Tower
+Tower.StudsPerMetre = 3.5
+Tower.Duration = 19
+Tower.FrameRate = 30
+Tower.PeriodFrames = 570
+
+-- Each row stores control owner, FBX centre in studs, then size along baked Studio axes.
+local meshes = {
+@@MESHES@@
+}
+
+-- Each proxy stores name, owner, group, then Blender centre, local dimensions and orthogonal axes.
+-- Coordinates are neutral with the quick disconnect aligned and the carriage raised.
+local boxes = {
+@@BOXES@@
+}
+
+local function point(x, y, z)
+    return CFrame.new(x * 3.5, z * 3.5, -y * 3.5)
+end
+local function axis(x, y, z)
+    return Vector3.new(x, z, -y)
+end
+local function yaw(degrees)
+    return CFrame.Angles(0, math.rad(degrees), 0)
+end
+local function around(base, degrees)
+    return base * yaw(degrees) * base:Inverse()
+end
+local function defaults()
+    return {
+        height = 132, left = 0, right = 0, swing = -103, retract = 4,
+        sledL = 0, sledR = 0, pushL = 0, pushR = 0, shoeL = 0, shoeR = 0,
+    }
+end
+local limits = {
+    height = {114.55,132}, left = {0,34}, right = {0,34},
+    swing = {-103,0}, retract = {0,4},
+    sledL = {0,.95}, sledR = {0,.95}, pushL = {0,1.4}, pushR = {0,1.4},
+    shoeL = {0,.32}, shoeR = {0,.32},
+}
+local function smooth(f, a, b)
+    local t = math.clamp((f-a)/(b-a), 0, 1)
+    return t*t*(3-2*t)
+end
+local function window(f, a, b, c, d)
+    return smooth(f,a,b) - smooth(f,c,d)
+end
+function Tower.sample(f)
+    f = math.clamp(f, 1, 571)
+    local shoe = .32 * window(f,12,31,181,197)
+    local slide = .88 * window(f,182,207,491,538)
+    local push = 1.13 * window(f,188,207,491,530)
+    return {
+        height = 132 - 17.45 * window(f,211,301,451,541),
+        left = 34 * window(f,31,91,121,181),
+        right = 34 * window(f,34,91,121,181),
+        swing = -103 + 103 * window(f,301,345,407,451),
+        retract = 4 - 4 * window(f,345,361,391,407),
+        shoeL = shoe, shoeR = shoe, sledL = slide, sledR = slide, pushL = push, pushR = push,
+    }
+end
+local function evaluate(pose)
+    local delta = pose.height-132
+    local moving = point(0,0,delta)
+    local xf = {Static=CFrame.identity, Car=moving, Hoist=point(0,0,delta*.5)}
+    local refs = {
+        MZ_Tower = CFrame.identity,
+        MZ_Carriage = point(0,0,pose.height),
+        MZ_Carriage_Reference = point(0,0,132),
+        MZ_Rocket_Alignment = point(0,-33.5,0),
+        MZ_Catch_Reference = point(0,-33.5,93.45),
+        MZ_Service_Reference = point(0,-33.5,76),
+        MZ_QD_Reference = point(0,-28.8,80.1),
+        MZ_B23_High = point(0,-33.5,64.3),
+        MZ_Rocket_Captured = point(0,-33.5,pose.height-38.55),
+        MZ_B23_Captured = point(0,-33.5,pose.height-64.70),
+    }
+    for _,side in ipairs({"L","R"}) do
+        local k = side=="L" and -1 or 1
+        local bearing = point(k*5.65,-10.80,124)
+        local rotation = side=="L" and -pose.left or pose.right
+        local hinge = moving * around(bearing, rotation)
+        xf["Hinge"..side] = hinge
+        xf["Arm"..side] = hinge
+        xf["Slide"..side] = hinge * point(0,-pose["sled"..side],0)
+        xf["Push"..side] = hinge * point(0,pose["push"..side],0)
+        xf["Shoe"..side] = hinge * point(k*pose["shoe"..side],0,0)
+        refs["MZ_Pivot_"..side] = hinge * bearing
+        refs["MZ_Contact_"..side] = hinge * point(k*4.82,-33.5,132)
+        refs["MZ_Seat_"..side.."_Reference"] = point(k*4.82,-33.5,132)
+
+        -- Rigid barrels and polished rods independently aim from opposite ends of each telescoping link.
+        local base = point(k*10.56,-3.37,123.30)
+        local eye = point(k*7.23,-15.62,123.30)
+        local a = moving * base
+        local b = hinge * eye
+        local dir0 = eye.Position - base.Position
+        local dir1 = b.Position - a.Position
+        local angle = math.atan2(dir1.X,dir1.Z)-math.atan2(dir0.X,dir0.Z)
+        local spin = CFrame.Angles(0,angle,0)
+        xf["Ram"..side] = CFrame.new(a.Position) * spin * base:Inverse()
+        xf["Rod"..side] = CFrame.new(b.Position) * spin * eye:Inverse()
+    end
+    local pivot = point(-12,2.8,80.1)
+    local rot = yaw(pose.swing)
+    local neutralArm = pivot * rot * pivot:Inverse()
+    local neutralHead = pivot * rot * point(0,pose.retract,0) * pivot:Inverse()
+    -- Mesh FBXs start parked and retracted. Proxy coordinates use the engaged reference.
+    xf.SQD = around(pivot, pose.swing + 103)
+    xf.Head = pivot * rot * point(0,pose.retract-4,0) * yaw(103) * pivot:Inverse()
+    refs.MZ_SQD = neutralArm * pivot
+    refs.MZ_SQD_Face = neutralHead * point(0,-28.8,80.1)
+    local neutral = {SQD=neutralArm, Head=neutralHead}
+    return xf, refs, neutral, 1-delta/12.75
+end
+local function invisible(name, size, parent)
+    local p = Instance.new("Part")
+    p.Name = name
+    p.Anchored = true
+    p.CastShadow = false
+    p.Transparency = 1
+    p.CanCollide = false
+    p.CanTouch = false
+    p.CanQuery = false
+    p.Size = size
+    p.Parent = parent
+    return p
+end
+local function newRow(part, owner, localCF, size)
+    return {part=part, owner=owner, bind=localCF, size=size}
+end
+local function meshName(name)
+    if meshes[name] then return name end
+    -- Handle a namespace added by an FBX tool or a Blender mesh-data suffix.
+    local key = name:match("MZ2_L%d_[%w_]+")
+    if key and meshes[key] then return key end
+    return nil
+end
+function Tower.new(model, origin, opts)
+    opts = opts or {}
+    assert(model and model:IsA("Model"), "Select the Model containing one Tower2_LOD file")
+    assert(not model:FindFirstChild("MZ2_Runtime"), "This model already has a tower controller")
+    local level = opts.lod
+    local found = {}
+    for _,node in ipairs(model:GetDescendants()) do
+        if node:IsA("BasePart") then
+            local key = meshName(node.Name)
+            if key then
+                local tier = tonumber(key:match("^MZ2_L(%d)_"))
+                if level == nil then level = tier end
+                assert(level==tier, "One visual LOD per Model is required")
+                assert(not found[key], "Duplicate tower mesh name "..key)
+                found[key] = node
+            end
+        end
+    end
+    assert(level~=nil and next(found)~=nil, "No MZ2_L* MeshParts found. Import the individual meshes of a Tower2_LOD file.")
+    local prefix = "MZ2_L"..level.."_"
+    local list = {}
+    for key,rec in pairs(meshes) do
+        if key:sub(1,#prefix)==prefix then
+            local part = found[key]
+            if opts.strict~=false then assert(part, "Missing tower mesh "..key) end
+            if part then
+                table.insert(list, newRow(part,rec[1],CFrame.new(rec[2],rec[3],rec[4]),Vector3.new(rec[5],rec[6],rec[7])))
+            end
+        end
+    end
+    if opts.appearance then assert(opts.appearance:IsA("SurfaceAppearance"), "Expected a SurfaceAppearance template") end
+    local self = setmetatable({
+        model=model, level=level, origin=origin or CFrame.identity,
+        parts=list, refs={}, collision={}, state=defaults(), currentFrame=1,
+    }, Tower)
+    for _,row in ipairs(list) do
+        local part = row.part
+        part.Anchored = true
+        part.CanCollide = false
+        part.CanTouch = false
+        part.CanQuery = opts.visualQueries==true
+        part.Size = row.size
+        part:SetAttribute("TowerAssembly",row.owner)
+        if opts.appearance and part:IsA("MeshPart") and not part:FindFirstChildOfClass("SurfaceAppearance") then
+            opts.appearance:Clone().Parent = part
+        end
+    end
+    local container = Instance.new("Folder")
+    container.Name = "MZ2_Runtime"
+    container.Parent = model
+    self.folder = container
+    self.anchor = invisible("TowerOrigin", Vector3.new(.125,.125,.125), container)
+    self.anchor.CFrame = self.origin
+    self:pose(defaults(),true)
+    if opts.collisions then self:colliders(opts.collisions) end
+    return self
+end
+function Tower:pose(update, full)
+    local state = self.state
+    for key,value in pairs(update) do
+        local bounds = limits[key]
+        assert(bounds, "Unknown tower control "..tostring(key))
+        assert(type(value)=="number" and value==value, "Invalid tower input "..key)
+        state[key] = math.clamp(value,bounds[1],bounds[2])
+    end
+    if math.abs(state.swing)>.0001 then state.retract = 4 end
+    local xf,refs,neutral,ratio = evaluate(state)
+    for _,row in ipairs(self.parts) do
+        if full or row.owner~="Static" then
+            if row.owner=="Hoist" then
+                local size = row.size
+                row.part.Size = Vector3.new(size.X,size.Y*ratio,size.Z)
+            end
+            row.part.CFrame = self.origin * xf[row.owner] * row.bind
+        end
+    end
+    for _,row in ipairs(self.collision) do
+        if full or row.owner~="Static" then
+            local transform = neutral[row.owner] or xf[row.owner]
+            row.part.CFrame = self.origin * transform * row.bind
+        end
+    end
+    for name,localCF in pairs(refs) do
+        local a = self.refs[name]
+        if not a then
+            a = Instance.new("Attachment")
+            a.Name = name
+            a.Parent = self.anchor
+            self.refs[name] = a
+        end
+        a.CFrame = localCF
+    end
+    return self
+end
+function Tower:attachments()
+    return self.refs
+end
+function Tower:get(name)
+    local a = self.refs[name]
+    assert(a, "Unknown tower marker "..tostring(name))
+    return a.WorldCFrame
+end
+function Tower:place(world)
+    self.origin = world
+    self.anchor.CFrame = world
+    return self:pose({},true)
+end
+function Tower:colliders(mode)
+    if mode==true then mode="exterior" end
+    assert(mode=="exterior" or mode=="galleries" or mode=="none" or mode==false, "Expected exterior, galleries, or none")
+    for _,row in ipairs(self.collision) do row.part:Destroy() end
+    self.collision = {}
+    if not mode or mode=="none" then return self end
+    for _,b in ipairs(boxes) do
+        if b[3]=="exterior" or (b[3]=="outer_only" and mode=="exterior") or (b[3]=="access" and mode=="galleries") then
+            local frame = CFrame.fromMatrix(point(b[4],b[5],b[6]).Position,
+                axis(b[10],b[11],b[12]), axis(b[13],b[14],b[15]), axis(b[16],b[17],b[18]))
+            local size = Vector3.new(b[7],b[8],b[9]) * 3.5
+            local part = invisible("Proxy_"..b[1],size,self.folder)
+            table.insert(self.collision,newRow(part,b[2],frame,size))
+        end
+    end
+    self:pose({},true)
+    for _,row in ipairs(self.collision) do
+        row.part.CanQuery = true
+        row.part.CanCollide = true
+    end
+    return self
+end
+function Tower:frame(f)
+    self.currentFrame = math.clamp(f,1,571)
+    return self:pose(Tower.sample(self.currentFrame))
+end
+function Tower:stop()
+    if self.connection then self.connection:Disconnect() end
+    self.connection = nil
+    return self
+end
+function Tower:reset()
+    self:stop()
+    return self:frame(1)
+end
+function Tower:play(looped,rate)
+    self:stop()
+    rate = rate or 1
+    assert(rate>0,"Choose a positive playback rate")
+    local elapsed = 0
+    self:frame(1)
+    self.connection = RunService.Heartbeat:Connect(function(dt)
+        if not self.model.Parent then self:stop() return end
+        elapsed = elapsed + dt * rate
+        if elapsed >= Tower.Duration and not looped then
+            self:frame(571)
+            self:stop()
+        else
+            self:frame(1 + (elapsed % Tower.Duration)*Tower.FrameRate)
+        end
+    end)
+    return self
+end
+function Tower:destroy()
+    self:reset()
+    self.folder:Destroy()
+    self.refs = {}
+    self.collision = {}
+end
+return Tower

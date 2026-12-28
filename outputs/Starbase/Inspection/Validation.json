@@ -1,0 +1,442 @@
+{
+  "snapshot": "2026-12-26",
+  "units": "metres",
+  "projection": {
+    "origin": [
+      -97.15806655,
+      25.9970461
+    ],
+    "metres_per_degree": [
+      100110,
+      110805
+    ],
+    "ground": -13.048,
+    "stud_scale": 3.5
+  },
+  "credit": "Map data © OpenStreetMap contributors. ODbL. https://www.openstreetmap.org/copyright",
+  "master": {
+    "SB0_Starbase": {
+      "meshes": 2406,
+      "triangles": 1506738
+    },
+    "SB1_Starbase": {
+      "meshes": 1947,
+      "triangles": 402356
+    },
+    "SB2_Starbase": {
+      "meshes": 948,
+      "triangles": 57372
+    },
+    "SB_Collision": {
+      "proxies": 1861
+    },
+    "SB_Setting": {
+      "meshes": 4,
+      "triangles": 262895
+    },
+    "packed_images": [
+      "Boca Chica · sky",
+      "Boca.png",
+      "East.png",
+      "Scrub.png",
+      "Starbase_BaseColor.png",
+      "Starbase_Metallic.png",
+      "Starbase_Normal.png",
+      "Starbase_Roughness.png",
+      "West.png"
+    ],
+    "active_camera": "01 · Production campus",
+    "cameras": 29
+  },
+  "stage1": {
+    "stage": 1,
+    "lod": 0,
+    "label": "Reference alignment",
+    "triangles": 1140,
+    "meshes": 20,
+    "proxies": 0,
+    "largest": 72
+  },
+  "levels": {
+    "0": {
+      "stages": [
+        {
+          "stage": 2,
+          "lod": 0,
+          "label": "Surface atlas and streets",
+          "triangles": 387234,
+          "meshes": 1477,
+          "proxies": 252,
+          "largest": 11284
+        },
+        {
+          "stage": 3,
+          "lod": 0,
+          "label": "Boca Chica blocks",
+          "triangles": 320888,
+          "meshes": 423,
+          "proxies": 405,
+          "largest": 15664
+        },
+        {
+          "stage": 4,
+          "lod": 0,
+          "label": "Civic core and west district",
+          "triangles": 204324,
+          "meshes": 104,
+          "proxies": 416,
+          "largest": 17740
+        },
+        {
+          "stage": 5,
+          "lod": 0,
+          "label": "Starfactory and offices",
+          "triangles": 58572,
+          "meshes": 48,
+          "proxies": 48,
+          "largest": 9872
+        },
+        {
+          "stage": 6,
+          "lod": 0,
+          "label": "Assembly halls and Sanchez",
+          "triangles": 162892,
+          "meshes": 126,
+          "proxies": 297,
+          "largest": 12240
+        },
+        {
+          "stage": 7,
+          "lod": 0,
+          "label": "Launch apron and tank farms",
+          "triangles": 141148,
+          "meshes": 89,
+          "proxies": 218,
+          "largest": 9884
+        },
+        {
+          "stage": 8,
+          "lod": 0,
+          "label": "Pad 1 reconstruction",
+          "triangles": 65820,
+          "meshes": 36,
+          "proxies": 77,
+          "largest": 6372
+        },
+        {
+          "stage": 9,
+          "lod": 0,
+          "label": "Massey test grounds",
+          "triangles": 165860,
+          "meshes": 103,
+          "proxies": 148,
+          "largest": 10000
+        }
+      ],
+      "export": {
+        "stage": 10,
+        "lod": 0,
+        "label": "Level of detail and collision audit",
+        "meshes": 2406,
+        "batches": 148,
+        "triangles": 1506738,
+        "max_tris": 17740,
+        "max_axis": 569.87939
+      },
+      "reimport": {
+        "stage": 11,
+        "lod": 0,
+        "label": "Export and game integration",
+        "triangles": 1506738,
+        "batches": 148,
+        "max_vertices": 37944,
+        "mesh_bytes": 142448716,
+        "max_axis_error_studs": 0.00030966561191803077,
+        "max_pivot_error_studs": 0.001957500004209578,
+        "max_center_error_studs": 0.001957500004209578
+      }
+    },
+    "1": {
+      "stages": [
+        {
+          "stage": 2,
+          "lod": 1,
+          "label": "Surface atlas and streets",
+          "triangles": 128578,
+          "meshes": 1365,
+          "proxies": 0,
+          "largest": 2288
+        },
+        {
+          "stage": 3,
+          "lod": 1,
+          "label": "Boca Chica blocks",
+          "triangles": 41932,
+          "meshes": 99,
+          "proxies": 0,
+          "largest": 3720
+        },
+        {
+          "stage": 4,
+          "lod": 1,
+          "label": "Civic core and west district",
+          "triangles": 48524,
+          "meshes": 92,
+          "proxies": 0,
+          "largest": 4108
+        },
+        {
+          "stage": 5,
+          "lod": 1,
+          "label": "Starfactory and offices",
+          "triangles": 11364,
+          "meshes": 42,
+          "proxies": 0,
+          "largest": 752
+        },
+        {
+          "stage": 6,
+          "lod": 1,
+          "label": "Assembly halls and Sanchez",
+          "triangles": 51972,
+          "meshes": 124,
+          "proxies": 0,
+          "largest": 3036
+        },
+        {
+          "stage": 7,
+          "lod": 1,
+          "label": "Launch apron and tank farms",
+          "triangles": 40530,
+          "meshes": 86,
+          "proxies": 0,
+          "largest": 2776
+        },
+        {
+          "stage": 8,
+          "lod": 1,
+          "label": "Pad 1 reconstruction",
+          "triangles": 23020,
+          "meshes": 36,
+          "proxies": 0,
+          "largest": 2436
+        },
+        {
+          "stage": 9,
+          "lod": 1,
+          "label": "Massey test grounds",
+          "triangles": 56436,
+          "meshes": 103,
+          "proxies": 0,
+          "largest": 3528
+        }
+      ],
+      "export": {
+        "stage": 10,
+        "lod": 1,
+        "label": "Level of detail and collision audit",
+        "meshes": 1947,
+        "batches": 95,
+        "triangles": 402356,
+        "max_tris": 8700,
+        "max_axis": 569.87939
+      },
+      "reimport": {
+        "stage": 11,
+        "lod": 1,
+        "label": "Export and game integration",
+        "triangles": 402356,
+        "batches": 95,
+        "max_vertices": 19314,
+        "mesh_bytes": 37455927,
+        "max_axis_error_studs": 0.00030966561191803077,
+        "max_pivot_error_studs": 0.001957500004209578,
+        "max_center_error_studs": 0.0026964843746100087
+      }
+    },
+    "2": {
+      "stages": [
+        {
+          "stage": 2,
+          "lod": 2,
+          "label": "Surface atlas and streets",
+          "triangles": 22500,
+          "meshes": 660,
+          "proxies": 0,
+          "largest": 1268
+        },
+        {
+          "stage": 3,
+          "lod": 2,
+          "label": "Boca Chica blocks",
+          "triangles": 6108,
+          "meshes": 53,
+          "proxies": 0,
+          "largest": 744
+        },
+        {
+          "stage": 4,
+          "lod": 2,
+          "label": "Civic core and west district",
+          "triangles": 3744,
+          "meshes": 64,
+          "proxies": 0,
+          "largest": 988
+        },
+        {
+          "stage": 5,
+          "lod": 2,
+          "label": "Starfactory and offices",
+          "triangles": 2088,
+          "meshes": 28,
+          "proxies": 0,
+          "largest": 404
+        },
+        {
+          "stage": 6,
+          "lod": 2,
+          "label": "Assembly halls and Sanchez",
+          "triangles": 6072,
+          "meshes": 56,
+          "proxies": 0,
+          "largest": 906
+        },
+        {
+          "stage": 7,
+          "lod": 2,
+          "label": "Launch apron and tank farms",
+          "triangles": 3296,
+          "meshes": 42,
+          "proxies": 0,
+          "largest": 804
+        },
+        {
+          "stage": 8,
+          "lod": 2,
+          "label": "Pad 1 reconstruction",
+          "triangles": 8560,
+          "meshes": 13,
+          "proxies": 0,
+          "largest": 2436
+        },
+        {
+          "stage": 9,
+          "lod": 2,
+          "label": "Massey test grounds",
+          "triangles": 5004,
+          "meshes": 32,
+          "proxies": 0,
+          "largest": 804
+        }
+      ],
+      "export": {
+        "stage": 10,
+        "lod": 2,
+        "label": "Level of detail and collision audit",
+        "meshes": 948,
+        "batches": 51,
+        "triangles": 57372,
+        "max_tris": 6196,
+        "max_axis": 562.15802
+      },
+      "reimport": {
+        "stage": 11,
+        "lod": 2,
+        "label": "Export and game integration",
+        "triangles": 57372,
+        "batches": 51,
+        "max_vertices": 11530,
+        "mesh_bytes": 4844379,
+        "max_axis_error_studs": 0.0002691762550696142,
+        "max_pivot_error_studs": 0.001957500004209578,
+        "max_center_error_studs": 0.002670234374818392
+      }
+    }
+  },
+  "tests": [
+    {
+      "check": "Stage checks for unique names, mesh volume, manifold edges, finite dimensions, material, UV layer and pivot",
+      "passed": true
+    },
+    {
+      "check": "FBX triangle totals and material recovered from all three files",
+      "passed": true
+    },
+    {
+      "check": "Maximum FBX component size under 2048 studs and 20000 triangles",
+      "passed": true
+    },
+    {
+      "check": "Blender archive reopened with all images packed",
+      "passed": true
+    },
+    {
+      "check": "Collision proxies right-handed, positive and within part limits",
+      "passed": true
+    },
+    {
+      "check": "All sixteen render districts present at every level",
+      "passed": true
+    },
+    {
+      "check": "Nine avatar destinations outside proxy solids with unobstructed follow-camera rays against city geometry",
+      "passed": true
+    },
+    {
+      "check": "Both integrated XML variants parse with unique instance references and the expected mesh and proxy counts",
+      "passed": true
+    }
+  ],
+  "proxy_axis_orthogonality_max_error": 1.2867999999999213e-05,
+  "integration": [
+    {
+      "portable": false,
+      "bytes_by_service": [
+        1814774,
+        214836,
+        5279
+      ],
+      "instances": 2229,
+      "proxy_parts": 1861,
+      "districts": 16,
+      "triangle_budgets": [
+        1506738,
+        402356,
+        57372
+      ]
+    },
+    {
+      "portable": true,
+      "bytes_by_service": [
+        1600966,
+        14162978,
+        5279
+      ],
+      "instances": 2139,
+      "proxy_parts": 1861,
+      "districts": 16,
+      "triangle_budgets": [
+        402356,
+        57372
+      ]
+    }
+  ],
+  "texture_sizes": {
+    "Starbase_BaseColor.png": [
+      4096,
+      4096
+    ],
+    "Starbase_Metallic.png": [
+      4096,
+      4096
+    ],
+    "Starbase_Normal.png": [
+      4096,
+      4096
+    ],
+    "Starbase_Roughness.png": [
+      4096,
+      4096
+    ]
+  }
+}

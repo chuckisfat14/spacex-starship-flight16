@@ -1,0 +1,37 @@
+﻿object,parent,Blender_X_m,Blender_Y_m,Blender_Z_m,Studio_X_studs,Studio_Y_studs,Studio_Z_studs,role
+MZ_Arm_L,MZ_Pivot_L,-5.65,-10.8,124.0,-19.775,434.0,37.800001,Complete independently selectable arm carried by this journal.
+MZ_Arm_R,MZ_Pivot_R,5.65,-10.8,124.0,19.775,434.0,37.800001,Complete independently selectable arm carried by this journal.
+MZ_B23_Captured,MZ_Carriage,0.0,-33.5,67.300003,0.0,235.550011,117.25,B23 skirt root reference while the carriage travels
+MZ_B23_High,MZ_Tower,0.0,-33.5,64.300003,0.0,225.050011,117.25,Booster catch at rail station Z 129 m
+MZ_Carriage,MZ_Tower,0.0,0.0,132.0,0.0,462.0,-0.0,Move in Z. Both independent arm journals and the lower hoist block are children.
+MZ_Carriage_Reference,MZ_Tower,0.0,0.0,132.0,0.0,462.0,-0.0,High carriage rail elevation
+MZ_Catch_Reference,MZ_Tower,0.0,-33.5,93.449997,0.0,327.074989,117.25,Fixed high catch • use MZ_Rocket_Captured for animation
+MZ_Contact_L,MZ_Arm_L,-4.82,-33.5,132.0,-16.870001,462.0,117.25,Nominal level bearing surface
+MZ_Contact_R,MZ_Arm_R,4.82,-33.5,132.0,16.870001,462.0,117.25,Nominal level bearing surface
+MZ_Drive_Base_L,MZ_Carriage,-10.56,-3.37,123.300003,-36.960001,431.550011,11.795,Fixed trunnion on the moving carriage
+MZ_Drive_Base_R,MZ_Carriage,10.56,-3.37,123.300003,36.960001,431.550011,11.795,Fixed trunnion on the moving carriage
+MZ_Drive_Eye_L,MZ_Arm_L,-7.23,-15.62,123.300003,-25.305,431.550011,54.67,Outer clevis follows this arm
+MZ_Drive_Eye_R,MZ_Arm_R,7.23,-15.62,123.300003,25.305,431.550011,54.67,Outer clevis follows this arm
+MZ_Hoist_Lines,MZ_Tower,0.0,-11.96,142.399994,0.0,498.399979,41.86,Upper fixed endpoint of moving suspension ropes
+MZ_Pivot_L,MZ_Carriage,-5.65,-10.8,124.0,-19.775,434.0,37.800001,"Animate local Z. Positive swing for right, negative for left."
+MZ_Pivot_R,MZ_Carriage,5.65,-10.8,124.0,19.775,434.0,37.800001,"Animate local Z. Positive swing for right, negative for left."
+MZ_Pusher_L,MZ_Arm_L,-5.03,-37.970001,132.0,-17.605001,462.0,132.895004,Telescoping outer stop. Local Y travel.
+MZ_Pusher_R,MZ_Arm_R,5.03,-37.970001,132.0,17.605001,462.0,132.895004,Telescoping outer stop. Local Y travel.
+MZ_QD_Reference,MZ_Tower,0.0,-28.799999,80.099998,0.0,280.349995,100.799997,Engaged ship-side quick-disconnect face
+MZ_Ram_L,MZ_Carriage,-10.56,-3.37,123.300003,-36.960001,431.550011,11.795,Local +Y faces the opposed trunnion
+MZ_Ram_R,MZ_Carriage,10.56,-3.37,123.300003,36.960001,431.550011,11.795,Local +Y faces the opposed trunnion
+MZ_Rocket_Alignment,MZ_Tower,0.0,-33.5,0.0,0.0,0.0,117.25,Vehicle centreline on apron
+MZ_Rocket_Captured,MZ_Carriage,0.0,-33.5,93.449997,0.0,327.074989,117.25,Ship local base at this carriage elevation • +Z up
+MZ_Rod_L,MZ_Arm_L,-7.23,-15.62,123.300003,-25.305,431.550011,54.67,Local +Y faces the opposed trunnion
+MZ_Rod_R,MZ_Arm_R,7.23,-15.62,123.300003,25.305,431.550011,54.67,Local +Y faces the opposed trunnion
+MZ_SQD,MZ_Tower,-12.0,2.8,80.099998,-42.0,280.349995,-9.8,Swing only about +Z. Stow to −103° after head retracts.
+MZ_SQD_Face,MZ_SQD_Tip,-41.592026,-2.683793,80.099998,-145.57209,280.349995,9.393277,Centre of the two mobile service rings
+MZ_SQD_Tip,MZ_SQD,-41.592026,-2.683793,80.099998,-145.57209,280.349995,9.393277,Translate in local Y. Pull back +4 m before swing.
+MZ_Seat_L_Reference,MZ_Tower,-4.82,-33.5,132.0,-16.870001,462.0,117.25,Left bearing at high catch
+MZ_Seat_R_Reference,MZ_Tower,4.82,-33.5,132.0,16.870001,462.0,117.25,Right bearing at high catch
+MZ_Service_Reference,MZ_Tower,0.0,-33.5,76.0,0.0,266.0,117.25,Fixed service pose
+MZ_Sled_L,MZ_Arm_L,-5.03,-27.200001,132.0,-17.605001,462.0,95.200003,Inner sled. Local Y travel.
+MZ_Sled_R,MZ_Arm_R,5.03,-27.200001,132.0,17.605001,462.0,95.200003,Inner sled. Local Y travel.
+MZ_Stabilizer_L,MZ_Arm_L,-5.1,-33.5,120.419998,-17.85,421.469994,117.25,Lower contact shoe. Local X travel.
+MZ_Stabilizer_R,MZ_Arm_R,5.1,-33.5,120.419998,17.85,421.469994,117.25,Lower contact shoe. Local X travel.
+MZ_Tower,,0.0,0.0,0.0,0.0,0.0,-0.0,"Static ground datum. +Z up, vehicle towards negative Y."

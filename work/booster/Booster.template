@@ -1,0 +1,290 @@
+-- Flight 16 | Booster 23 | Optional standalone FBX controller
+-- Each method works on a fresh clone. Keep the input templates offstage.
+-- See the adjacent StudioGuide.md. Units are studs here and angles are degrees.
+local Controller = {}
+Controller.__index = Controller
+Controller.StudsPerMetre = 3.5
+Controller.Height = 253.05
+Controller.EngineCount = 33
+Controller.LaunchOrigin = CFrame.new(0, 12.95, 117.25)
+Controller.CatchOrigin = CFrame.new(0, 225.05, 117.25)
+
+-- Mesh records have an owner key, PBR set, centre, world-axis size and authored pivot.
+-- The three triples use Studio axes. An FBX importer may leave mesh-local Z as the long axis.
+$MESH_TABLES
+
+local tilt = CFrame.Angles(-math.pi/2,0,0)
+local function vec(row,i)
+    return Vector3.new(row[i],row[i+1],row[i+2])
+end
+
+local function key(raw)
+    local n = raw:match("([^:|/]+)$") or raw
+    n = n:gsub("%.%d%d%d$",""):gsub("_geo$",""):gsub("^L%d_","")
+    return n
+end
+
+local function indexParts(source)
+    local found = {}
+    for _,piece in ipairs(source:GetDescendants()) do
+        if piece:IsA("MeshPart") then
+            local n = key(piece.Name)
+            if found[n] then
+                error("Duplicate mesh "..n..". Supply only one imported FBX here.")
+            end
+            found[n] = piece
+        end
+    end
+    return found
+end
+
+local function missing(parts, rec)
+    local absent = {}
+    for n in pairs(rec) do
+        if not parts[n] then table.insert(absent,n) end
+    end
+    table.sort(absent)
+    return absent
+end
+
+local function matching(source, requested)
+    local parts = indexParts(source)
+    local best,level
+    for test = 0,2 do
+        if requested == nil or test == requested then
+            local absent = missing(parts, visuals[test])
+            if not best or #absent < #best then best,level = absent,test end
+            if #absent == 0 then break end
+        end
+    end
+    assert(best,"LOD must be 0, 1 or 2")
+    if #best > 0 then
+        error("Incomplete booster import. Keep the original separate mesh names. Missing "..table.concat(best,", ",1,math.min(5,#best)))
+    end
+    for n in pairs(parts) do
+        if visuals[0][n] and not visuals[level][n] then
+            error("Extra mesh "..n..". Check the selected LOD and import one complete FBX.")
+        end
+    end
+    return level,parts
+end
+
+local function detect(parts, reference)
+    -- A round barrel has two equal dimensions. This also works when Studio
+    -- positioned the import at its insertion cursor or changed its overall scale.
+    local size = parts[reference].Size
+    return math.abs(size.X-size.Y) < math.abs(size.X-size.Z)
+end
+
+local function template(source, n)
+    if not source then return nil end
+    if typeof(source) == "Instance" then return source:FindFirstChild(n) end
+    return source[n]
+end
+
+local function makePart(source,name,row,origin,keepZ,isCollision,surfaces)
+    local p = assert(source:Clone(),"Imported MeshPart must be Archivable")
+    p:ClearAllChildren()
+    p.Name = name
+    p.Anchored = true
+    local size = vec(row,6)
+    p.Size = keepZ and Vector3.new(size.X,size.Z,size.Y) or size
+    p.CFrame = origin * CFrame.new(vec(row,3)) * (keepZ and tilt or CFrame.identity)
+    p.PivotOffset = p.CFrame:ToObjectSpace(origin * CFrame.new(vec(row,9)))
+    p.CanCollide = isCollision
+    p.CanTouch = false
+    p.CanQuery = isCollision
+    p.Massless = isCollision or row[1] ~= name
+    p.CastShadow = not isCollision
+    p:SetAttribute("B23Owner",row[1])
+    if isCollision then
+        p.Transparency = 1
+    else
+        p:SetAttribute("B23Surface",row[2])
+        local finish = template(surfaces,row[2]) or source:FindFirstChildOfClass("SurfaceAppearance")
+        if finish then
+            assert(finish:IsA("SurfaceAppearance"),"Expected a SurfaceAppearance for "..row[2])
+            local copy = assert(finish:Clone(),"The surface template must be Archivable")
+            copy.Parent = p
+            p.Color = Color3.new(1,1,1)
+        end
+    end
+    return p
+end
+
+-- Privileged authoring helper. Run from Studio's Command Bar or a plugin.
+-- Normal game Scripts should supply prepared SurfaceAppearance instances instead.
+function Controller.MakeSurfaceTemplates(ids)
+    local folder = Instance.new("Folder")
+    folder.Name = "B23Surfaces"
+    for _,name in ipairs({"B23_Shell","B23_Structure","B23_Raptor"}) do
+        local record = assert(ids[name],"Missing ID table for "..name)
+        local surface = Instance.new("SurfaceAppearance")
+        surface.Name = name
+        for _,channel in ipairs({"ColorMap","NormalMap","RoughnessMap","MetalnessMap"}) do
+            local value = tostring(assert(record[channel],"Missing "..name.."."..channel))
+            local number = value:match("^rbxassetid://(%d+)$") or value:match("^(%d+)$")
+            assert(number and tonumber(number)>0,"Use an uploaded image ID for "..name.."."..channel)
+            surface[channel] = "rbxassetid://"..number
+        end
+        surface.Parent = folder
+    end
+    return folder
+end
+
+function Controller.Audit(visual,proxy,level)
+    local selected,parts = matching(visual,level)
+    local colliders = proxy and indexParts(proxy) or nil
+    if colliders then
+        local bad = missing(colliders,collisions)
+        assert(#bad == 0,"Missing collision mesh "..(bad[1] or ""))
+    end
+    local count = 0
+    for _ in pairs(visuals[selected]) do count += 1 end
+    return {LOD=selected, VisualMeshes=count, PrimaryCount=60,
+        CollisionMeshes=colliders and 60 or 0, LocalZUp=detect(parts,"B23_Tank_Lower_01")}
+end
+
+local function marker(part,n,world)
+    local a = Instance.new("Attachment")
+    a.Name = n
+    a.CFrame = part.CFrame:ToObjectSpace(world)
+    a.Parent = part
+    return a
+end
+
+function Controller.new(source,options)
+    local o = options or {}
+    local origin = o.Origin or CFrame.identity
+    local level,parts = matching(source,o.LOD)
+    local collisionParts = o.Proxies and indexParts(o.Proxies) or nil
+    local carryZ = detect(parts,"B23_Tank_Lower_01")
+    if o.LocalZUp ~= nil then carryZ = o.LocalZUp end
+    local carryProxyZ
+    if collisionParts then
+        local absent = missing(collisionParts,collisions)
+        assert(#absent==0,"Missing collision mesh "..(absent[1] or ""))
+        carryProxyZ = detect(collisionParts,"COL_B23_Tank_Lower_01")
+    end
+    local root = Instance.new("Model")
+    root.Name = o.Name or "Booster23"
+    root:SetAttribute("B23LOD",level)
+    root:SetAttribute("StudsPerMetre",Controller.StudsPerMetre)
+    local self = setmetatable({Model=root,LOD=level,Components={},Nozzles={},Datums={},Rest={},Assemblies={}},Controller)
+    local spec = visuals[level]
+    for n,section in pairs(assemblies) do
+        local hierarchy = self.Assemblies[section]
+        if not hierarchy then
+            hierarchy = Instance.new("Folder")
+            hierarchy.Name = section
+            hierarchy.Parent = root
+            self.Assemblies[section] = hierarchy
+        end
+        local group = Instance.new("Model")
+        group.Name = "Unit_"..n
+        group:SetAttribute("B23Owner",n)
+        group.Parent = hierarchy
+        self.Components[n] = group
+        self.Rest[n] = CFrame.new(vec(spec[n],9))
+    end
+    for n,row in pairs(spec) do
+        local group = self.Components[row[1]]
+        local p = makePart(parts[n],n,row,origin,carryZ,false,o.Surfaces)
+        if not collisionParts then p.CanQuery = true end
+        p.Parent = group
+        if n == row[1] then group.PrimaryPart = p end
+    end
+    if collisionParts then
+        for n,row in pairs(collisions) do
+            local p = makePart(collisionParts[n],n,row,origin,carryProxyZ,true,nil)
+            p.Parent = self.Components[row[1]]
+        end
+    end
+    for i,r in ipairs(nozzles) do
+        local body = self.Components[r[1]].PrimaryPart
+        local cf = origin * CFrame.new(vec(r,2)) * tilt
+        self.Nozzles[i] = marker(body,string.format("B23_Exit_%02d",i),cf)
+    end
+    for n,r in pairs(datums) do
+        local body = self.Components[r[1]].PrimaryPart
+        self.Datums[n] = marker(body,n,origin * CFrame.new(vec(r,2)))
+    end
+    root.WorldPivot = origin
+    root.Parent = o.Parent or workspace
+    return self
+end
+
+function Controller:PivotTo(cf)
+    self.Model:PivotTo(cf)
+end
+
+function Controller:SetFin(side,degrees)
+    local axes = {L=-Vector3.xAxis, R=Vector3.xAxis, Rudder=Vector3.zAxis}
+    local axis = assert(axes[side],"Use L, R or Rudder")
+    local n = "B23_Fin_"..side
+    local group = assert(self.Components[n],"Fin has detached")
+    group:PivotTo(self.Model:GetPivot()*self.Rest[n]*CFrame.fromAxisAngle(axis,math.rad(degrees)))
+end
+
+function Controller:SetGimbal(i,pitch,yaw)
+    assert(i%1==0 and i>=1 and i<=13,"Only slots 1 through 13 pivot")
+    local n = nozzles[i][1]
+    local group = assert(self.Components[n],"Engine has detached")
+    group:PivotTo(self.Model:GetPivot()*self.Rest[n]*CFrame.Angles(math.rad(pitch),0,math.rad(yaw)))
+end
+
+-- Release one primary, its detail meshes, its optional proxy and its attachments.
+-- By default it stays anchored for manual cinematic posing.
+function Controller:Detach(n,options)
+    local group = assert(self.Components[n],"Unknown or already detached primary "..tostring(n))
+    local o = options or {}
+    local dest = o.Parent or self.Model.Parent or workspace
+    assert(dest~=self.Model and not dest:IsDescendantOf(self.Model),"Detach outside the booster model")
+    self.Components[n] = nil
+    group.Parent = dest
+    if o.Physics then
+        local body = group.PrimaryPart
+        for _,part in ipairs(group:GetChildren()) do
+            if part:IsA("BasePart") and part~=body then
+                local weld = Instance.new("WeldConstraint")
+                weld.Part0 = body
+                weld.Part1 = part
+                weld.Parent = body
+                part.Anchored = false
+            end
+        end
+        body.Anchored = false
+        body.AssemblyLinearVelocity = o.Velocity or Vector3.zero
+        body.AssemblyAngularVelocity = o.Spin or Vector3.zero
+    end
+    return group
+end
+
+function Controller:Destroy()
+    self.Model:Destroy()
+    table.clear(self.Components)
+    table.clear(self.Nozzles)
+    table.clear(self.Datums)
+end
+
+-- This helper returns a collection of anchored, non-colliding visual templates at the origin.
+-- Clone only the pieces required by a shot. Keep the stock folder outside Workspace.
+function Controller.PrepareFragments(imported,surfaces)
+    local parts = indexParts(imported)
+    local missingStock = missing(parts,debris)
+    assert(#missingStock==0,"Missing fragment "..(missingStock[1] or ""))
+    local test = parts.B23_Frag_L04_Flange.Size
+    local size = vec(debris.B23_Frag_L04_Flange,6)
+    local keepZ = (test.Y>test.Z) ~= (size.Y>size.Z)
+    local folder = Instance.new("Folder")
+    folder.Name = "B23Debris"
+    for n,row in pairs(debris) do
+        local p = makePart(parts[n],n,row,CFrame.identity,keepZ,false,surfaces)
+        p:PivotTo(CFrame.identity)
+        p:SetAttribute("SizeClass",n:match("_Frag_(%a)"))
+        p.Parent = folder
+    end
+    return folder
+end
+
+return Controller

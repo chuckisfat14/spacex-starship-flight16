@@ -1,0 +1,256 @@
+﻿object,parent,control,collection,members,triangles,pivot_x_m,pivot_y_m,pivot_z_m,finishes,purpose,basis
+T2_Access_Portals,MZ_Tower,Static,01  Main structure,60,1296,0.0,5.603551,5.07,"alloy, beam, concrete, corr, dark, steel","Fixed steel rear enclosure, real access recesses",Flight 16 • visible outline. Section depths estimated.
+T2_AntiSlip_Nosing,MZ_Tower,Static,03  Platforms and walkways,1307,17708,0.0,1.235,57.396,"alloy, beam, safety",access,Flight 16 • visible outline. Section depths estimated.
+T2_AntiSlip_Nosing_02,MZ_Tower,Static,03  Platforms and walkways,541,7284,0.0,1.235,120.888992,"alloy, beam, safety",access,Flight 16 • visible outline. Section depths estimated.
+T2_Cable_Bundle_1,MZ_Tower,Static,09  Pipes and cables,6,168,1.925293,7.517579,74.900002,"alloy, wire",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Cable_Bundle_2,MZ_Tower,Static,09  Pipes and cables,6,168,-1.917293,7.525578,74.900002,"alloy, wire",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Cable_Tray_Clips_1,MZ_Tower,Static,09  Pipes and cables,242,3608,1.8896,7.489886,74.520004,"alloy, beam",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Cable_Tray_Clips_2,MZ_Tower,Static,09  Pipes and cables,242,3608,-1.8896,7.489886,74.520004,"alloy, beam",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Carriage_Chords,MZ_Carriage,Car,04  Vertical carriage,102,2856,0.0,-5.923847,121.485001,char,car,Flight 16 • visible outline. Section depths estimated.
+T2_Carriage_Nodes,MZ_Carriage,Car,04  Vertical carriage,78,2424,0.0,-6.783158,121.465012,"alloy, char, dark",car,Flight 16 • visible outline. Section depths estimated.
+T2_Carriage_Pins,MZ_Carriage,Car,08  Mechanical details,288,6144,0.0,-6.829149,121.465004,"alloy, dark",mech,Flight 16 • visible outline. Section depths estimated.
+T2_Carriage_Skirts,MZ_Carriage,Car,04  Vertical carriage,14,360,0.0,-6.787047,112.519997,"char, dark",car,Flight 16 • visible outline. Section depths estimated.
+T2_Carriage_Steps,MZ_Carriage,Car,04  Vertical carriage,52,624,0.0,-5.936752,132.017761,"beam, dark, grate",car,Flight 16 • visible outline. Section depths estimated.
+T2_Carriage_Wrap,MZ_Carriage,Car,04  Vertical carriage,186,5208,0.0,-5.938076,121.440002,"char, dark",C-frame engaging three exterior skate tracks,Flight 16 • visible outline. Section depths estimated.
+T2_Crown_Axles,MZ_Tower,Static,08  Mechanical details,20,400,0.0,-11.96,142.399994,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_Crown_Clevis,MZ_Tower,Static,08  Mechanical details,15,676,0.0,-10.555148,141.008484,"alloy, beam, char, dark, steel",mech,Flight 16 • visible outline. Section depths estimated.
+T2_Crown_Equipment,MZ_Tower,Static,10  Lighting and electrical,56,1808,0.0,3.366619,145.558563,"alloy, beam, brass, brick, dark, hatch, lamp, seal, steel, vent",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Crown_Joinery,MZ_Tower,Static,08  Mechanical details,316,6992,0.0,0.0,143.190002,"alloy, beam, dark, steel",mech,Flight 16 • visible outline. Section depths estimated.
+T2_Crown_Louvers,MZ_Tower,Static,02  Structural supports,28,784,0.0,0.0,142.5,"steel, vent",masts,Flight 16 • visible outline. Section depths estimated.
+T2_Crown_SixSheave,MZ_Tower,Static,08  Mechanical details,72,7368,0.0,-11.96,142.399994,"beam, char, dark, wire",Six-groove hoist block. Paths and spokes are visual estimates.,Flight 16 • visible outline. Section depths estimated.
+T2_Crown_Wiring,MZ_Tower,Static,09  Pipes and cables,8,288,0.0,0.0,145.334198,"beam, seal",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Deck_Beams,MZ_Tower,Static,03  Platforms and walkways,820,12784,0.0,0.0,75.0,"beam, dark","Gallery framing, inward cantilevers",Flight 16 • visible outline. Section depths estimated.
+T2_Deck_Edges,MZ_Tower,Static,03  Platforms and walkways,544,9344,0.0,0.0,75.125748,"dark, steel",access,Flight 16 • visible outline. Section depths estimated.
+T2_East_Bearings,MZ_Carriage,Car,08  Mechanical details,84,1680,10.165001,0.0,121.494995,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_East_Collars,MZ_Tower,Static,02  Structural supports,44,1232,8.6,0.0,69.362503,"alloy, beam, steel",masts,Flight 16 • visible outline. Section depths estimated.
+T2_East_Column,MZ_Tower,Static,02  Structural supports,8,224,8.6,0.0,77.599998,steel,"Primary column, four exposed steel box members",Flight 16 • visible outline. Section depths estimated.
+T2_East_Guide_Clips,MZ_Tower,Static,08  Mechanical details,528,11968,9.57737,0.0,74.752502,"alloy, beam",mech,Flight 16 • visible outline. Section depths estimated.
+T2_East_Guideways,MZ_Tower,Static,02  Structural supports,6,168,9.48875,0.0,74.900002,"alloy, dark, polish",Carriage skate track,Flight 16 • visible outline. Section depths estimated.
+T2_East_RollingStock,MZ_Carriage,Car,08  Mechanical details,72,5328,10.165001,0.0,121.494995,"alloy, beam, char, seal",mech,Flight 16 • visible outline. Section depths estimated.
+T2_East_SpliceFixings,MZ_Tower,Static,08  Mechanical details,224,4480,8.6,0.0,77.599998,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_East_Trucks,MZ_Carriage,Car,04  Vertical carriage,18,504,10.450001,0.0,121.494995,"alloy, char, dark","Guide interface, estimated roller housing layout",Flight 16 • visible outline. Section depths estimated.
+T2_Foundations,MZ_Tower,Static,01  Main structure,22,616,0.0,0.0,5.01,"alloy, beam, concrete, dark, shield, steel","Ground plinth, apron and two-level fixed housing",Dec 19 launch-pad silhouette and Pad 2 base views. Openings approximated.
+T2_Front_0_Protection,MZ_Tower,Static,01  Main structure,50,1400,4.641533,-4.641533,45.485001,"beam, shield, steel",Silver lower tower heat and debris shields,Flight 16 • visible outline. Section depths estimated.
+T2_Front_0_Seams,MZ_Tower,Static,02  Structural supports,50,1400,4.703051,-4.703051,45.400002,steel,masts,Flight 16 • visible outline. Section depths estimated.
+T2_Front_0_Welds,MZ_Tower,Static,08  Mechanical details,672,14208,4.687311,-4.687311,45.399998,"alloy, weld",mech,Flight 16 • visible outline. Section depths estimated.
+T2_Front_3_Protection,MZ_Tower,Static,01  Main structure,50,1400,-4.641533,-4.641533,45.485001,"beam, shield, steel",Silver lower tower heat and debris shields,Flight 16 • visible outline. Section depths estimated.
+T2_Front_3_Seams,MZ_Tower,Static,02  Structural supports,50,1400,-4.703051,-4.703051,45.400002,steel,masts,Flight 16 • visible outline. Section depths estimated.
+T2_Front_3_Welds,MZ_Tower,Static,08  Mechanical details,672,14208,-4.687311,-4.687311,45.399998,"alloy, weld",mech,Flight 16 • visible outline. Section depths estimated.
+T2_Front_Collars,MZ_Tower,Static,02  Structural supports,44,1232,0.0,-8.6,69.362503,"alloy, beam, steel",masts,Flight 16 • visible outline. Section depths estimated.
+T2_Front_Column,MZ_Tower,Static,02  Structural supports,8,224,0.0,-8.6,77.599998,steel,"Primary column, four exposed steel box members",Flight 16 • visible outline. Section depths estimated.
+T2_Front_Guide_Clips,MZ_Tower,Static,08  Mechanical details,528,11968,0.0,-9.57737,74.752502,"alloy, beam",mech,Flight 16 • visible outline. Section depths estimated.
+T2_Front_Guideways,MZ_Tower,Static,02  Structural supports,6,168,0.0,-9.48875,74.900002,"alloy, dark, polish",Carriage skate track,Flight 16 • visible outline. Section depths estimated.
+T2_Front_SpliceFixings,MZ_Tower,Static,08  Mechanical details,224,4480,0.0,-8.6,77.599998,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_Gallery_Distribution,MZ_Tower,Static,09  Pipes and cables,116,3664,0.0,-0.159303,75.840668,"beam, dark, seal, wire",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Gallery_Electrical_Panels,MZ_Tower,Static,10  Lighting and electrical,308,9944,0.0,6.760732,76.343613,"alloy, beam, brass, brick, dark, hatch, lamp, seal, steel, vent",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Gallery_Floodlights,MZ_Tower,Static,10  Lighting and electrical,584,12928,0.0,1.071267,72.01255,"alloy, beam, char, dark, lamp, lens, seal, steel, white",Blue-white inspection floodlight banks,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Gallery_Guards,MZ_Tower,Static,03  Platforms and walkways,1475,17700,-0.017678,0.017678,75.796257,"dark, steel",access,Flight 16 • visible outline. Section depths estimated.
+T2_Gallery_Guards_02,MZ_Tower,Static,03  Platforms and walkways,141,1692,-3.46915,-3.86513,120.046249,"dark, steel",access,Flight 16 • visible outline. Section depths estimated.
+T2_Gallery_Treads,MZ_Tower,Static,03  Platforms and walkways,184,2208,0.0,0.0,75.187996,grate,Inset grating floors,Flight 16 • visible outline. Section depths estimated.
+T2_Hoist_Runs,MZ_Hoist_Lines,Hoist,09  Pipes and cables,12,432,0.0,-11.96,142.399994,wire,Length changes with traveling block. Six visible falls on each side.,Flight 16 • visible outline. Section depths estimated.
+T2_L_Arm_Controls,MZ_Arm_L,ArmL,10  Lighting and electrical,101,2872,-6.8945,-26.334255,129.77771,"alloy, beam, brass, brick, char, dark, hatch, lamp, lens, seal, steel, vent, white",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_L_Arm_Wiring,MZ_Arm_L,ArmL,09  Pipes and cables,7,612,-6.366726,-24.464664,129.408295,"alloy, seal, wire",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_L_Car_Electrics,MZ_Carriage,Car,10  Lighting and electrical,90,2268,-6.7808,-6.973606,121.771942,"alloy, beam, brass, brick, char, dark, hatch, lamp, seal, steel, vent",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_L_Car_Leads,MZ_Carriage,Car,09  Pipes and cables,13,1180,-6.801149,-6.698129,120.757507,"alloy, beam, seal, wire",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_L_Catch_Beam,MZ_Arm_L,ArmL,05  Left chopstick,12,192,-5.658,-25.934999,131.613739,"char, dark, grate",Padded bearing beam. Inner face 4.62 m from centreline at zero yaw.,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Contact_Tread,MZ_Arm_L,ArmL,05  Left chopstick,6,168,-4.96,-29.289997,131.938995,seal,Rail upper face at 132.00 m. Centre bearing at 4.82 m.,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Drive_Guards,MZ_Arm_L,ArmL,08  Mechanical details,18,408,-6.448335,-11.102,121.509995,"alloy, dark, vent",mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_L_Driver_Enclosures,MZ_Carriage,Car,08  Mechanical details,26,1208,-5.129216,-8.301092,112.590309,"alloy, beam, char, dark, wire",mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_L_Electric_Drive,MZ_Ram_L,RamL,08  Mechanical details,35,2088,-9.722858,-6.503386,123.55735,"alloy, beam, char, dark, seal",Articulated electric drive envelope. Carriage anchor to rotating arm.,"Main actuation is electric per SpaceX V3 update. Casing, rail and stroke inferred."
+T2_L_Gussets,MZ_Arm_L,ArmL,05  Left chopstick,24,480,-5.785,-26.574999,124.43,dark,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Diagonal_01,MZ_Arm_L,ArmL,05  Left chopstick,3,84,-5.195,-13.635,123.421799,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Diagonal_02,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-17.860001,126.300003,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Diagonal_03,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-22.235001,128.050003,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Diagonal_04,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-26.715,128.264999,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Diagonal_05,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-31.235001,128.375,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Diagonal_06,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-35.470001,128.51001,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Lower_01,MZ_Arm_L,ArmL,05  Left chopstick,2,56,-5.195,-13.635,116.060806,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Lower_02,MZ_Arm_L,ArmL,05  Left chopstick,2,56,-5.195,-17.860001,119.801071,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Lower_03,MZ_Arm_L,ArmL,05  Left chopstick,2,56,-5.195,-22.235001,123.422859,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Lower_04,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-26.715,125.625,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Lower_05,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-31.235001,125.949997,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Lower_06,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-35.470001,126.195,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Post_01,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-15.73,124.43,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Post_02,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-19.99,126.300003,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Post_03,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-24.48,128.050003,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Post_04,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-28.950001,128.264999,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Post_05,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-33.52,128.375,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_Post_06,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-37.419998,128.51001,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Inner_TopChord,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-5.195,-24.970001,130.690002,char,Top longeron,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Journal_Flanges,MZ_Pivot_L,HingeL,07  Pivot assemblies,30,5112,-5.65,-10.8,121.485001,"alloy, beam",pivot,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Journal_Plates,MZ_Pivot_L,HingeL,07  Pivot assemblies,25,700,-5.78,-11.885,122.179329,"char, dark",pivot,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Journal_Studs,MZ_Pivot_L,HingeL,08  Mechanical details,144,2880,-5.65,-10.8,121.485001,alloy,mech,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Lower_Pad,MZ_Stabilizer_L,ShoeL,05  Left chopstick,5,196,-5.20075,-33.5,120.419998,"alloy, char, dark, seal",Retractable alignment interface,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Lower_Stays,MZ_Arm_L,ArmL,05  Left chopstick,15,484,-5.86242,-29.455708,123.077682,"alloy, beam, char",Triangulated carrier of the lower stabilizing shoe,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Diagonal_01,MZ_Arm_L,ArmL,05  Left chopstick,3,84,-6.375,-13.635,123.421799,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Diagonal_02,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-17.860001,126.300003,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Diagonal_03,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-22.235001,128.050003,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Diagonal_04,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-26.715,128.264999,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Diagonal_05,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-31.235001,128.375,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Diagonal_06,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-35.470001,128.51001,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Lower_01,MZ_Arm_L,ArmL,05  Left chopstick,2,56,-6.375,-13.635,116.060806,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Lower_02,MZ_Arm_L,ArmL,05  Left chopstick,2,56,-6.375,-17.860001,119.801071,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Lower_03,MZ_Arm_L,ArmL,05  Left chopstick,2,56,-6.375,-22.235001,123.422859,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Lower_04,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-26.715,125.625,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Lower_05,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-31.235001,125.949997,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Lower_06,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-35.470001,126.195,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Post_01,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-15.73,124.43,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Post_02,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-19.99,126.300003,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Post_03,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-24.48,128.050003,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Post_04,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-28.950001,128.264999,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Post_05,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-33.52,128.375,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_Post_06,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-37.419998,128.51001,char,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Outer_TopChord,MZ_Arm_L,ArmL,05  Left chopstick,1,28,-6.375,-24.970001,130.690002,char,Top longeron,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Rail_Detail,MZ_Arm_L,ArmL,05  Left chopstick,127,3812,-5.666,-26.259251,131.035492,"alloy, beam, char, dark, polish",left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Rail_Hardware,MZ_Arm_L,ArmL,05  Left chopstick,96,1920,-5.025,-29.219498,131.410004,alloy,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Rib_Welds,MZ_Arm_L,ArmL,08  Mechanical details,17,476,-6.549,-24.931999,130.700989,weld,mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_L_Sled,MZ_Sled_L,SlideL,05  Left chopstick,10,360,-5.28414,-26.348251,132.17775,"alloy, beam, char, dark, seal",Independent translating rail sled,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Slew_Clevis,MZ_Arm_L,ArmL,05  Left chopstick,9,348,-6.81273,-15.62,123.300003,"alloy, beam, char",left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Slew_Shaft,MZ_Rod_L,RodL,08  Mechanical details,3,180,-8.007098,-12.549758,123.300003,"beam, dark, polish",Opposed sliding rod. Tracks the fixed trunnion.,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Spindle,MZ_Pivot_L,HingeL,07  Pivot assemblies,7,660,-5.65,-10.8,124.0,"char, dark",Turning upright and reinforced journal,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Sway_Bracing,MZ_Arm_L,ArmL,05  Left chopstick,33,924,-5.785,-27.065376,124.462509,"char, dark",left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Tip_Pusher,MZ_Pusher_L,PushL,05  Left chopstick,10,360,-5.28414,-38.821751,132.17775,"alloy, beam, char, dark, seal",Independent translating outer pusher,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Troughs,MZ_Arm_L,ArmL,09  Pipes and cables,70,1656,-6.406735,-24.994999,130.20575,"alloy, beam, char, dark",Arm harness trays and strain relief,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_L_Truss_Fixings,MZ_Arm_L,ArmL,05  Left chopstick,192,3840,-5.785,-26.574999,124.43,alloy,left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_L_Truss_Splices,MZ_Arm_L,ArmL,05  Left chopstick,63,1764,-5.7975,-24.933748,122.352997,"char, dark, weld",left,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_Ladder_Cages,MZ_Tower,Static,03  Platforms and walkways,1081,12972,2.32,-2.623,77.889,"beam, steel",access,Flight 16 • visible outline. Section depths estimated.
+T2_Ladder_Rungs,MZ_Tower,Static,03  Platforms and walkways,480,9600,2.32,-2.82,77.915474,alloy,access,Flight 16 • visible outline. Section depths estimated.
+T2_Ladder_Stringers,MZ_Tower,Static,03  Platforms and walkways,119,2164,2.41375,-2.6725,78.207993,"beam, grate, safety, steel",access,Flight 16 • visible outline. Section depths estimated.
+T2_Landing_Pairs,MZ_Tower,Static,03  Platforms and walkways,243,2916,-0.975,1.24,75.101501,"beam, dark, grate",Interleaved full and half landings,Flight 16 • visible outline. Section depths estimated.
+T2_Main_Service_Risers,MZ_Tower,Static,09  Pipes and cables,10,1208,-4.513744,2.9675,72.842499,"alloy, seal, steel, white",Paired vertical service lines,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Moving_Axles,MZ_Carriage,Car,08  Mechanical details,20,400,0.0,-11.96,129.649994,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_Moving_Clevis,MZ_Carriage,Car,04  Vertical carriage,13,620,0.0,-11.67,128.282486,"alloy, beam, char, dark",car,Flight 16 • visible outline. Section depths estimated.
+T2_Moving_SixSheave,MZ_Carriage,Car,08  Mechanical details,72,7368,0.0,-11.96,129.649994,"beam, char, dark, wire",Six-groove hoist block. Paths and spokes are visual estimates.,Flight 16 • visible outline. Section depths estimated.
+T2_NE_Chevrons,MZ_Tower,Static,01  Main structure,44,1232,4.300001,4.300001,74.900002,beam,Main chevrons with reversed crown braces,SpaceX 19 December and 21 December catches • V-braces with topmost inverted
+T2_NE_Gussets,MZ_Tower,Static,02  Structural supports,220,4752,4.3,4.3,74.900002,steel,masts,Flight 16 • visible outline. Section depths estimated.
+T2_NE_Node_Bolts,MZ_Tower,Static,08  Mechanical details,704,14080,4.300001,4.300001,74.900002,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_NE_Transoms,MZ_Tower,Static,01  Main structure,83,1588,4.169158,4.169158,74.894508,"beam, dark, steel",Girders at each gallery level,Flight 16 • visible outline. Section depths estimated.
+T2_NW_Chevrons,MZ_Tower,Static,01  Main structure,44,1232,-4.300001,4.300001,74.900002,beam,Main chevrons with reversed crown braces,SpaceX 19 December and 21 December catches • V-braces with topmost inverted
+T2_NW_Gussets,MZ_Tower,Static,02  Structural supports,220,4752,-4.3,4.3,74.900002,steel,masts,Flight 16 • visible outline. Section depths estimated.
+T2_NW_Node_Bolts,MZ_Tower,Static,08  Mechanical details,704,14080,-4.300001,4.300001,74.900002,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_NW_Transoms,MZ_Tower,Static,01  Main structure,83,1588,-4.169158,4.169158,74.894508,"beam, dark, steel",Girders at each gallery level,Flight 16 • visible outline. Section depths estimated.
+T2_Nose_Bearings,MZ_Carriage,Car,08  Mechanical details,84,1680,0.0,-10.165001,121.494995,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_Nose_RollingStock,MZ_Carriage,Car,08  Mechanical details,72,5328,0.0,-10.165001,121.494995,"alloy, beam, char, seal",mech,Flight 16 • visible outline. Section depths estimated.
+T2_Nose_Trucks,MZ_Carriage,Car,04  Vertical carriage,18,504,0.0,-10.450001,121.494995,"alloy, char, dark","Guide interface, estimated roller housing layout",Flight 16 • visible outline. Section depths estimated.
+T2_Outrigger_16,MZ_Tower,Static,03  Platforms and walkways,69,1340,-5.421648,5.421648,102.898003,"alloy, beam, caution, dark, grate, steel",Cantilever maintenance gallery,December 21 catch side profile. Platform depth and support details estimated.
+T2_Outrigger_20,MZ_Tower,Static,03  Platforms and walkways,69,1340,-5.421648,5.421648,126.498009,"alloy, beam, caution, dark, grate, steel",Cantilever maintenance gallery,December 21 catch side profile. Platform depth and support details estimated.
+T2_Portal_Switchgear,MZ_Tower,Static,10  Lighting and electrical,134,3384,0.0,7.130902,1.382863,"alloy, beam, brass, brick, caution, dark, grate, hatch, lamp, safety, seal, steel, vent",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Portal_Trim,MZ_Tower,Static,01  Main structure,96,1728,-0.003535,6.323306,4.505,"alloy, beam, dark, hatch, safety, seal, steel, vent",base,Flight 16 • visible outline. Section depths estimated.
+T2_R_Arm_Controls,MZ_Arm_R,ArmR,10  Lighting and electrical,101,2872,6.8945,-26.334255,129.776779,"alloy, beam, brass, brick, char, dark, hatch, lamp, lens, seal, steel, vent, white",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_R_Arm_Wiring,MZ_Arm_R,ArmR,09  Pipes and cables,7,612,6.366726,-24.464664,129.408295,"alloy, seal, wire",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_R_Car_Electrics,MZ_Carriage,Car,10  Lighting and electrical,90,2268,6.7808,-6.973606,121.771423,"alloy, beam, brass, brick, char, dark, hatch, lamp, seal, steel, vent",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_R_Car_Leads,MZ_Carriage,Car,09  Pipes and cables,13,1180,6.801149,-6.698129,120.757507,"alloy, beam, seal, wire",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_R_Catch_Beam,MZ_Arm_R,ArmR,06  Right chopstick,12,192,5.658,-25.934999,131.613739,"char, dark, grate",Padded bearing beam. Inner face 4.62 m from centreline at zero yaw.,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Contact_Tread,MZ_Arm_R,ArmR,06  Right chopstick,6,168,4.96,-29.289997,131.938995,seal,Rail upper face at 132.00 m. Centre bearing at 4.82 m.,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Drive_Guards,MZ_Arm_R,ArmR,08  Mechanical details,18,408,6.448335,-11.102,121.509995,"alloy, dark, vent",mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_R_Driver_Enclosures,MZ_Carriage,Car,08  Mechanical details,26,1208,5.129216,-8.301092,112.590309,"alloy, beam, char, dark, wire",mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_R_Electric_Drive,MZ_Ram_R,RamR,08  Mechanical details,35,2088,9.722858,-6.503386,123.55735,"alloy, beam, char, dark, seal",Articulated electric drive envelope. Carriage anchor to rotating arm.,"Main actuation is electric per SpaceX V3 update. Casing, rail and stroke inferred."
+T2_R_Gussets,MZ_Arm_R,ArmR,06  Right chopstick,24,480,5.785,-26.574999,124.43,dark,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Diagonal_01,MZ_Arm_R,ArmR,06  Right chopstick,3,84,5.195,-13.635,123.421799,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Diagonal_02,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-17.860001,126.300003,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Diagonal_03,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-22.235001,128.050003,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Diagonal_04,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-26.715,128.264999,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Diagonal_05,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-31.235001,128.375,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Diagonal_06,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-35.470001,128.51001,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Lower_01,MZ_Arm_R,ArmR,06  Right chopstick,2,56,5.195,-13.635,116.060806,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Lower_02,MZ_Arm_R,ArmR,06  Right chopstick,2,56,5.195,-17.860001,119.801071,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Lower_03,MZ_Arm_R,ArmR,06  Right chopstick,2,56,5.195,-22.235001,123.422859,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Lower_04,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-26.715,125.625,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Lower_05,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-31.235001,125.949997,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Lower_06,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-35.470001,126.195,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Post_01,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-15.73,124.43,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Post_02,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-19.99,126.300003,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Post_03,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-24.48,128.050003,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Post_04,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-28.950001,128.264999,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Post_05,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-33.52,128.375,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_Post_06,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-37.419998,128.51001,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Inner_TopChord,MZ_Arm_R,ArmR,06  Right chopstick,1,28,5.195,-24.970001,130.690002,char,Top longeron,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Journal_Flanges,MZ_Pivot_R,HingeR,07  Pivot assemblies,30,5112,5.65,-10.8,121.485001,"alloy, beam",pivot,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Journal_Plates,MZ_Pivot_R,HingeR,07  Pivot assemblies,25,700,5.78,-11.885,122.179329,"char, dark",pivot,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Journal_Studs,MZ_Pivot_R,HingeR,08  Mechanical details,144,2880,5.65,-10.8,121.485001,alloy,mech,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Lower_Pad,MZ_Stabilizer_R,ShoeR,06  Right chopstick,5,196,5.20075,-33.5,120.419998,"alloy, char, dark, seal",Retractable alignment interface,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Lower_Stays,MZ_Arm_R,ArmR,06  Right chopstick,15,484,5.86242,-29.455708,123.077682,"alloy, beam, char",Triangulated carrier of the lower stabilizing shoe,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Diagonal_01,MZ_Arm_R,ArmR,06  Right chopstick,3,84,6.375,-13.635,123.421799,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Diagonal_02,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-17.860001,126.300003,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Diagonal_03,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-22.235001,128.050003,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Diagonal_04,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-26.715,128.264999,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Diagonal_05,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-31.235001,128.375,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Diagonal_06,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-35.470001,128.51001,char,"Sloping truss web, descending towards the nose","Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Lower_01,MZ_Arm_R,ArmR,06  Right chopstick,2,56,6.375,-13.635,116.060806,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Lower_02,MZ_Arm_R,ArmR,06  Right chopstick,2,56,6.375,-17.860001,119.801071,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Lower_03,MZ_Arm_R,ArmR,06  Right chopstick,2,56,6.375,-22.235001,123.422859,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Lower_04,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-26.715,125.625,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Lower_05,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-31.235001,125.949997,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Lower_06,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-35.470001,126.195,char,Individual lower chord member,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Post_01,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-15.73,124.43,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Post_02,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-19.99,126.300003,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Post_03,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-24.48,128.050003,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Post_04,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-28.950001,128.264999,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Post_05,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-33.52,128.375,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_Post_06,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-37.419998,128.51001,char,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Outer_TopChord,MZ_Arm_R,ArmR,06  Right chopstick,1,28,6.375,-24.970001,130.690002,char,Top longeron,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Rail_Detail,MZ_Arm_R,ArmR,06  Right chopstick,127,3812,5.666,-26.259251,131.035492,"alloy, beam, char, dark, polish",right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Rail_Hardware,MZ_Arm_R,ArmR,06  Right chopstick,96,1920,5.025,-29.219498,131.410004,alloy,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Rib_Welds,MZ_Arm_R,ArmR,08  Mechanical details,17,476,6.549,-24.931999,130.700989,weld,mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_R_Sled,MZ_Sled_R,SlideR,06  Right chopstick,10,360,5.28414,-26.348251,132.17775,"alloy, beam, char, dark, seal",Independent translating rail sled,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Slew_Clevis,MZ_Arm_R,ArmR,06  Right chopstick,9,348,6.81273,-15.62,123.300003,"alloy, beam, char",right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Slew_Shaft,MZ_Rod_R,RodR,08  Mechanical details,3,180,8.007098,-12.549758,123.300003,"beam, dark, polish",Opposed sliding rod. Tracks the fixed trunnion.,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Spindle,MZ_Pivot_R,HingeR,07  Pivot assemblies,7,660,5.65,-10.8,124.0,"char, dark",Turning upright and reinforced journal,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Sway_Bracing,MZ_Arm_R,ArmR,06  Right chopstick,33,924,5.785,-27.065376,124.462509,"char, dark",right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Tip_Pusher,MZ_Pusher_R,PushR,06  Right chopstick,10,360,5.28414,-38.821751,132.17775,"alloy, beam, char, dark, seal",Independent translating outer pusher,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Troughs,MZ_Arm_R,ArmR,09  Pipes and cables,70,1656,6.406735,-24.994999,130.20575,"alloy, beam, char, dark",Arm harness trays and strain relief,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_R_Truss_Fixings,MZ_Arm_R,ArmR,06  Right chopstick,192,3840,5.785,-26.574999,124.43,alloy,right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_R_Truss_Splices,MZ_Arm_R,ArmR,06  Right chopstick,63,1764,5.7975,-24.933748,122.352997,"char, dark, weld",right,"Pad 2 F16 photographs. Member section, pin and fastener sizes estimated."
+T2_Rear_Collars,MZ_Tower,Static,02  Structural supports,44,1232,0.0,8.6,69.362503,"alloy, beam, steel",masts,Flight 16 • visible outline. Section depths estimated.
+T2_Rear_Column,MZ_Tower,Static,02  Structural supports,8,224,0.0,8.6,77.599998,steel,"Primary column, four exposed steel box members",Flight 16 • visible outline. Section depths estimated.
+T2_Rear_SpliceFixings,MZ_Tower,Static,08  Mechanical details,224,4480,0.0,8.6,77.599998,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_Riser_Clamps,MZ_Tower,Static,08  Mechanical details,270,9672,-3.452008,4.020751,72.519997,"beam, dark",mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Riser_Flanges,MZ_Tower,Static,09  Pipes and cables,459,14484,-3.627165,3.80411,70.507095,"alloy, dark, seal, steel",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Roof_Splice_Details,MZ_Tower,Static,08  Mechanical details,141,3004,0.0,0.0,142.854736,"alloy, beam, dark, grate, steel",mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_SE_Chevrons,MZ_Tower,Static,01  Main structure,44,1232,4.300001,-4.300001,74.900002,beam,Main chevrons with reversed crown braces,SpaceX 19 December and 21 December catches • V-braces with topmost inverted
+T2_SE_Gussets,MZ_Tower,Static,02  Structural supports,220,4752,4.3,-4.3,74.900002,steel,masts,Flight 16 • visible outline. Section depths estimated.
+T2_SE_Node_Bolts,MZ_Tower,Static,08  Mechanical details,704,14080,4.300001,-4.300001,74.900002,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_SE_Transoms,MZ_Tower,Static,01  Main structure,83,1588,4.169158,-4.169158,74.894508,"beam, dark, steel",Girders at each gallery level,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Cabinets,MZ_SQD,SQD,10  Lighting and electrical,138,3824,-27.963295,2.018199,78.205948,"alloy, beam, brass, brick, char, dark, hatch, lamp, lens, seal, steel, vent, white",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_SQD_Face_Hardware,MZ_SQD_Tip,Head,11  Quick disconnect,28,576,-41.445663,-2.717584,79.741501,"alloy, brick, vent",sqd,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Fixed_Feed,MZ_Tower,Static,11  Quick disconnect,24,1376,-10.060066,2.82,81.815201,"beam, char, dark, seal, steel",sqd,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_SQD_Gallery,MZ_SQD,SQD,11  Quick disconnect,96,1152,-26.031504,1.724755,79.396912,"beam, dark, grate",sqd,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Journal,MZ_SQD,SQD,11  Quick disconnect,11,724,-12.0,2.8,80.099998,"char, dark",Quick-disconnect rotating spindle,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Lattice,MZ_SQD,SQD,11  Quick disconnect,34,952,-26.425755,0.017063,77.285378,char,sqd,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Longerons,MZ_SQD,SQD,11  Quick disconnect,54,1512,-26.570217,0.050359,77.261749,"char, dark",Tapered service truss on the west side,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Mount,MZ_Tower,Static,11  Quick disconnect,14,552,-8.820241,2.242285,77.371826,"beam, char, dark",Fixed outboard pivot support,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Moving_Couplings,MZ_SQD_Tip,Head,11  Quick disconnect,46,2680,-39.683338,-3.124448,79.660248,"alloy, beam, dark, hatch, lens, seal, steel, wire",sqd,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Moving_Feed,MZ_SQD_Tip,Head,11  Quick disconnect,19,1588,-37.241463,-3.6882,79.667252,"alloy, char, dark, polish, seal",Translating service interface carrier,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Plates,MZ_SQD,SQD,11  Quick disconnect,62,1928,-26.433643,-0.017102,77.270004,"alloy, char, dark",sqd,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Rack,MZ_SQD,SQD,11  Quick disconnect,41,1148,-26.653275,0.024464,77.28215,"beam, char, dark",sqd,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Ring_Studs,MZ_SQD,SQD,08  Mechanical details,128,2560,-12.0,2.8,77.600006,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Secondary_Services,MZ_SQD,SQD,09  Pipes and cables,8,992,-28.344847,0.410959,78.321999,"alloy, dark",pipe,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Splice_Studs,MZ_SQD,SQD,11  Quick disconnect,216,4320,-26.431801,-0.009125,77.270004,alloy,sqd,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Suspension,MZ_SQD,SQD,08  Mechanical details,4,48,-26.397497,1.324485,78.485001,dark,mech,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_SQD_Trunk_Fittings,MZ_SQD,SQD,08  Mechanical details,152,5872,-29.394848,0.417015,79.634773,"alloy, beam, char, dark, seal, steel",mech,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Trunk_Pipes,MZ_SQD,SQD,09  Pipes and cables,4,1152,-28.391056,0.389423,78.826004,"alloy, dark",Insulated silver risers and flexible transfer joints,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Trunnion_Rings,MZ_SQD,SQD,08  Mechanical details,16,3584,-12.0,2.8,77.600006,"alloy, beam",mech,Flight 16 • visible outline. Section depths estimated.
+T2_SQD_Utility_Rails,MZ_SQD,SQD,09  Pipes and cables,3,372,-28.128225,2.060269,78.924004,"alloy, wire",pipe,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_SW_Chevrons,MZ_Tower,Static,01  Main structure,44,1232,-4.300001,-4.300001,74.900002,beam,Main chevrons with reversed crown braces,SpaceX 19 December and 21 December catches • V-braces with topmost inverted
+T2_SW_Gussets,MZ_Tower,Static,02  Structural supports,220,4752,-4.3,-4.3,74.900002,steel,masts,Flight 16 • visible outline. Section depths estimated.
+T2_SW_Node_Bolts,MZ_Tower,Static,08  Mechanical details,704,14080,-4.300001,-4.300001,74.900002,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_SW_Transoms,MZ_Tower,Static,01  Main structure,83,1588,-4.169158,-4.169158,74.894508,"beam, dark, steel",Girders at each gallery level,Flight 16 • visible outline. Section depths estimated.
+T2_Service_Well,MZ_Tower,Static,03  Platforms and walkways,26,376,0.0,4.385,75.067749,"beam, dark",Rear service riser enclosure • sectional estimate,Flight 16 • visible outline. Section depths estimated.
+T2_Sheave_House,MZ_Tower,Static,01  Main structure,64,1552,0.0,0.0,143.040497,"beam, dark, plate, steel",Flat panel enclosure around the crown block,Flight 16 • visible outline. Section depths estimated.
+T2_Skirt_Panels,MZ_Tower,Static,01  Main structure,80,2208,0.0,-4.927557,5.1025,"concrete, dark, shield",Fixed silver armor and tapered blast apron,Flight 16 • visible outline. Section depths estimated.
+T2_Stair_Handrails,MZ_Tower,Static,03  Platforms and walkways,1475,17700,-0.961,1.24,74.319359,"beam, dark, safety, steel",access,Flight 16 • visible outline. Section depths estimated.
+T2_Stair_Handrails_02,MZ_Tower,Static,03  Platforms and walkways,43,516,-0.961,1.24,137.744354,"beam, dark, safety, steel",access,Flight 16 • visible outline. Section depths estimated.
+T2_Stair_Stringers,MZ_Tower,Static,03  Platforms and walkways,268,7504,0.0,1.27875,75.099998,"beam, steel",Pair of sloped structural stringers per flight,Flight 16 • visible outline. Section depths estimated.
+T2_Switchback_Treads,MZ_Tower,Static,03  Platforms and walkways,748,8976,0.0,1.235,75.302765,grate,Two runs of 17 treads at each level,Flight 16 • visible outline. Section depths estimated.
+T2_Top_Flood_Units,MZ_Tower,Static,10  Lighting and electrical,216,6336,0.0,0.0,144.939484,"alloy, beam, brick, char, dark, lamp, lens, seal, steel, white",power,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Vertical_Containment_1,MZ_Tower,Static,09  Pipes and cables,24,672,1.84139,7.441676,74.86425,"dark, steel",Utility ladder and conduit bundle,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Vertical_Containment_2,MZ_Tower,Static,09  Pipes and cables,24,672,-1.84139,7.441676,74.86425,"dark, steel",Utility ladder and conduit bundle,Service-equipment appearance estimated from photographed surface features. Internal routing not surveyed.
+T2_Well_Cladding,MZ_Tower,Static,03  Platforms and walkways,330,3960,-1.3375,3.9025,75.172501,"beam, corr, dark, grate, hatch, seal, steel",access,Flight 16 • visible outline. Section depths estimated.
+T2_West_Bearings,MZ_Carriage,Car,08  Mechanical details,84,1680,-10.165001,0.0,121.494995,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_West_Collars,MZ_Tower,Static,02  Structural supports,44,1232,-8.6,0.0,69.362503,"alloy, beam, steel",masts,Flight 16 • visible outline. Section depths estimated.
+T2_West_Column,MZ_Tower,Static,02  Structural supports,8,224,-8.6,0.0,77.599998,steel,"Primary column, four exposed steel box members",Flight 16 • visible outline. Section depths estimated.
+T2_West_Guide_Clips,MZ_Tower,Static,08  Mechanical details,528,11968,-9.57737,0.0,74.752502,"alloy, beam",mech,Flight 16 • visible outline. Section depths estimated.
+T2_West_Guideways,MZ_Tower,Static,02  Structural supports,6,168,-9.48875,0.0,74.900002,"alloy, dark, polish",Carriage skate track,Flight 16 • visible outline. Section depths estimated.
+T2_West_RollingStock,MZ_Carriage,Car,08  Mechanical details,72,5328,-10.165001,0.0,121.494995,"alloy, beam, char, seal",mech,Flight 16 • visible outline. Section depths estimated.
+T2_West_SpliceFixings,MZ_Tower,Static,08  Mechanical details,224,4480,-8.6,0.0,77.599998,alloy,mech,Flight 16 • visible outline. Section depths estimated.
+T2_West_Trucks,MZ_Carriage,Car,04  Vertical carriage,18,504,-10.450001,0.0,121.494995,"alloy, char, dark","Guide interface, estimated roller housing layout",Flight 16 • visible outline. Section depths estimated.

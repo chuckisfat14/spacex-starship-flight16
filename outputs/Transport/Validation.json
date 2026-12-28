@@ -1,0 +1,32 @@
+{
+ "blend": {
+  "objects": 134,
+  "meshes": 103,
+  "triangles": 91844,
+  "worstCornerDeltaM": 2.8991699210223487e-06,
+  "worstPivotDeltaM": 6.0691461855687405e-06,
+  "wheelBanks": 24,
+  "vehicleTyres": 96,
+  "maps": [
+   "GroundSupport_BaseColor.png",
+   "GroundSupport_Metallic.png",
+   "GroundSupport_Normal.png",
+   "GroundSupport_Roughness.png"
+  ]
+ },
+ "fbx": {
+  "objects": 134,
+  "meshes": 103,
+  "triangles": 91844,
+  "worstCornerDeltaM": 2.8991699210223487e-06,
+  "worstPivotDeltaM": 6.793883728396896e-06,
+  "wheelBanks": 24,
+  "vehicleTyres": 96,
+  "maps": [
+   "GroundSupport_BaseColor.png",
+   "GroundSupport_Metallic.png",
+   "GroundSupport_Normal.png",
+   "GroundSupport_Roughness.png"
+  ]
+ }
+}

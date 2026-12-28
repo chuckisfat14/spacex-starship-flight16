@@ -1,0 +1,618 @@
+{
+  "units": "metres",
+  "axes": "Z up, tower toward +Y, X lateral",
+  "studs_per_metre": 3.5,
+  "root": "B23_Booster",
+  "collection": "B23_SuperHeavy",
+  "ship": [
+    0,
+    0,
+    72.3
+  ],
+  "contactL": [
+    -4.82,
+    0,
+    64.7
+  ],
+  "contactR": [
+    4.82,
+    0,
+    64.7
+  ],
+  "engines": [
+    {
+      "id": 1,
+      "primary": "B23_E01_Core",
+      "socket": "B23_Exit_01",
+      "exit": [
+        0.0,
+        -1.1,
+        0.0
+      ],
+      "roblox": [
+        0.0,
+        0.0,
+        3.8500000000000005
+      ],
+      "clock_deg": 0,
+      "cluster": "Core",
+      "gimballed": true
+    },
+    {
+      "id": 2,
+      "primary": "B23_E02_Core",
+      "socket": "B23_Exit_02",
+      "exit": [
+        1.046162167924669,
+        0.3399186938124421,
+        0.0
+      ],
+      "roblox": [
+        3.661567587736342,
+        0.0,
+        -1.1897154283435474
+      ],
+      "clock_deg": 108,
+      "cluster": "Core",
+      "gimballed": true
+    },
+    {
+      "id": 3,
+      "primary": "B23_E03_Core",
+      "socket": "B23_Exit_03",
+      "exit": [
+        -1.0461621679246689,
+        0.33991869381244233,
+        0.0
+      ],
+      "roblox": [
+        -3.661567587736341,
+        0.0,
+        -1.1897154283435483
+      ],
+      "clock_deg": 252,
+      "cluster": "Core",
+      "gimballed": true
+    },
+    {
+      "id": 4,
+      "primary": "B23_E04_Inner",
+      "socket": "B23_Exit_04",
+      "exit": [
+        0.7818129957686168,
+        -2.4061729862267383,
+        0.3
+      ],
+      "roblox": [
+        2.736345485190159,
+        1.05,
+        8.421605451793583
+      ],
+      "clock_deg": 18,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 5,
+      "primary": "B23_E05_Inner",
+      "socket": "B23_Exit_05",
+      "exit": [
+        2.046812995768617,
+        -1.487096688299957,
+        0.3
+      ],
+      "roblox": [
+        7.163845485190159,
+        1.05,
+        5.20483840904985
+      ],
+      "clock_deg": 54,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 6,
+      "primary": "B23_E06_Inner",
+      "socket": "B23_Exit_06",
+      "exit": [
+        2.53,
+        -1.5491782009214017e-16,
+        0.3
+      ],
+      "roblox": [
+        8.854999999999999,
+        1.05,
+        5.422123703224906e-16
+      ],
+      "clock_deg": 90,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 7,
+      "primary": "B23_E07_Inner",
+      "socket": "B23_Exit_07",
+      "exit": [
+        2.046812995768617,
+        1.4870966882999566,
+        0.3
+      ],
+      "roblox": [
+        7.163845485190159,
+        1.05,
+        -5.204838409049848
+      ],
+      "clock_deg": 126,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 8,
+      "primary": "B23_E08_Inner",
+      "socket": "B23_Exit_08",
+      "exit": [
+        0.7818129957686172,
+        2.4061729862267383,
+        0.3
+      ],
+      "roblox": [
+        2.73634548519016,
+        1.05,
+        -8.421605451793583
+      ],
+      "clock_deg": 162,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 9,
+      "primary": "B23_E09_Inner",
+      "socket": "B23_Exit_09",
+      "exit": [
+        -0.7818129957686166,
+        2.4061729862267387,
+        0.3
+      ],
+      "roblox": [
+        -2.7363454851901583,
+        1.05,
+        -8.421605451793585
+      ],
+      "clock_deg": 198,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 10,
+      "primary": "B23_E10_Inner",
+      "socket": "B23_Exit_10",
+      "exit": [
+        -2.0468129957686165,
+        1.4870966882999572,
+        0.3
+      ],
+      "roblox": [
+        -7.163845485190158,
+        1.05,
+        -5.2048384090498505
+      ],
+      "clock_deg": 234,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 11,
+      "primary": "B23_E11_Inner",
+      "socket": "B23_Exit_11",
+      "exit": [
+        -2.53,
+        4.647534602764205e-16,
+        0.3
+      ],
+      "roblox": [
+        -8.854999999999999,
+        1.05,
+        -1.6266371109674717e-15
+      ],
+      "clock_deg": 270,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 12,
+      "primary": "B23_E12_Inner",
+      "socket": "B23_Exit_12",
+      "exit": [
+        -2.046812995768617,
+        -1.4870966882999563,
+        0.3
+      ],
+      "roblox": [
+        -7.163845485190159,
+        1.05,
+        5.204838409049847
+      ],
+      "clock_deg": 306,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 13,
+      "primary": "B23_E13_Inner",
+      "socket": "B23_Exit_13",
+      "exit": [
+        -0.7818129957686175,
+        -2.4061729862267383,
+        0.3
+      ],
+      "roblox": [
+        -2.7363454851901614,
+        1.05,
+        8.421605451793583
+      ],
+      "clock_deg": 342,
+      "cluster": "Inner",
+      "gimballed": true
+    },
+    {
+      "id": 14,
+      "primary": "B23_E14_Outer",
+      "socket": "B23_Exit_14",
+      "exit": [
+        0.6836186122258089,
+        -4.316198048400752,
+        0.5
+      ],
+      "roblox": [
+        2.392665142790331,
+        1.75,
+        15.106693169402632
+      ],
+      "clock_deg": 9,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 15,
+      "primary": "B23_E15_Outer",
+      "socket": "B23_Exit_15",
+      "exit": [
+        1.9839384838618193,
+        -3.893698510703168,
+        0.5
+      ],
+      "roblox": [
+        6.943784693516367,
+        1.75,
+        13.627944787461088
+      ],
+      "clock_deg": 27,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 16,
+      "primary": "B23_E16_Outer",
+      "socket": "B23_Exit_16",
+      "exit": [
+        3.090056633785213,
+        -3.090056633785213,
+        0.5
+      ],
+      "roblox": [
+        10.815198218248245,
+        1.75,
+        10.815198218248245
+      ],
+      "clock_deg": 45,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 17,
+      "primary": "B23_E17_Outer",
+      "socket": "B23_Exit_17",
+      "exit": [
+        3.8936985107031674,
+        -1.9839384838618195,
+        0.5
+      ],
+      "roblox": [
+        13.627944787461086,
+        1.75,
+        6.943784693516368
+      ],
+      "clock_deg": 63,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 18,
+      "primary": "B23_E18_Outer",
+      "socket": "B23_Exit_18",
+      "exit": [
+        4.316198048400752,
+        -0.6836186122258091,
+        0.5
+      ],
+      "roblox": [
+        15.106693169402632,
+        1.75,
+        2.392665142790332
+      ],
+      "clock_deg": 81,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 19,
+      "primary": "B23_E19_Outer",
+      "socket": "B23_Exit_19",
+      "exit": [
+        4.316198048400752,
+        0.6836186122258087,
+        0.5
+      ],
+      "roblox": [
+        15.106693169402632,
+        1.75,
+        -2.3926651427903303
+      ],
+      "clock_deg": 99,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 20,
+      "primary": "B23_E20_Outer",
+      "socket": "B23_Exit_20",
+      "exit": [
+        3.893698510703168,
+        1.9839384838618193,
+        0.5
+      ],
+      "roblox": [
+        13.627944787461088,
+        1.75,
+        -6.943784693516367
+      ],
+      "clock_deg": 117,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 21,
+      "primary": "B23_E21_Outer",
+      "socket": "B23_Exit_21",
+      "exit": [
+        3.090056633785213,
+        3.0900566337852124,
+        0.5
+      ],
+      "roblox": [
+        10.815198218248245,
+        1.75,
+        -10.815198218248243
+      ],
+      "clock_deg": 135,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 22,
+      "primary": "B23_E22_Outer",
+      "socket": "B23_Exit_22",
+      "exit": [
+        1.98393848386182,
+        3.8936985107031674,
+        0.5
+      ],
+      "roblox": [
+        6.94378469351637,
+        1.75,
+        -13.627944787461086
+      ],
+      "clock_deg": 153,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 23,
+      "primary": "B23_E23_Outer",
+      "socket": "B23_Exit_23",
+      "exit": [
+        0.6836186122258094,
+        4.316198048400752,
+        0.5
+      ],
+      "roblox": [
+        2.392665142790333,
+        1.75,
+        -15.106693169402632
+      ],
+      "clock_deg": 171,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 24,
+      "primary": "B23_E24_Outer",
+      "socket": "B23_Exit_24",
+      "exit": [
+        -0.6836186122258083,
+        4.316198048400752,
+        0.5
+      ],
+      "roblox": [
+        -2.392665142790329,
+        1.75,
+        -15.106693169402632
+      ],
+      "clock_deg": 189,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 25,
+      "primary": "B23_E25_Outer",
+      "socket": "B23_Exit_25",
+      "exit": [
+        -1.9839384838618188,
+        3.893698510703168,
+        0.5
+      ],
+      "roblox": [
+        -6.943784693516366,
+        1.75,
+        -13.627944787461088
+      ],
+      "clock_deg": 207,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 26,
+      "primary": "B23_E26_Outer",
+      "socket": "B23_Exit_26",
+      "exit": [
+        -3.0900566337852124,
+        3.0900566337852133,
+        0.5
+      ],
+      "roblox": [
+        -10.815198218248243,
+        1.75,
+        -10.815198218248247
+      ],
+      "clock_deg": 225,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 27,
+      "primary": "B23_E27_Outer",
+      "socket": "B23_Exit_27",
+      "exit": [
+        -3.8936985107031674,
+        1.9839384838618201,
+        0.5
+      ],
+      "roblox": [
+        -13.627944787461086,
+        1.75,
+        -6.9437846935163705
+      ],
+      "clock_deg": 243,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 28,
+      "primary": "B23_E28_Outer",
+      "socket": "B23_Exit_28",
+      "exit": [
+        -4.316198048400752,
+        0.6836186122258097,
+        0.5
+      ],
+      "roblox": [
+        -15.106693169402632,
+        1.75,
+        -2.392665142790334
+      ],
+      "clock_deg": 261,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 29,
+      "primary": "B23_E29_Outer",
+      "socket": "B23_Exit_29",
+      "exit": [
+        -4.316198048400752,
+        -0.6836186122258081,
+        0.5
+      ],
+      "roblox": [
+        -15.106693169402632,
+        1.75,
+        2.3926651427903285
+      ],
+      "clock_deg": 279,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 30,
+      "primary": "B23_E30_Outer",
+      "socket": "B23_Exit_30",
+      "exit": [
+        -3.8936985107031683,
+        -1.9839384838618188,
+        0.5
+      ],
+      "roblox": [
+        -13.62794478746109,
+        1.75,
+        6.943784693516366
+      ],
+      "clock_deg": 297,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 31,
+      "primary": "B23_E31_Outer",
+      "socket": "B23_Exit_31",
+      "exit": [
+        -3.0900566337852133,
+        -3.090056633785212,
+        0.5
+      ],
+      "roblox": [
+        -10.815198218248247,
+        1.75,
+        10.815198218248241
+      ],
+      "clock_deg": 315,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 32,
+      "primary": "B23_E32_Outer",
+      "socket": "B23_Exit_32",
+      "exit": [
+        -1.9839384838618204,
+        -3.8936985107031674,
+        0.5
+      ],
+      "roblox": [
+        -6.943784693516371,
+        1.75,
+        13.627944787461086
+      ],
+      "clock_deg": 333,
+      "cluster": "Outer",
+      "gimballed": false
+    },
+    {
+      "id": 33,
+      "primary": "B23_E33_Outer",
+      "socket": "B23_Exit_33",
+      "exit": [
+        -0.6836186122258099,
+        -4.316198048400752,
+        0.5
+      ],
+      "roblox": [
+        -2.3926651427903347,
+        1.75,
+        15.106693169402632
+      ],
+      "clock_deg": 351,
+      "cluster": "Outer",
+      "gimballed": false
+    }
+  ]
+}

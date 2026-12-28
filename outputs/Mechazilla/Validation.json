@@ -1,0 +1,1636 @@
+{
+  "project": "Starbase Tower 2, Flight 16",
+  "result": "PASS for listed offline checks",
+  "authoring": "Blender 5.3.0",
+  "scale": {
+    "blender_units": "metres",
+    "model_height_m": 146.3,
+    "studs_per_metre": 3.5,
+    "game_height_studs": 512.0500000000001,
+    "studio_axes": "(X, Z, -Y) * 3.5",
+    "visual_lods": 3
+  },
+  "scope": [
+    "Photographic reconstruction. Vehicle fit and transform errors measure the digital files only.",
+    "The supported carriage interval is 114.55 to 132.00 metres. No low deck lowering is tested in the delivered rig.",
+    "Exterior physical proxies approximate the silhouette. Gallery proxies approximate stairs and platforms.",
+    "The visual frame uses overlapping solid members. Geometry checks cover individual closed surfaces and asset-to-vehicle contacts.",
+    "Local Luau CLI tests use a CFrame and Instance harness. This record excludes live Studio import, device performance, multiplayer replication and player traversal."
+  ],
+  "organisation": {
+    "source_meshes": 255,
+    "rig_markers_controls": 36,
+    "motion_groups": 19,
+    "collections": {
+      "01  Main structure": 15,
+      "03  Platforms and walkways": 19,
+      "09  Pipes and cables": 20,
+      "04  Vertical carriage": 9,
+      "08  Mechanical details": 44,
+      "10  Lighting and electrical": 10,
+      "02  Structural supports": 18,
+      "05  Left chopstick": 51,
+      "07  Pivot assemblies": 6,
+      "06  Right chopstick": 51,
+      "11  Quick disconnect": 12
+    },
+    "atlas_regions": 26,
+    "lod0_member_coverage": "255 source objects each occur once in the consolidated export."
+  },
+  "checkpoints": [
+    {
+      "stage": 1,
+      "name": "Layout and proportions",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "GUIDE": {
+          "meshes": 42,
+          "triangles": 1632,
+          "vertices": 896
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "layout guides only"
+      ],
+      "largest_mesh_triangles": 576,
+      "world_bounds_m": [
+        [
+          -13.776236534118652,
+          -38.099998474121094,
+          0.0
+        ],
+        [
+          9.616652488708496,
+          9.616652488708496,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "Primary steelwork and shielding",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 47,
+          "triangles": 195952,
+          "vertices": 116216
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 14208,
+      "world_bounds_m": [
+        [
+          -11.426305770874023,
+          -10.23183536529541,
+          0.0
+        ],
+        [
+          11.426305770874023,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "Platforms, stairs and service access",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 66,
+          "triangles": 334036,
+          "vertices": 205184
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -11.426305770874023,
+          -10.23183536529541,
+          0.0
+        ],
+        [
+          11.426305770874023,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "Carriage, skates and traveling block",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 88,
+          "triangles": 391452,
+          "vertices": 236680
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -12.244380950927734,
+          -13.300000190734863,
+          0.0
+        ],
+        [
+          12.244380950927734,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "Left chopstick",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 145,
+          "triangles": 419264,
+          "vertices": 252324
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -12.244380950927734,
+          -40.290000915527344,
+          0.0
+        ],
+        [
+          12.244380950927734,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 6,
+      "name": "Right chopstick",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 202,
+          "triangles": 447076,
+          "vertices": 267968
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -12.244380950927734,
+          -40.290000915527344,
+          0.0
+        ],
+        [
+          12.244380950927734,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 7,
+      "name": "Mechanical rig and controls",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 218,
+          "triangles": 478368,
+          "vertices": 285416
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -14.333000183105469,
+          -40.290000915527344,
+          0.0
+        ],
+        [
+          12.244380950927734,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 8,
+      "name": "Service details and PBR surfacing",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 255,
+          "triangles": 580964,
+          "vertices": 344068
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -14.333000183105469,
+          -40.290000915527344,
+          0.0
+        ],
+        [
+          12.244380950927734,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 9,
+      "name": "LODs and collision proxies",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 255,
+          "triangles": 580964,
+          "vertices": 344068
+        },
+        "COL": {
+          "meshes": 244,
+          "triangles": 2928,
+          "vertices": 1952
+        },
+        "LOD1": {
+          "meshes": 21,
+          "triangles": 73372,
+          "vertices": 46732
+        },
+        "LOD2": {
+          "meshes": 19,
+          "triangles": 15384,
+          "vertices": 10068
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -14.333000183105469,
+          -40.290000915527344,
+          0.0
+        ],
+        [
+          12.244380950927734,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 10,
+      "name": "Animation and clearance tests",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 255,
+          "triangles": 580964,
+          "vertices": 344068
+        },
+        "COL": {
+          "meshes": 244,
+          "triangles": 2928,
+          "vertices": 1952
+        },
+        "LOD1": {
+          "meshes": 21,
+          "triangles": 73372,
+          "vertices": 46732
+        },
+        "LOD2": {
+          "meshes": 19,
+          "triangles": 15384,
+          "vertices": 10068
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -41.8931999206543,
+          -40.290000915527344,
+          0.0
+        ],
+        [
+          12.244380950927734,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    },
+    {
+      "stage": 11,
+      "name": "FBX, Studio handoff and final validation",
+      "result": "PASS",
+      "reopened": true,
+      "units": "m",
+      "levels": {
+        "LOD0": {
+          "meshes": 255,
+          "triangles": 580964,
+          "vertices": 344068
+        },
+        "COL": {
+          "meshes": 244,
+          "triangles": 2928,
+          "vertices": 1952
+        },
+        "LOD1": {
+          "meshes": 21,
+          "triangles": 73372,
+          "vertices": 46732
+        },
+        "LOD2": {
+          "meshes": 19,
+          "triangles": 15384,
+          "vertices": 10068
+        }
+      },
+      "checks": [
+        "closed edge pairs and consistent winding",
+        "finite transforms and applied scale",
+        "positive volume and nonzero faces",
+        "contact and alignment datums",
+        "scene collections",
+        "per-object triangle count",
+        "one material and UV set in unit square"
+      ],
+      "largest_mesh_triangles": 17708,
+      "world_bounds_m": [
+        [
+          -41.8931999206543,
+          -40.290000915527344,
+          0.0
+        ],
+        [
+          12.244380950927734,
+          11.426305770874023,
+          146.3000030517578
+        ]
+      ]
+    }
+  ],
+  "animation": {
+    "result": "PASS",
+    "frames": 571,
+    "fps": 30,
+    "period_frames": 570,
+    "cycle_seconds": 19,
+    "controls": 11,
+    "max_abs_error": {
+      "action_channel": 1.4153893658885863e-05,
+      "service_center_m": 1.2212990259996125e-05,
+      "bearing_center_m": 1.52587890625e-05,
+      "rope_length_m": 2.0257409289570205e-05,
+      "ram_vector": 2.457562461863554e-07,
+      "loop_matrix": 0.0
+    },
+    "actuator_span_m": [
+      10.581193222596573,
+      12.694542231740762
+    ],
+    "samples": {
+      "1": {
+        "rail_height_m": 132.0,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "31": {
+        "rail_height_m": 132.0,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "34": {
+        "rail_height_m": 132.0,
+        "left_deg": -0.24650000000000008,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "61": {
+        "rail_height_m": 132.0,
+        "left_deg": -17.0,
+        "right_deg": 15.659133984545853,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "91": {
+        "rail_height_m": 132.0,
+        "left_deg": -34.0,
+        "right_deg": 34.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "121": {
+        "rail_height_m": 132.0,
+        "left_deg": -34.0,
+        "right_deg": 34.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "151": {
+        "rail_height_m": 132.0,
+        "left_deg": -17.0,
+        "right_deg": 17.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "181": {
+        "rail_height_m": 132.0,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "211": {
+        "rail_height_m": 132.0,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "256": {
+        "rail_height_m": 123.275,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          84.72500610351562
+        ]
+      },
+      "301": {
+        "rail_height_m": 114.55,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          76.0
+        ]
+      },
+      "345": {
+        "rail_height_m": 114.55,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": 0.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          0.0,
+          -24.799999237060547,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          76.0
+        ]
+      },
+      "361": {
+        "rail_height_m": 114.55,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": 0.0,
+        "sqd_retract_m": 0.0,
+        "face_center": [
+          0.0,
+          -28.799999237060547,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          76.0
+        ]
+      },
+      "391": {
+        "rail_height_m": 114.55,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": 0.0,
+        "sqd_retract_m": 0.0,
+        "face_center": [
+          0.0,
+          -28.799999237060547,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          76.0
+        ]
+      },
+      "407": {
+        "rail_height_m": 114.55,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": 0.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          0.0,
+          -24.799999237060547,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          76.0
+        ]
+      },
+      "451": {
+        "rail_height_m": 114.55,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          76.0
+        ]
+      },
+      "496": {
+        "rail_height_m": 123.275,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          84.72499084472656
+        ]
+      },
+      "541": {
+        "rail_height_m": 132.0,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      },
+      "571": {
+        "rail_height_m": 132.0,
+        "left_deg": 0.0,
+        "right_deg": 0.0,
+        "sqd_deg": -103.0,
+        "sqd_retract_m": 4.0,
+        "face_center": [
+          -41.59202575683594,
+          -2.683793783187866,
+          80.0999984741211
+        ],
+        "ship_base": [
+          0.0,
+          -33.5,
+          93.44999694824219
+        ]
+      }
+    }
+  },
+  "installed_vehicle_fit": {
+    "source": [
+      "Mechazilla_Tower2.blend",
+      "Ship43.blend",
+      "Booster23.blend"
+    ],
+    "meshes": [
+      255,
+      242,
+      110
+    ],
+    "packed_maps": 4,
+    "method": "BVH triangle intersections in vehicle coordinates. Only active visual meshes. No collision proxies or presentation collections.",
+    "ship_caught": {
+      "root_xyz_m": [
+        0.0,
+        -33.5,
+        93.44999694824219
+      ],
+      "bearing_differences_m": [
+        0.0,
+        0.0
+      ],
+      "contact_pairs": [
+        [
+          "S43_Catch_L",
+          "T2_L_Contact_Tread"
+        ],
+        [
+          "S43_Catch_R",
+          "T2_R_Contact_Tread"
+        ]
+      ]
+    },
+    "ship_serviced": {
+      "root_xyz_m": [
+        0.0,
+        -33.5,
+        76.0
+      ],
+      "bearing_differences_m": [
+        0.0,
+        0.0
+      ],
+      "contact_pairs": [
+        [
+          "S43_Catch_L",
+          "T2_L_Contact_Tread"
+        ],
+        [
+          "S43_Catch_R",
+          "T2_R_Contact_Tread"
+        ],
+        [
+          "S43_Umbilical",
+          "T2_SQD_Moving_Couplings"
+        ],
+        [
+          "S43_Umbilical",
+          "T2_SQD_Moving_Feed"
+        ]
+      ]
+    },
+    "ship_above_by_1mm": [],
+    "liftoff_initial": [
+      [
+        "S43_Umbilical",
+        "T2_SQD_Moving_Couplings"
+      ],
+      [
+        "S43_Umbilical",
+        "T2_SQD_Moving_Feed"
+      ]
+    ],
+    "liftoff": {
+      "frames_tested": 61,
+      "unexpected_contacts": [],
+      "movement": "Rail 114.55 m, both arms open 34 degrees, quick disconnect frames 391 to 451. Stack held during 4 m tip withdrawal, then animated upwards 2.7 times elapsed seconds squared (illustrative)."
+    },
+    "booster_caught": {
+      "root_xyz_m": [
+        0.0,
+        -33.5,
+        64.30000305175781
+      ],
+      "bearing_differences_m": [
+        0.0,
+        0.0
+      ],
+      "contact_pairs": [
+        [
+          "B23_Fin_L",
+          "T2_L_Contact_Tread"
+        ],
+        [
+          "B23_Fin_R",
+          "T2_R_Contact_Tread"
+        ]
+      ]
+    },
+    "booster_above_by_1mm": []
+  },
+  "ship_motion_and_parked_clearance": {
+    "launch": {
+      "LOD0": {
+        "distance_m": 16.34774084732531,
+        "object": "T2_L_Contact_Tread"
+      },
+      "COL": {
+        "distance_m": 16.346739939461145,
+        "object": "MZ2_COL_Pad_L"
+      },
+      "LOD1": {
+        "distance_m": 16.34774104362661,
+        "object": "MZ2_L1_ArmL"
+      },
+      "LOD2": {
+        "distance_m": 16.347741001511306,
+        "object": "MZ2_L2_ArmL"
+      }
+    },
+    "ship": {
+      "ship_file": "Ship43 checkpoint 8",
+      "tower_meshes": 255,
+      "ship_meshes": 242,
+      "frames_checked": 270,
+      "candidate_pairs": 249,
+      "contacts": [
+        [
+          "T2_L_Contact_Tread",
+          "S43_Catch_L"
+        ],
+        [
+          "T2_R_Contact_Tread",
+          "S43_Catch_R"
+        ],
+        [
+          "T2_SQD_Moving_Couplings",
+          "S43_Umbilical"
+        ],
+        [
+          "T2_SQD_Moving_Feed",
+          "S43_Umbilical"
+        ]
+      ],
+      "unexpected": [],
+      "method": "Mesh surface intersection in Ship-local coordinates with both captured datums aligned. Repeated relative transforms cached to 0.01 mm."
+    }
+  },
+  "launch_aperture": {
+    "description": "Full projected-triangle radial clearance about the vertical launch axis during connector release. Arm and shoe channels held open. Vehicle removed. Frame timing is an animation choice.",
+    "rail_height_m": 114.55,
+    "open_each_deg": 34.0,
+    "axis_xy_m": [
+      0,
+      -33.5
+    ],
+    "fully_parked_radius_m": {
+      "LOD0": 16.347740869879303,
+      "LOD1": 16.347741054690047,
+      "LOD2": 16.347741008596618,
+      "COL": 16.346740065040944
+    },
+    "minimum_after_full_retraction_m": {
+      "LOD0": 7.718619619492032,
+      "LOD1": 7.718619619492032,
+      "LOD2": 7.736542465283867,
+      "COL": 7.658666562456204
+    },
+    "samples": 61,
+    "release_radius_m": {
+      "391": {
+        "LOD0": 4.703218604404079,
+        "LOD1": 4.703218604404079,
+        "LOD2": 4.703218604404079,
+        "COL": 4.704998016357422
+      },
+      "392": {
+        "LOD0": 4.7481100174541195,
+        "LOD1": 4.7481100174541195,
+        "LOD2": 4.7481100174541195,
+        "COL": 4.749919891357422
+      },
+      "393": {
+        "LOD0": 4.874980088476978,
+        "LOD1": 4.874980088476978,
+        "LOD2": 4.874980088476978,
+        "COL": 4.876873016357422
+      },
+      "394": {
+        "LOD0": 5.072124906973626,
+        "LOD1": 5.072124906973626,
+        "LOD2": 5.072124906973626,
+        "COL": 5.074138641357422
+      },
+      "395": {
+        "LOD0": 5.327839008176415,
+        "LOD1": 5.327839008176415,
+        "LOD2": 5.327839008176415,
+        "COL": 5.329996109008789
+      },
+      "396": {
+        "LOD0": 5.630420574420609,
+        "LOD1": 5.630420574420609,
+        "LOD2": 5.630420574420609,
+        "COL": 5.632730484008789
+      },
+      "397": {
+        "LOD0": 5.968158947917402,
+        "LOD1": 5.968158947917402,
+        "LOD2": 5.968158947917402,
+        "COL": 5.970621109008789
+      },
+      "398": {
+        "LOD0": 6.329344149511838,
+        "LOD1": 6.329344149511838,
+        "LOD2": 6.329344149511838,
+        "COL": 6.331951141357422
+      },
+      "399": {
+        "LOD0": 6.702257877997231,
+        "LOD1": 6.702257877997231,
+        "LOD2": 6.702257877997231,
+        "COL": 6.704998016357422
+      },
+      "400": {
+        "LOD0": 7.075185644581113,
+        "LOD1": 7.075185644581113,
+        "LOD2": 7.075185644581113,
+        "COL": 7.078044891357422
+      },
+      "401": {
+        "LOD0": 7.436409793909286,
+        "LOD1": 7.436409793909286,
+        "LOD2": 7.436409793909286,
+        "COL": 7.439373016357422
+      },
+      "402": {
+        "LOD0": 7.774211931412169,
+        "LOD1": 7.774211931412169,
+        "LOD2": 7.774211931412169,
+        "COL": 7.777263641357422
+      },
+      "403": {
+        "LOD0": 8.076875220017355,
+        "LOD1": 8.076875220017355,
+        "LOD2": 8.076875220017355,
+        "COL": 8.079999923706055
+      },
+      "404": {
+        "LOD0": 8.332677038993303,
+        "LOD1": 8.332677038993303,
+        "LOD2": 8.332677038993303,
+        "COL": 8.335859298706055
+      },
+      "405": {
+        "LOD0": 8.529898738821867,
+        "LOD1": 8.529898738821867,
+        "LOD2": 8.529898738821867,
+        "COL": 8.533123016357422
+      },
+      "406": {
+        "LOD0": 8.656823928076387,
+        "LOD1": 8.656823928076387,
+        "LOD2": 8.656823928076387,
+        "COL": 8.660074234008789
+      },
+      "407": {
+        "LOD0": 8.701738681754309,
+        "LOD1": 8.701738681754309,
+        "LOD2": 8.701738681754309,
+        "COL": 8.704998016357422
+      },
+      "410": {
+        "LOD0": 8.402450408813174,
+        "LOD1": 8.402450632455956,
+        "LOD2": 8.402452646472524,
+        "COL": 8.40745058571967
+      },
+      "415": {
+        "LOD0": 7.8126714103672255,
+        "LOD1": 7.812671489418666,
+        "LOD2": 7.836671477582402,
+        "COL": 7.729588699554682
+      },
+      "420": {
+        "LOD0": 11.205645359084592,
+        "LOD1": 11.2187143223278,
+        "LOD2": 11.322316823302424,
+        "COL": 11.251308185145566
+      },
+      "425": {
+        "LOD0": 16.347740869879303,
+        "LOD1": 16.347741054690047,
+        "LOD2": 16.347741008596618,
+        "COL": 16.346740065040944
+      },
+      "430": {
+        "LOD0": 16.347740869879303,
+        "LOD1": 16.347741054690047,
+        "LOD2": 16.347741008596618,
+        "COL": 16.346740065040944
+      },
+      "435": {
+        "LOD0": 16.347740869879303,
+        "LOD1": 16.347741054690047,
+        "LOD2": 16.347741008596618,
+        "COL": 16.346740065040944
+      },
+      "440": {
+        "LOD0": 16.347740869879303,
+        "LOD1": 16.347741054690047,
+        "LOD2": 16.347741008596618,
+        "COL": 16.346740065040944
+      },
+      "445": {
+        "LOD0": 16.347740869879303,
+        "LOD1": 16.347741054690047,
+        "LOD2": 16.347741008596618,
+        "COL": 16.346740065040944
+      },
+      "450": {
+        "LOD0": 16.347740869879303,
+        "LOD1": 16.347741054690047,
+        "LOD2": 16.347741008596618,
+        "COL": 16.346740065040944
+      },
+      "451": {
+        "LOD0": 16.347740869879303,
+        "LOD1": 16.347741054690047,
+        "LOD2": 16.347741008596618,
+        "COL": 16.346740065040944
+      }
+    }
+  },
+  "fbx_checks": [
+    "Parsed FBX 7400, Y up, 100 cm unit metadata, one material, relative PNG paths, finite vectors and one UV set in [0, 1].",
+    "Checked triangle winding indices and nonzero triangle areas. Verified all object names, dimensions and centres through both Blender FBX importers.",
+    "Baked rigid rig tested at zero import frame offset for all 571 frames."
+  ],
+  "fbx": {
+    "LOD0": {
+      "binary": {
+        "version": 7400,
+        "unit_scale_cm": 100.0,
+        "up_axis": "+Y",
+        "horizontal_axes": "X, -Z",
+        "max_size_error_studs": 2.709448244786472e-05,
+        "mapped_textures": [
+          "MZ2_Surface_BaseColor.png",
+          "MZ2_Surface_Metallic.png",
+          "MZ2_Surface_Normal.png",
+          "MZ2_Surface_Roughness.png"
+        ],
+        "raw_meshes": 47,
+        "raw_nodes": 47,
+        "raw_materials": 1
+      },
+      "native": {
+        "objects": 47,
+        "triangles": 580964,
+        "max_triangles": 19000,
+        "height_studs": 512.050048828125,
+        "max_mesh_bounds_error_studs": 7.647656252629531e-05
+      },
+      "legacy": {
+        "objects": 47,
+        "triangles": 580964,
+        "max_triangles": 19000,
+        "height_studs": 512.050048828125,
+        "max_mesh_bounds_error_studs": 7.647656252629531e-05
+      }
+    },
+    "LOD2": {
+      "binary": {
+        "version": 7400,
+        "unit_scale_cm": 100.0,
+        "up_axis": "+Y",
+        "horizontal_axes": "X, -Z",
+        "max_size_error_studs": 3.608367919127886e-06,
+        "mapped_textures": [
+          "MZ2_Surface_BaseColor.png",
+          "MZ2_Surface_Metallic.png",
+          "MZ2_Surface_Normal.png",
+          "MZ2_Surface_Roughness.png"
+        ],
+        "raw_meshes": 19,
+        "raw_nodes": 19,
+        "raw_materials": 1
+      },
+      "native": {
+        "objects": 19,
+        "triangles": 15384,
+        "max_triangles": 9404,
+        "height_studs": 512.0499877929688,
+        "max_mesh_bounds_error_studs": 3.480859375315504e-05
+      },
+      "legacy": {
+        "objects": 19,
+        "triangles": 15384,
+        "max_triangles": 9404,
+        "height_studs": 512.0499877929688,
+        "max_mesh_bounds_error_studs": 3.480859375315504e-05
+      }
+    },
+    "COL_Exterior": {
+      "binary": {
+        "version": 7400,
+        "unit_scale_cm": 100.0,
+        "up_axis": "+Y",
+        "horizontal_axes": "X, -Z",
+        "max_size_error_studs": 1.2135543840940954e-06,
+        "mapped_textures": [
+          "MZ2_Surface_BaseColor.png",
+          "MZ2_Surface_Metallic.png",
+          "MZ2_Surface_Normal.png",
+          "MZ2_Surface_Roughness.png"
+        ],
+        "raw_meshes": 33,
+        "raw_nodes": 33,
+        "raw_materials": 1
+      },
+      "native": {
+        "objects": 33,
+        "triangles": 396,
+        "max_triangles": 12,
+        "height_studs": 508.2000141143799,
+        "max_mesh_bounds_error_studs": 3.888720702605042e-05
+      },
+      "legacy": {
+        "objects": 33,
+        "triangles": 396,
+        "max_triangles": 12,
+        "height_studs": 508.2000141143799,
+        "max_mesh_bounds_error_studs": 3.888720702605042e-05
+      }
+    },
+    "COL_Galleries": {
+      "binary": {
+        "version": 7400,
+        "unit_scale_cm": 100.0,
+        "up_axis": "+Y",
+        "horizontal_axes": "X, -Z",
+        "max_size_error_studs": 1.2135543840940954e-06,
+        "mapped_textures": [
+          "MZ2_Surface_BaseColor.png",
+          "MZ2_Surface_Metallic.png",
+          "MZ2_Surface_Normal.png",
+          "MZ2_Surface_Roughness.png"
+        ],
+        "raw_meshes": 243,
+        "raw_nodes": 243,
+        "raw_materials": 1
+      },
+      "native": {
+        "objects": 243,
+        "triangles": 2916,
+        "max_triangles": 12,
+        "height_studs": 508.19998359680176,
+        "max_mesh_bounds_error_studs": 3.785156252433808e-05
+      },
+      "legacy": {
+        "objects": 243,
+        "triangles": 2916,
+        "max_triangles": 12,
+        "height_studs": 508.19998359680176,
+        "max_mesh_bounds_error_studs": 3.785156252433808e-05
+      }
+    },
+    "RigidRig": {
+      "binary": {
+        "version": 7400,
+        "unit_scale_cm": 100.0,
+        "up_axis": "+Y",
+        "horizontal_axes": "X, -Z",
+        "max_size_error_studs": 0.0,
+        "mapped_textures": [
+          "MZ2_Surface_BaseColor.png",
+          "MZ2_Surface_Metallic.png",
+          "MZ2_Surface_Normal.png",
+          "MZ2_Surface_Roughness.png"
+        ],
+        "raw_meshes": 255,
+        "raw_nodes": 291,
+        "raw_materials": 1
+      },
+      "native": {
+        "objects": 255,
+        "triangles": 580964,
+        "max_triangles": 17708,
+        "height_studs": 512.0499954223633,
+        "max_mesh_bounds_error_studs": 8.422363281113121e-05,
+        "max_animated_contact_error_studs": 9.77225376697502e-05,
+        "frame_samples": 571
+      },
+      "legacy": {
+        "objects": 255,
+        "triangles": 580964,
+        "max_triangles": 17708,
+        "height_studs": 512.0499954223633,
+        "max_mesh_bounds_error_studs": 8.846539306617274e-05,
+        "max_animated_contact_error_studs": 9.837186400014974e-05,
+        "frame_samples": 571
+      }
+    },
+    "LOD1": {
+      "binary": {
+        "version": 7400,
+        "unit_scale_cm": 100.0,
+        "up_axis": "+Y",
+        "horizontal_axes": "X, -Z",
+        "max_size_error_studs": 2.697827147812859e-05,
+        "mapped_textures": [
+          "MZ2_Surface_BaseColor.png",
+          "MZ2_Surface_Metallic.png",
+          "MZ2_Surface_Normal.png",
+          "MZ2_Surface_Roughness.png"
+        ],
+        "raw_meshes": 21,
+        "raw_nodes": 21,
+        "raw_materials": 1
+      },
+      "native": {
+        "objects": 21,
+        "triangles": 73372,
+        "max_triangles": 16716,
+        "height_studs": 512.0499877929688,
+        "max_mesh_bounds_error_studs": 3.848437501119406e-05
+      },
+      "legacy": {
+        "objects": 21,
+        "triangles": 73372,
+        "max_triangles": 16716,
+        "height_studs": 512.0499877929688,
+        "max_mesh_bounds_error_studs": 3.848437501119406e-05
+      }
+    }
+  },
+  "luau_offline": {
+    "verification": "Official Luau CLI, modelled CFrame and Instance operations, compared to packed Blender matrices",
+    "result": "PASS",
+    "frames": 571,
+    "samples": {
+      "meshes": 11189,
+      "datums": 2284,
+      "colliders": 198
+    },
+    "max_absolute_deviation": {
+      "meshes": 5.0790325346383725e-05,
+      "datums": 6.021978015269269e-05,
+      "colliders": 2.2555186546924233e-05
+    },
+    "note": "Offline transform test covers 3 visual LODs and the exterior proxies. Engine import and multiplayer timing are separate.",
+    "luau_cli": "0.751",
+    "coverage": "All three levels sampled across the cycle. LOD2 visual and four datum transforms compared on all 571 frames. LOD0 and LOD1 on five key frames each. Exterior boxes on six frames. Both collider counts checked."
+  },
+  "png_headers_and_crc": {
+    "Previews/Arms.png": {
+      "size_pixels": [
+        2320,
+        1536
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Carriage.png": {
+      "size_pixels": [
+        2400,
+        1540
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Catch.png": {
+      "size_pixels": [
+        2400,
+        1512
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Clear.png": {
+      "size_pixels": [
+        2400,
+        1512
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Couplings.png": {
+      "size_pixels": [
+        2048,
+        1440
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Electrical.png": {
+      "size_pixels": [
+        2112,
+        1408
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Service.png": {
+      "size_pixels": [
+        2376,
+        1312
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Stairs.png": {
+      "size_pixels": [
+        1920,
+        1600
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Tower2.png": {
+      "size_pixels": [
+        1710,
+        2900
+      ],
+      "mode": "RGB"
+    },
+    "Previews/Wide.png": {
+      "size_pixels": [
+        1734,
+        2740
+      ],
+      "mode": "RGB"
+    },
+    "Progress.png": {
+      "size_pixels": [
+        740,
+        1420
+      ],
+      "mode": "RGB"
+    },
+    "Textures/MZ2_Surface_BaseColor.png": {
+      "size_pixels": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "Textures/MZ2_Surface_Metallic.png": {
+      "size_pixels": [
+        4096,
+        4096
+      ],
+      "mode": "L"
+    },
+    "Textures/MZ2_Surface_Normal.png": {
+      "size_pixels": [
+        4096,
+        4096
+      ],
+      "mode": "RGB"
+    },
+    "Textures/MZ2_Surface_Roughness.png": {
+      "size_pixels": [
+        4096,
+        4096
+      ],
+      "mode": "L"
+    }
+  },
+  "motion_preview": {
+    "name": "Tower2_Motion.mp4",
+    "size_bytes": 14700012,
+    "frames": 570,
+    "frame_rate": 30.0,
+    "width": 1280,
+    "height": 720
+  },
+  "documentation": {
+    "local_links": 47,
+    "local_targets": 32,
+    "documents": [
+      "Guide.md",
+      "Progress.md",
+      "References.md",
+      "Roblox/StudioGuide.md"
+    ],
+    "example_blocks_run_offline": 3
+  },
+  "files_excluding_this_report": {
+    "FBX/Tower2_COL_Exterior.fbx": {
+      "bytes": 152476,
+      "sha256": "7310ecb6c3020fe3f4d88b1bc74ac688e8d87c697314301489d03163f125976b"
+    },
+    "FBX/Tower2_COL_Galleries.fbx": {
+      "bytes": 981708,
+      "sha256": "bfbdc4cf7948268a9366a735d9e41237da8dd48db8039dd15c7768487b13d092"
+    },
+    "FBX/Tower2_LOD0.fbx": {
+      "bytes": 24303116,
+      "sha256": "9e8864d57930f9980e41e11c2d81d6a2f8d9c34f4ba79cfd144d05bc13c4125e"
+    },
+    "FBX/Tower2_LOD1.fbx": {
+      "bytes": 3179164,
+      "sha256": "18c24d4614947a820b7f68243efabbaf8d4885469dfa7cef5d4b623cf3c4847f"
+    },
+    "FBX/Tower2_LOD2.fbx": {
+      "bytes": 758940,
+      "sha256": "49be9333f5601ffd5bb4a3615c66604a9f9b724b9bba35a852aa9d06d3d6a21d"
+    },
+    "FBX/Tower2_RigidRig.fbx": {
+      "bytes": 13429452,
+      "sha256": "b4abe12f1a0d569c50bb2ff734614f10bcab921bf18a5f4d2f176455e75a653d"
+    },
+    "Guide.md": {
+      "bytes": 9793,
+      "sha256": "e3c5d418d5478ac9b5a9657b4ba00064f28f5fce61f34353ca89995516bdd944"
+    },
+    "Mechazilla_Tower2.blend": {
+      "bytes": 55301664,
+      "sha256": "64e4ea1d55fabb52345c9924ef0c9ae626f381c3fa56959b8247b8dc79cd29cd"
+    },
+    "Previews/Arms.png": {
+      "bytes": 3870589,
+      "sha256": "cf2542b25c077aad23528866acf7581402f003eb8e16777f161dba25b5fac1aa"
+    },
+    "Previews/Carriage.png": {
+      "bytes": 4697610,
+      "sha256": "1e886676d4e7bb025473da11caaa9f53bffcc44022cf1db46a4706ef97a777ad"
+    },
+    "Previews/Catch.png": {
+      "bytes": 3811695,
+      "sha256": "b69410298c068c99ed7a30eff49af91f62aef2588e24276bbfc8a1a5bbd22171"
+    },
+    "Previews/Clear.png": {
+      "bytes": 3787874,
+      "sha256": "db75d155da57c308132edc2f92fd877387ca9f919488de77b5b563e415d06cd0"
+    },
+    "Previews/Couplings.png": {
+      "bytes": 2916442,
+      "sha256": "9211a127e9845a970b0400acb245a0ba6138e16bd3ac0f4237161f4ab76cce12"
+    },
+    "Previews/Electrical.png": {
+      "bytes": 2872508,
+      "sha256": "b3df255b1c8a729a264d0e84e9e1c2d6144d18e9ad85d260d43575b88f4aaf3c"
+    },
+    "Previews/Service.png": {
+      "bytes": 3047705,
+      "sha256": "e32e8a62532024c1efa279bb94fe1310125f0ebfe0effa88f845e6e56fe069d8"
+    },
+    "Previews/Stairs.png": {
+      "bytes": 3394166,
+      "sha256": "9f32897c7cb752514ebb4cea195129d2005a1f72e02504962b4ed03a443d9158"
+    },
+    "Previews/Tower2.png": {
+      "bytes": 4210689,
+      "sha256": "5fa5088a66d5d2ba55b5992c1a8698fd8803f0c83e1b1cd747421db56861ad05"
+    },
+    "Previews/Tower2_Motion.mp4": {
+      "bytes": 14700012,
+      "sha256": "36317bd7b9094730f3d2ff8520eebc9c464d181a3b18bf2cadefb1303bb5fd4e"
+    },
+    "Previews/Wide.png": {
+      "bytes": 4138219,
+      "sha256": "8306f2be3a16a6fef9bfdaac344139b9ee276cd64bbf1c40b82ced7da3ea64ac"
+    },
+    "Progress.md": {
+      "bytes": 1807,
+      "sha256": "9ab5542eb43da748b5ab552553391e36a859e8449fcd7a91cc62af106f57bc96"
+    },
+    "Progress.png": {
+      "bytes": 392613,
+      "sha256": "6b4b6920d7861f1935094865f762d48ac4e4c1496f5419ae667e960b1d2177ab"
+    },
+    "Reference/Components.csv": {
+      "bytes": 50885,
+      "sha256": "977457bf91da42723f41aba4e19fa09f704fb9c9a457707fafaa570043f31a41"
+    },
+    "Reference/Pivots.csv": {
+      "bytes": 4075,
+      "sha256": "8734e29d917c605563c15a92a4c88ede70a8c7337f81631b3ca08027fc73effb"
+    },
+    "Reference/Rig.json": {
+      "bytes": 380163,
+      "sha256": "cd89d7c2f290b2a26e56dfda1496ee2cbaf948382a55a018a2e4dfd17b166d93"
+    },
+    "References.md": {
+      "bytes": 9840,
+      "sha256": "772af520f76731f48447055af26eb4e8f7a217a95e61e22352f193b12ec7932b"
+    },
+    "Roblox/MechazillaController.luau": {
+      "bytes": 51178,
+      "sha256": "54b10f24fc682804d41e2eff9d4b0fa633d7ecdf471a44817b338f0aa6c6002e"
+    },
+    "Roblox/StudioGuide.md": {
+      "bytes": 9001,
+      "sha256": "6529c0c11e4910fefdcb4ef9d3295429d330add87001dd2674d0c2f5769e7a0e"
+    },
+    "Textures/MZ2_Surface_BaseColor.png": {
+      "bytes": 14746572,
+      "sha256": "5d1e75026f37d4f2e8064f4ac57cd3f84435ac7f9d166476dc80da71065f9901"
+    },
+    "Textures/MZ2_Surface_Metallic.png": {
+      "bytes": 6135828,
+      "sha256": "03a61e4b0af3372e8cc17d51826733a5358813c3e99082145ad0178593a78dc0"
+    },
+    "Textures/MZ2_Surface_Normal.png": {
+      "bytes": 15968228,
+      "sha256": "fe941592498ca3ea84d918b9064a350eb20a512041781dee1edabb59210202cc"
+    },
+    "Textures/MZ2_Surface_Roughness.png": {
+      "bytes": 10398393,
+      "sha256": "49ef53b4a0e1b24ec890728a9bda794ded8ac999587073d2c7eca61210ac9a44"
+    }
+  }
+}

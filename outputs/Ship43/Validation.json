@@ -1,0 +1,1176 @@
+{
+  "stage_records": [
+    {
+      "height": 52.1,
+      "diameter": 9.0,
+      "studs_per_metre": 3.5,
+      "barrel_top": 38.43,
+      "estimated_profile_radius": 24.85203457446809,
+      "crown_radius": 0.74,
+      "nose_stations": [
+        38.43,
+        40.15,
+        41.95,
+        43.8,
+        45.65,
+        47.52,
+        49.32,
+        50.71,
+        52.1
+      ],
+      "catch_x": [
+        -4.82,
+        4.82
+      ],
+      "catch_z": 38.55,
+      "qd": [
+        0,
+        4.7,
+        4.1
+      ],
+      "forward": [
+        [
+          4.405,
+          42.13
+        ],
+        [
+          7.13,
+          41.39
+        ],
+        [
+          7.13,
+          43.48
+        ],
+        [
+          2.703640000000001,
+          48.25
+        ]
+      ],
+      "aft": [
+        [
+          5.015,
+          0.045
+        ],
+        [
+          8.27,
+          0.045
+        ],
+        [
+          8.27,
+          7.25
+        ],
+        [
+          5.015,
+          12.63
+        ]
+      ],
+      "fit_meshes": 5,
+      "hinge_min_clearance_m": 0.10592320234310248,
+      "material": "Temporary swatches",
+      "datums": 5,
+      "scale": "metres",
+      "watertight": true,
+      "stage": 1,
+      "title": "Scale and silhouette",
+      "summary": "The 52.10 m envelope, 9 m diameter, 5 closed study meshes, 5 datums and four hinge origins passed. Minimum forward axis clearance is 106 mm.",
+      "checked_utc": "2026-12-26T16:48:06+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          19,
+          72960
+        ],
+        "collision": [
+          19,
+          1748
+        ]
+      },
+      "max_tris": 3840,
+      "details": {
+        "ring_pitch_m": 1.83,
+        "nominal_radius_m": 4.5,
+        "rendered_weld_gap_m": 0.004
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 2,
+      "title": "Cylindrical hull",
+      "summary": "19 closed barrel courses span 3.66\u201338.43 m. Each has a centered pivot, four-channel steel and its own 24-sided collision proxy.",
+      "checked_utc": "2026-12-26T16:54:00+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          27,
+          122332
+        ],
+        "collision": [
+          27,
+          2484
+        ]
+      },
+      "max_tris": 14876,
+      "details": {
+        "nose_trace_y_ref_model": [
+          [
+            135,
+            0.6171,
+            0.5978
+          ],
+          [
+            175,
+            0.7848,
+            0.7589
+          ],
+          [
+            230,
+            1.0,
+            0.9712
+          ],
+          [
+            300,
+            1.2658,
+            1.2302
+          ],
+          [
+            360,
+            1.4873,
+            1.4427
+          ],
+          [
+            410,
+            1.6519,
+            1.6131
+          ],
+          [
+            520,
+            2.0127,
+            1.9677
+          ],
+          [
+            590,
+            2.2278,
+            2.1792
+          ]
+        ],
+        "published_to_estimated": "Stations and tip rounding are photographic fits. The ceramic crown reaches 52.10 m."
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 3,
+      "title": "Ogive and crown",
+      "summary": "Eight nose sections meet the barrel tangentially. The largest radius difference at eight sampled rows of image 2 is 49 mm before perspective correction.",
+      "checked_utc": "2026-12-26T16:54:25+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          35,
+          122600
+        ],
+        "detail": [
+          8,
+          21032
+        ],
+        "collision": [
+          35,
+          2688
+        ]
+      },
+      "max_tris": 14876,
+      "details": {
+        "axis_drift_m": {
+          "S43_ForwardFlap_L": 6.743495761743046e-07,
+          "S43_ForwardFlap_R": 6.743495761743046e-07,
+          "S43_AftFlap_L": 7.450580596923828e-08,
+          "S43_AftFlap_R": 7.450580596923828e-08
+        },
+        "aero_span_m": 16.54,
+        "canard_span_m": 14.26
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 4,
+      "title": "Control surfaces",
+      "summary": "Four swept flaps and four fixed hinge fairings are independent. Six test poses on each flap kept the hinge endpoints fixed to within 0.01 mm.",
+      "checked_utc": "2026-12-26T16:59:32+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          35,
+          122600
+        ],
+        "detail": [
+          79,
+          438352
+        ],
+        "collision": [
+          35,
+          2688
+        ]
+      },
+      "max_tris": 15680,
+      "details": {
+        "S43_B21_Payload": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B20_Payload": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B19_Payload": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B18_Upper": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B17_Upper": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B16_Upper": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B15_Upper": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B14_Common": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B13_Common": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B12_Common": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B11_Lower": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B10_Lower": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B09_Lower": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B08_Lower": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B07_Lower": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B06_Lower": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B05_Lower": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B04_Aft": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_B03_Aft": {
+          "cells": 575,
+          "cut": 180,
+          "batches": 1
+        },
+        "S43_N01_NoseRoot": {
+          "cells": 589,
+          "cut": 144,
+          "batches": 1
+        },
+        "S43_N02_Shoulder": {
+          "cells": 753,
+          "cut": 238,
+          "batches": 1
+        },
+        "S43_N03_Flare": {
+          "cells": 595,
+          "cut": 135,
+          "batches": 1
+        },
+        "S43_N04_Mid": {
+          "cells": 535,
+          "cut": 123,
+          "batches": 1
+        },
+        "S43_N05_Upper": {
+          "cells": 455,
+          "cut": 107,
+          "batches": 1
+        },
+        "S43_N06_CapBase": {
+          "cells": 738,
+          "cut": 374,
+          "batches": 1
+        },
+        "S43_N07_Cap": {
+          "cells": 416,
+          "cut": 208,
+          "batches": 1
+        },
+        "S43_N08_Apex": {
+          "cells": 270,
+          "cut": 220,
+          "batches": 1
+        },
+        "S43_ForwardFlap_L": {
+          "cells": 278,
+          "cut": 90,
+          "batches": 1
+        },
+        "S43_ForwardFlap_R": {
+          "cells": 278,
+          "cut": 90,
+          "batches": 1
+        },
+        "S43_AftFlap_L": {
+          "cells": 671,
+          "cut": 138,
+          "batches": 1
+        },
+        "S43_AftFlap_R": {
+          "cells": 671,
+          "cut": 138,
+          "batches": 1
+        }
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 5,
+      "title": "Thermal protection",
+      "summary": "17,174 closed ceramic cells, including 5,425 edge cuts, follow the nose and hull above the skirt and the four control surfaces. The cap reaches 52.10 m.",
+      "checked_utc": "2026-12-26T16:59:34+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          38,
+          139656
+        ],
+        "detail": [
+          88,
+          503040
+        ],
+        "collision": [
+          38,
+          3164
+        ]
+      },
+      "max_tris": 15680,
+      "details": {
+        "bands": {
+          "S43_B01_Skirt": {
+            "cells": 575,
+            "cut": 180,
+            "batches": 1
+          },
+          "S43_B02_Skirt": {
+            "cells": 575,
+            "cut": 180,
+            "batches": 1
+          }
+        },
+        "tiles": 18324,
+        "plane": 3.555
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 6,
+      "title": "Skirt and engine bay",
+      "summary": "Two open skirt courses, a ribbed lining, a flush sill and an independent deck. All 18,324 tile islands are attached to their breakaway owners. The estimated bell-to-lining clearance exceeds 84 mm.",
+      "checked_utc": "2026-12-26T17:04:23+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          44,
+          182088
+        ],
+        "detail": [
+          109,
+          625176
+        ],
+        "collision": [
+          44,
+          3740
+        ]
+      },
+      "max_tris": 15680,
+      "details": {
+        "clearance": 0.40406998989184073,
+        "engines": [
+          {
+            "id": 1,
+            "primary": "S43_E01_Vacuum",
+            "socket": "S43_Exit_01",
+            "exit": [
+              0.0,
+              -3.0350000858306885,
+              0.12200000137090683
+            ],
+            "radius": 1.196,
+            "roblox": [
+              0.0,
+              0.4270000047981739,
+              10.62250030040741
+            ],
+            "gimballed": false,
+            "cluster": "Vacuum"
+          },
+          {
+            "id": 2,
+            "primary": "S43_E02_Vacuum",
+            "socket": "S43_Exit_02",
+            "exit": [
+              2.628387212753296,
+              1.5175000429153442,
+              0.12200000137090683
+            ],
+            "radius": 1.196,
+            "roblox": [
+              9.199355244636536,
+              0.4270000047981739,
+              -5.311250150203705
+            ],
+            "gimballed": false,
+            "cluster": "Vacuum"
+          },
+          {
+            "id": 3,
+            "primary": "S43_E03_Vacuum",
+            "socket": "S43_Exit_03",
+            "exit": [
+              -2.628387212753296,
+              1.5175000429153442,
+              0.12200000137090683
+            ],
+            "radius": 1.196,
+            "roblox": [
+              -9.199355244636536,
+              0.4270000047981739,
+              -5.311250150203705
+            ],
+            "gimballed": false,
+            "cluster": "Vacuum"
+          },
+          {
+            "id": 4,
+            "primary": "S43_E04_SeaLevel",
+            "socket": "S43_Exit_04",
+            "exit": [
+              0.853035032749176,
+              -0.4925000071525574,
+              0.36500000953674316
+            ],
+            "radius": 0.651,
+            "roblox": [
+              2.985622614622116,
+              1.277500033378601,
+              1.7237500250339508
+            ],
+            "gimballed": true,
+            "cluster": "Core"
+          },
+          {
+            "id": 5,
+            "primary": "S43_E05_SeaLevel",
+            "socket": "S43_Exit_05",
+            "exit": [
+              1.2062772225882842e-16,
+              0.9850000143051147,
+              0.36500000953674316
+            ],
+            "radius": 0.651,
+            "roblox": [
+              4.221970279058995e-16,
+              1.277500033378601,
+              -3.4475000500679016
+            ],
+            "gimballed": true,
+            "cluster": "Core"
+          },
+          {
+            "id": 6,
+            "primary": "S43_E06_SeaLevel",
+            "socket": "S43_Exit_06",
+            "exit": [
+              -0.853035032749176,
+              -0.4925000071525574,
+              0.36500000953674316
+            ],
+            "radius": 0.651,
+            "roblox": [
+              -2.985622614622116,
+              1.277500033378601,
+              1.7237500250339508
+            ],
+            "gimballed": true,
+            "cluster": "Core"
+          }
+        ]
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 7,
+      "title": "Six Raptor 3 assemblies",
+      "summary": "Three vacuum and three sea-level engines have independent mount pivots, proxies and exit targets. The nearest pair of bell rims clears by 0.404 m in the neutral pose.",
+      "checked_utc": "2026-12-26T17:07:18+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          50,
+          194656
+        ],
+        "detail": [
+          192,
+          793144
+        ],
+        "collision": [
+          50,
+          4376
+        ]
+      },
+      "max_tris": 15680,
+      "details": {
+        "contact": [
+          4.82,
+          0,
+          38.55
+        ],
+        "service_face": 4.7,
+        "primary": [
+          "S43_B03_Aft",
+          "S43_B04_Aft",
+          "S43_B05_Lower",
+          "S43_B06_Lower",
+          "S43_B07_Lower",
+          "S43_B08_Lower",
+          "S43_B09_Lower",
+          "S43_B10_Lower",
+          "S43_B11_Lower",
+          "S43_B12_Common",
+          "S43_B13_Common",
+          "S43_B14_Common",
+          "S43_B15_Upper",
+          "S43_B16_Upper",
+          "S43_B17_Upper",
+          "S43_B18_Upper",
+          "S43_B19_Payload",
+          "S43_B20_Payload",
+          "S43_B21_Payload",
+          "S43_N01_NoseRoot",
+          "S43_N02_Shoulder",
+          "S43_N03_Flare",
+          "S43_N04_Mid",
+          "S43_N05_Upper",
+          "S43_N06_CapBase",
+          "S43_N07_Cap",
+          "S43_N08_Apex",
+          "S43_ForwardFlap_L",
+          "S43_ForeAero_L",
+          "S43_ForwardFlap_R",
+          "S43_ForeAero_R",
+          "S43_AftFlap_L",
+          "S43_AftAero_L",
+          "S43_AftFlap_R",
+          "S43_AftAero_R",
+          "S43_B01_Skirt",
+          "S43_B02_Skirt",
+          "S43_ThrustDeck",
+          "S43_E01_Vacuum",
+          "S43_E02_Vacuum",
+          "S43_E03_Vacuum",
+          "S43_E04_SeaLevel",
+          "S43_E05_SeaLevel",
+          "S43_E06_SeaLevel",
+          "S43_PayloadDoor",
+          "S43_Umbilical",
+          "S43_Catch_L",
+          "S43_Raceway_L",
+          "S43_Catch_R",
+          "S43_Raceway_R"
+        ]
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 8,
+      "title": "Exterior fittings and markings",
+      "summary": "50 independently detachable components. Both contact pads sit at 38.55 m and the twin service collars reach 4.70 m on the tower side. Exterior includes the rotated S43 stencil, door, antenna panels and the asymmetric aft test patch.",
+      "checked_utc": "2026-12-26T17:13:00+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          50,
+          194656
+        ],
+        "detail": [
+          192,
+          793144
+        ],
+        "collision": [
+          50,
+          4376
+        ],
+        "lod": [
+          247,
+          159144
+        ]
+      },
+      "max_tris": 15680,
+      "details": {
+        "LOD1": {
+          "meshes": 124,
+          "triangles": 114908,
+          "primary": 50,
+          "height": 52.0996,
+          "width": 16.568
+        },
+        "LOD2": {
+          "meshes": 123,
+          "triangles": 44236,
+          "primary": 50,
+          "height": 52.0996,
+          "width": 16.568
+        }
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 9,
+      "title": "Distance models",
+      "summary": "Three visual levels contain 987,800, 114,908 and 44,236 triangles. All 50 structural pivots and their owners match across the three models.",
+      "checked_utc": "2026-12-26T17:14:45+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          50,
+          194656
+        ],
+        "detail": [
+          192,
+          793144
+        ],
+        "collision": [
+          50,
+          4376
+        ],
+        "lod": [
+          247,
+          159144
+        ],
+        "fragment": [
+          36,
+          7364
+        ],
+        "fx_proxy": [
+          36,
+          432
+        ]
+      },
+      "max_tris": 15680,
+      "details": {
+        "triangles": 7364,
+        "examples": 360,
+        "sizes": [
+          12,
+          12,
+          12
+        ]
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 10,
+      "title": "Breakup library",
+      "summary": "36 separate fragment designs across three sizes, each with its own proxy. A 360-piece placement example references the intact components. No fragment belongs to the flight collection.",
+      "checked_utc": "2026-12-26T17:15:57+00:00"
+    },
+    {
+      "roles": {
+        "primary": [
+          50,
+          194656
+        ],
+        "detail": [
+          192,
+          793144
+        ],
+        "collision": [
+          50,
+          4376
+        ],
+        "lod": [
+          247,
+          159144
+        ],
+        "fragment": [
+          36,
+          7364
+        ],
+        "fx_proxy": [
+          36,
+          432
+        ]
+      },
+      "max_tris": 15680,
+      "details": {
+        "low": [
+          -8.284,
+          -4.545063,
+          0.0
+        ],
+        "high": [
+          8.284,
+          4.786961,
+          52.099602
+        ],
+        "visible": 242,
+        "main_parts": 50,
+        "stud_height": 182.3486
+      },
+      "checks": [
+        "UV bounds",
+        "single material with four maps or proxy",
+        "manifold",
+        "outward volume",
+        "independent mesh",
+        "pivot & proxy pairing",
+        "scale",
+        "collection",
+        "named source key"
+      ],
+      "stage": 11,
+      "title": "Assembly and export",
+      "summary": "Full assembly, normals, UVs, materials, all 50 pivots and collision pairs checked. Tower 2 contacts only the two bearings and the service faces. The straight lift cleared all eight sampled heights.",
+      "checked_utc": "2026-12-26T17:17:05+00:00"
+    }
+  ],
+  "fbx_roundtrips": [
+    {
+      "file": "S43_LOD0.fbx",
+      "fbx": 7400,
+      "up": "Y",
+      "unit_scale": 100,
+      "mesh_count": 242,
+      "triangles": 987800,
+      "largest_mesh": 15680,
+      "drift_studs": 2.9786661292821723e-05,
+      "zero_areas": 0,
+      "exceptions": [],
+      "png_links": 16,
+      "paired_edges": true
+    },
+    {
+      "file": "S43_LOD1.fbx",
+      "fbx": 7400,
+      "up": "Y",
+      "unit_scale": 100,
+      "mesh_count": 124,
+      "triangles": 114908,
+      "largest_mesh": 5436,
+      "drift_studs": 2.93224558581474e-05,
+      "zero_areas": 0,
+      "exceptions": [],
+      "png_links": 16,
+      "paired_edges": true
+    },
+    {
+      "file": "S43_LOD2.fbx",
+      "fbx": 7400,
+      "up": "Y",
+      "unit_scale": 100,
+      "mesh_count": 123,
+      "triangles": 44236,
+      "largest_mesh": 1532,
+      "drift_studs": 2.93224558581474e-05,
+      "zero_areas": 0,
+      "exceptions": [],
+      "png_links": 16,
+      "paired_edges": true
+    },
+    {
+      "file": "S43_Collision.fbx",
+      "fbx": 7400,
+      "up": "Y",
+      "unit_scale": 100,
+      "mesh_count": 50,
+      "triangles": 4376,
+      "largest_mesh": 212,
+      "drift_studs": 8.220703136885277e-06,
+      "zero_areas": 0,
+      "exceptions": [],
+      "png_links": 0,
+      "paired_edges": true
+    },
+    {
+      "file": "S43_Fragments.fbx",
+      "fbx": 7400,
+      "up": "Y",
+      "unit_scale": 100,
+      "mesh_count": 36,
+      "triangles": 7364,
+      "largest_mesh": 576,
+      "drift_studs": 4.293647263795275e-06,
+      "zero_areas": 0,
+      "exceptions": [],
+      "png_links": 16,
+      "paired_edges": true
+    },
+    {
+      "file": "S43_FragmentCollision.fbx",
+      "fbx": 7400,
+      "up": "Y",
+      "unit_scale": 100,
+      "mesh_count": 36,
+      "triangles": 432,
+      "largest_mesh": 12,
+      "drift_studs": 9.918212873899916e-07,
+      "zero_areas": 0,
+      "exceptions": [],
+      "png_links": 0,
+      "paired_edges": true
+    }
+  ],
+  "tower_interface": {
+    "caught": {
+      "ship_base": 93.45,
+      "contact_elevation": 132,
+      "aperture": [
+        0,
+        0
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [
+        [
+          "S43_Catch_L",
+          "T2_L_Contact_Tread",
+          24
+        ],
+        [
+          "S43_Catch_R",
+          "T2_R_Contact_Tread",
+          30
+        ]
+      ],
+      "broadphase": 8
+    },
+    "above": {
+      "ship_base": 93.451,
+      "contact_elevation": 132,
+      "aperture": [
+        0,
+        0
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 6
+    },
+    "mated": {
+      "ship_base": 76.0,
+      "contact_elevation": 114.55,
+      "aperture": [
+        0,
+        0
+      ],
+      "swing": 0.0,
+      "offset": 0.0,
+      "overlaps": [
+        [
+          "S43_Umbilical",
+          "T2_SQD_Moving_Feed",
+          356
+        ],
+        [
+          "S43_Umbilical",
+          "T2_SQD_Moving_Couplings",
+          481
+        ],
+        [
+          "S43_Catch_L",
+          "T2_L_Contact_Tread",
+          24
+        ],
+        [
+          "S43_Catch_R",
+          "T2_R_Contact_Tread",
+          30
+        ]
+      ],
+      "broadphase": 16
+    },
+    "release": {
+      "ship_base": 76.001,
+      "contact_elevation": 114.55,
+      "aperture": [
+        0,
+        0
+      ],
+      "swing": 0.0,
+      "offset": 0.001,
+      "overlaps": [],
+      "broadphase": 12
+    },
+    "fuel": {
+      "ship_base": 76.0,
+      "contact_elevation": 132.0,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": 0.0,
+      "offset": 0.0,
+      "overlaps": [
+        [
+          "S43_Umbilical",
+          "T2_SQD_Moving_Feed",
+          356
+        ],
+        [
+          "S43_Umbilical",
+          "T2_SQD_Moving_Couplings",
+          481
+        ]
+      ],
+      "broadphase": 18
+    },
+    "sqd_clear": {
+      "ship_base": 76.0,
+      "contact_elevation": 132.0,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": 0.0,
+      "offset": 0.005,
+      "overlaps": [],
+      "broadphase": 16
+    },
+    "raised": {
+      "ship_base": 76.0,
+      "contact_elevation": 132.0,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 10
+    },
+    "passing 88.0": {
+      "ship_base": 88.0,
+      "contact_elevation": 132,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 60
+    },
+    "passing 112.0": {
+      "ship_base": 112.0,
+      "contact_elevation": 132,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 45
+    },
+    "passing 125.0": {
+      "ship_base": 125.0,
+      "contact_elevation": 132,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 76
+    },
+    "passing 129.0": {
+      "ship_base": 129.0,
+      "contact_elevation": 132,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 70
+    },
+    "passing 132.0": {
+      "ship_base": 132.0,
+      "contact_elevation": 132,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 10
+    },
+    "passing 135.5": {
+      "ship_base": 135.5,
+      "contact_elevation": 132,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 0
+    },
+    "passing 138.0": {
+      "ship_base": 138.0,
+      "contact_elevation": 132,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 0
+    },
+    "passing 142.0": {
+      "ship_base": 142.0,
+      "contact_elevation": 132,
+      "aperture": [
+        34,
+        34
+      ],
+      "swing": -103,
+      "offset": 4,
+      "overlaps": [],
+      "broadphase": 0
+    }
+  }
+}

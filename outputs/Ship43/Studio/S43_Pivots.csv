@@ -1,0 +1,87 @@
+Name,Assembly,Role,Separation,Pivot X (m),Y (m),Z (m),Roblox X,Roblox Y,Roblox Z,Collision reference,Visual total triangles,Reference
+S43_B03_Aft,02_Hull,primary,radial,0.0,0.0,4.575,0.0,16.012499,-0.0,COL_S43_B03_Aft,34000,P1 P4 M R1 E3
+S43_B04_Aft,02_Hull,primary,radial,0.0,0.0,6.405,0.0,22.417501,-0.0,COL_S43_B04_Aft,28380,P1 P4 M R1 E3
+S43_B05_Lower,02_Hull,primary,radial,0.0,0.0,8.235,0.0,28.822499,-0.0,COL_S43_B05_Lower,23964,P1 P4 M R1 E3
+S43_B06_Lower,02_Hull,primary,radial,0.0,0.0,10.065,0.0,35.227499,-0.0,COL_S43_B06_Lower,21448,P1 P4 M R1 E3
+S43_B07_Lower,02_Hull,primary,radial,0.0,0.0,11.895,0.0,41.632502,-0.0,COL_S43_B07_Lower,21448,P1 P4 M R1 E3
+S43_B08_Lower,02_Hull,primary,radial,0.0,0.0,13.725,0.0,48.037501,-0.0,COL_S43_B08_Lower,21504,P1 P4 M R1 E3
+S43_B09_Lower,02_Hull,primary,radial,0.0,0.0,15.555,0.0,54.442501,-0.0,COL_S43_B09_Lower,21012,P1 P4 M R1 E3
+S43_B10_Lower,02_Hull,primary,radial,0.0,0.0,17.385,0.0,60.847501,-0.0,COL_S43_B10_Lower,16216,P1 P4 M R1 E3
+S43_B11_Lower,02_Hull,primary,radial,0.0,0.0,19.215,0.0,67.252501,-0.0,COL_S43_B11_Lower,16328,P1 P4 M R1 E3
+S43_B12_Common,02_Hull,primary,radial,0.0,0.0,21.045,0.0,73.6575,-0.0,COL_S43_B12_Common,22984,P1 P4 M R1 E3
+S43_B13_Common,02_Hull,primary,radial,0.0,0.0,22.875,0.0,80.0625,-0.0,COL_S43_B13_Common,16216,P1 P4 M R1 E3
+S43_B14_Common,02_Hull,primary,radial,0.0,0.0,24.705,0.0,86.4675,-0.0,COL_S43_B14_Common,18732,P1 P4 M R1 E3
+S43_B15_Upper,02_Hull,primary,radial,0.0,0.0,26.535,0.0,92.872499,-0.0,COL_S43_B15_Upper,16216,P1 P4 M R1 E3
+S43_B16_Upper,02_Hull,primary,radial,0.0,0.0,28.365,0.0,99.277499,-0.0,COL_S43_B16_Upper,16328,P1 P4 M R1 E3
+S43_B17_Upper,02_Hull,primary,radial,0.0,0.0,30.195,0.0,105.682499,-0.0,COL_S43_B17_Upper,27232,P1 P4 M R1 E3
+S43_B18_Upper,02_Hull,primary,radial,0.0,0.0,32.025002,0.0,112.087505,-0.0,COL_S43_B18_Upper,22624,P1 P4 M R1 E3
+S43_B19_Payload,02_Hull,primary,radial,0.0,0.0,33.855,0.0,118.492498,-0.0,COL_S43_B19_Payload,39488,P1 P4 M R1 E3
+S43_B20_Payload,02_Hull,primary,radial,0.0,0.0,35.685001,0.0,124.897505,-0.0,COL_S43_B20_Payload,25492,P1 P4 M R1 E3
+S43_B21_Payload,02_Hull,primary,radial,0.0,0.0,37.514999,0.0,131.302498,-0.0,COL_S43_B21_Payload,40276,P1 P4 M R1 E3
+S43_N01_NoseRoot,03_Nose,primary,radial,0.0,0.0,39.290001,0.0,137.515003,-0.0,COL_S43_N01_NoseRoot,22224,P2 P4 P5 F1 F2 E1
+S43_N02_Shoulder,03_Nose,primary,radial,0.0,0.0,41.049999,0.0,143.674997,-0.0,COL_S43_N02_Shoulder,22496,P2 P4 P5 F1 F2 E1
+S43_N03_Flare,03_Nose,primary,radial,0.0,0.0,42.875,0.0,150.0625,-0.0,COL_S43_N03_Flare,21004,P2 P4 P5 F1 F2 E1
+S43_N04_Mid,03_Nose,primary,radial,0.0,0.0,44.724998,0.0,156.537495,-0.0,COL_S43_N04_Mid,17304,P2 P4 P5 F1 F2 E1
+S43_N05_Upper,03_Nose,primary,radial,0.0,0.0,46.584999,0.0,163.047497,-0.0,COL_S43_N05_Upper,16352,P2 P4 P5 F1 F2 E1
+S43_N06_CapBase,03_Nose,primary,radial,0.0,0.0,48.419998,0.0,169.469994,-0.0,COL_S43_N06_CapBase,24828,P2 P4 P5 F1 F2 E1
+S43_N07_Cap,03_Nose,primary,radial,0.0,0.0,50.014999,0.0,175.052498,-0.0,COL_S43_N07_Cap,18640,P2 P4 P5 F1 F2 E1
+S43_N08_Apex,03_Nose,primary,radial,0.0,0.0,51.404999,0.0,179.917496,-0.0,COL_S43_N08_Apex,35264,P2 P4 P5 F1 F2 E1
+S43_ForwardFlap_L,04_Flaps,primary,hinge,-3.55432,0.90995,45.189999,-12.44012,158.164995,-3.184825,COL_S43_ForwardFlap_L,6812,P2 P4 P5 F1 F2 F3 E1
+S43_ForeAero_L,04_Flaps,primary,,-3.55432,0.90995,45.189999,-12.44012,158.164995,-3.184825,COL_S43_ForeAero_L,2544,P2 P4 P5 F1 F2 F3 E1
+S43_ForwardFlap_R,04_Flaps,primary,hinge,3.55432,0.90995,45.189999,12.44012,158.164995,-3.184825,COL_S43_ForwardFlap_R,6812,P2 P4 P5 F1 F2 F3 E1
+S43_ForeAero_R,04_Flaps,primary,,3.55432,0.90995,45.189999,12.44012,158.164995,-3.184825,COL_S43_ForeAero_R,2544,P2 P4 P5 F1 F2 F3 E1
+S43_AftFlap_L,04_Flaps,primary,hinge,-5.015,0.07,6.3375,-17.5525,22.18125,-0.245,COL_S43_AftFlap_L,22292,P2 P4 P5 F1 F2 F3 E1
+S43_AftAero_L,04_Flaps,primary,,-5.015,0.07,6.3375,-17.5525,22.18125,-0.245,COL_S43_AftAero_L,4302,P2 P4 P5 F1 F2 F3 E1
+S43_AftFlap_R,04_Flaps,primary,hinge,5.015,0.07,6.3375,17.5525,22.18125,-0.245,COL_S43_AftFlap_R,21352,P2 P4 P5 F1 F2 F3 E1
+S43_AftAero_R,04_Flaps,primary,,5.015,0.07,6.3375,17.5525,22.18125,-0.245,COL_S43_AftAero_R,4302,P2 P4 P5 F1 F2 F3 E1
+S43_B01_Skirt,06_Skirt,primary,radial,0.0,0.0,0.915,0.0,3.2025,-0.0,COL_S43_B01_Skirt,47664,P1 P4 M R1 E3
+S43_B02_Skirt,06_Skirt,primary,radial,0.0,0.0,2.745,0.0,9.6075,-0.0,COL_S43_B02_Skirt,36160,P1 P4 M R1 E3
+S43_ThrustDeck,06_Skirt,primary,axial,0.0,0.0,3.583,0.0,12.5405,-0.0,COL_S43_ThrustDeck,9376,P3 E2 F2
+S43_E01_Vacuum,07_Propulsion,primary,nozzle,0.0,-3.035,3.475,0.0,12.1625,10.6225,COL_S43_E01_Vacuum,34236,E2 R1 P3 M F1
+S43_E02_Vacuum,07_Propulsion,primary,nozzle,2.628387,1.5175,3.475,9.199355,12.1625,-5.31125,COL_S43_E02_Vacuum,34236,E2 R1 P3 M F1
+S43_E03_Vacuum,07_Propulsion,primary,nozzle,-2.628387,1.5175,3.475,-9.199355,12.1625,-5.31125,COL_S43_E03_Vacuum,34236,E2 R1 P3 M F1
+S43_E04_SeaLevel,07_Propulsion,primary,nozzle,0.853035,-0.4925,3.475,2.985623,12.1625,1.72375,COL_S43_E04_SeaLevel,20620,E2 R1 P3 M F1
+S43_E05_SeaLevel,07_Propulsion,primary,nozzle,0.0,0.985,3.475,0.0,12.1625,-3.4475,COL_S43_E05_SeaLevel,20620,E2 R1 P3 M F1
+S43_E06_SeaLevel,07_Propulsion,primary,nozzle,-0.853035,-0.4925,3.475,-2.985623,12.1625,1.72375,COL_S43_E06_SeaLevel,20620,E2 R1 P3 M F1
+S43_PayloadDoor,08_Exterior,primary,panel,0.0,4.453,35.23,0.0,123.304998,-15.5855,COL_S43_PayloadDoor,7160,F2 P4
+S43_Umbilical,08_Exterior,primary,panel,0.0,4.498,4.1,0.0,14.35,-15.743001,COL_S43_Umbilical,7180,F2 P4 F3
+S43_Catch_L,08_Exterior,primary,lug,-4.82,0.0,38.549999,-16.870001,134.924997,-0.0,COL_S43_Catch_L,376,P2 E1 F1 F2 F3
+S43_Raceway_L,08_Exterior,primary,spine,-1.46,4.382,18.881001,-5.11,66.083502,-15.337,COL_S43_Raceway_L,7990,F2 F1 P4 E1
+S43_Catch_R,08_Exterior,primary,lug,4.82,0.0,38.549999,16.870001,134.924997,-0.0,COL_S43_Catch_R,376,P2 E1 F1 F2 F3
+S43_Raceway_R,08_Exterior,primary,spine,1.46,4.382,18.881001,5.11,66.083502,-15.337,COL_S43_Raceway_R,7990,F2 F1 P4 E1
+S43_Frag_L01_Fold,FX_Large,fragment,L,-8.5,0.0,7.5,-29.75,26.25,-0.0,COL_S43_Frag_L01_Fold,256,F2 P4
+S43_Frag_L02_Ribbon,FX_Large,fragment,L,-5.1,0.0,7.5,-17.85,26.25,-0.0,COL_S43_Frag_L02_Ribbon,256,F2 F1
+S43_Frag_L03_Peel,FX_Large,fragment,L,-1.7,0.0,7.5,-5.95,26.25,-0.0,COL_S43_Frag_L03_Peel,256,P4 F2
+S43_Frag_L04_RivetEdge,FX_Large,fragment,L,1.7,0.0,7.5,5.95,26.25,-0.0,COL_S43_Frag_L04_RivetEdge,516,F2
+S43_Frag_L05_Mosaic,FX_Large,fragment,L,5.1,0.0,7.5,17.85,26.25,-0.0,COL_S43_Frag_L05_Mosaic,472,P2
+S43_Frag_L06_Tile,FX_Large,fragment,L,8.5,0.0,7.5,29.75,26.25,-0.0,COL_S43_Frag_L06_Tile,348,P2
+S43_Frag_L07_Chipped,FX_Large,fragment,L,-8.5,0.0,4.94,-29.75,17.29,-0.0,COL_S43_Frag_L07_Chipped,308,P2
+S43_Frag_L08_Chine,FX_Large,fragment,L,-5.1,0.0,4.94,-17.85,17.29,-0.0,COL_S43_Frag_L08_Chine,280,F2
+S43_Frag_L09_Collar,FX_Large,fragment,L,-1.7,0.0,4.94,-5.95,17.29,-0.0,COL_S43_Frag_L09_Collar,576,F2 R1
+S43_Frag_L10_Mount,FX_Large,fragment,L,1.7,0.0,4.94,5.95,17.29,-0.0,COL_S43_Frag_L10_Mount,192,F2
+S43_Frag_L11_Nozzle,FX_Large,fragment,L,5.1,0.0,4.94,17.85,17.29,-0.0,COL_S43_Frag_L11_Nozzle,176,P3 R1 E2
+S43_Frag_L12_Channel,FX_Large,fragment,L,8.5,0.0,4.94,29.75,17.29,-0.0,COL_S43_Frag_L12_Channel,304,P3 R1 E2
+S43_Frag_M01_Fold,FX_Medium,fragment,M,-3.725,0.0,2.577,-13.0375,9.0195,-0.0,COL_S43_Frag_M01_Fold,140,F2 P4
+S43_Frag_M02_Ribbon,FX_Medium,fragment,M,-2.235,0.0,2.577,-7.8225,9.0195,-0.0,COL_S43_Frag_M02_Ribbon,140,F2 F1
+S43_Frag_M03_Peel,FX_Medium,fragment,M,-0.745,0.0,2.577,-2.6075,9.0195,-0.0,COL_S43_Frag_M03_Peel,140,P4 F2
+S43_Frag_M04_RivetEdge,FX_Medium,fragment,M,0.745,0.0,2.577,2.6075,9.0195,-0.0,COL_S43_Frag_M04_RivetEdge,320,F2
+S43_Frag_M05_Mosaic,FX_Medium,fragment,M,2.235,0.0,2.577,7.8225,9.0195,-0.0,COL_S43_Frag_M05_Mosaic,120,P2
+S43_Frag_M06_Tile,FX_Medium,fragment,M,3.725,0.0,2.577,13.0375,9.0195,-0.0,COL_S43_Frag_M06_Tile,80,P2
+S43_Frag_M07_Chipped,FX_Medium,fragment,M,-3.725,0.0,1.367,-13.0375,4.7845,-0.0,COL_S43_Frag_M07_Chipped,56,P2
+S43_Frag_M08_Chine,FX_Medium,fragment,M,-2.235,0.0,1.367,-7.8225,4.7845,-0.0,COL_S43_Frag_M08_Chine,280,F2
+S43_Frag_M09_Collar,FX_Medium,fragment,M,-0.745,0.0,1.367,-2.6075,4.7845,-0.0,COL_S43_Frag_M09_Collar,352,F2 R1
+S43_Frag_M10_Mount,FX_Medium,fragment,M,0.745,0.0,1.367,2.6075,4.7845,-0.0,COL_S43_Frag_M10_Mount,192,F2
+S43_Frag_M11_Nozzle,FX_Medium,fragment,M,2.235,0.0,1.367,7.8225,4.7845,-0.0,COL_S43_Frag_M11_Nozzle,128,P3 R1 E2
+S43_Frag_M12_Channel,FX_Medium,fragment,M,3.725,0.0,1.367,13.0375,4.7845,-0.0,COL_S43_Frag_M12_Channel,224,P3 R1 E2
+S43_Frag_S01_Fold,FX_Small,fragment,S,-1.3375,0.0,0.11,-4.68125,0.385,-0.0,COL_S43_Frag_S01_Fold,68,F2 P4
+S43_Frag_S02_Ribbon,FX_Small,fragment,S,-0.8025,0.0,0.11,-2.80875,0.385,-0.0,COL_S43_Frag_S02_Ribbon,68,F2 F1
+S43_Frag_S03_Peel,FX_Small,fragment,S,-0.2675,0.0,0.11,-0.93625,0.385,-0.0,COL_S43_Frag_S03_Peel,68,P4 F2
+S43_Frag_S04_RivetEdge,FX_Small,fragment,S,0.2675,0.0,0.11,0.93625,0.385,-0.0,COL_S43_Frag_S04_RivetEdge,188,F2
+S43_Frag_S05_Mosaic,FX_Small,fragment,S,0.8025,0.0,0.11,2.80875,0.385,-0.0,COL_S43_Frag_S05_Mosaic,20,P2
+S43_Frag_S06_Tile,FX_Small,fragment,S,1.3375,0.0,0.11,4.68125,0.385,-0.0,COL_S43_Frag_S06_Tile,16,P2
+S43_Frag_S07_Chipped,FX_Small,fragment,S,-1.3375,0.0,-0.384,-4.68125,-1.344,-0.0,COL_S43_Frag_S07_Chipped,16,P2
+S43_Frag_S08_Chine,FX_Small,fragment,S,-0.8025,0.0,-0.384,-2.80875,-1.344,-0.0,COL_S43_Frag_S08_Chine,180,F2
+S43_Frag_S09_Collar,FX_Small,fragment,S,-0.2675,0.0,-0.384,-0.93625,-1.344,-0.0,COL_S43_Frag_S09_Collar,212,F2 R1
+S43_Frag_S10_Mount,FX_Small,fragment,S,0.2675,0.0,-0.384,0.93625,-1.344,-0.0,COL_S43_Frag_S10_Mount,192,F2
+S43_Frag_S11_Nozzle,FX_Small,fragment,S,0.8025,0.0,-0.384,2.80875,-1.344,-0.0,COL_S43_Frag_S11_Nozzle,80,P3 R1 E2
+S43_Frag_S12_Channel,FX_Small,fragment,S,1.3375,0.0,-0.384,4.68125,-1.344,-0.0,COL_S43_Frag_S12_Channel,144,P3 R1 E2

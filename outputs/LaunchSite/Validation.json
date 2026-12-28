@@ -1,0 +1,291 @@
+{
+  "blender": "5.3.0",
+  "units": "metres, Z up",
+  "fps": 30,
+  "frames": [
+    1,
+    331
+  ],
+  "animatedObjects": [
+    "P2_Release_00",
+    "P2_Release_01",
+    "P2_Release_02",
+    "P2_Release_03",
+    "P2_Release_04",
+    "P2_Release_05",
+    "P2_Release_06",
+    "P2_Release_07",
+    "P2_Release_08",
+    "P2_Release_09",
+    "P2_Release_10",
+    "P2_Release_11",
+    "P2_Release_12",
+    "P2_Release_13",
+    "P2_Release_14",
+    "P2_Release_15",
+    "P2_Release_16",
+    "P2_Release_17",
+    "P2_Release_18",
+    "P2_Release_19",
+    "P2_Bqd_L",
+    "P2_Bqd_R",
+    "MZ_SQD",
+    "MZ_SQD_Tip",
+    "B23_Booster",
+    "S43_Ship"
+  ],
+  "cameras": [
+    "01 · Launch site",
+    "02 · Coast",
+    "03 · Catch hardware",
+    "04 · Mount",
+    "05 · Service",
+    "06 · Looking up",
+    "07 · Clearance",
+    "08 · Operations",
+    "09 · Launch tower",
+    "10 · Apron",
+    "11 · Windward",
+    "12 · Service face"
+  ],
+  "assetChecks": {
+    "usedImages": 45,
+    "packed": 45,
+    "missing": [],
+    "libraries": []
+  },
+  "collections": {
+    "S43_Flight": {
+      "objects": 242,
+      "vertices": 551106,
+      "triangles": 987800
+    },
+    "B23_SuperHeavy": {
+      "objects": 110,
+      "vertices": 474018,
+      "triangles": 917912
+    },
+    "Pad2_Mount": {
+      "objects": 36,
+      "vertices": 60236,
+      "triangles": 105484
+    },
+    "MZ2_Starbase": {
+      "objects": 255,
+      "vertices": 344068,
+      "triangles": 580964
+    },
+    "SB0_Starbase": {
+      "objects": 2406,
+      "vertices": 973237,
+      "triangles": 1506738
+    },
+    "Coast · Terrain": {
+      "objects": 4,
+      "vertices": 228866,
+      "triangles": 262895
+    },
+    "Cameras and lighting": {
+      "objects": 0,
+      "vertices": 0,
+      "triangles": 0
+    }
+  },
+  "peakStackPositionErrorM": 1.52587890625e-05,
+  "peakResetMatrixError": 0.0,
+  "shipQDPositionErrorM": 1.9073486328125e-06,
+  "clampRotation": 98.9999993398314,
+  "riseM": 165.12000732421876,
+  "samples": {
+    "1": {
+      "Ship": [
+        0.0,
+        -33.5,
+        76.0
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        3.700000047683716
+      ],
+      "QD": [
+        0.0,
+        -28.80000114440918,
+        80.0999984741211
+      ],
+      "armDegrees": 0.0,
+      "releaseDegrees": 0.0
+    },
+    "68": {
+      "Ship": [
+        0.0,
+        -33.5,
+        76.0
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        3.700000047683716
+      ],
+      "QD": [
+        0.0,
+        -28.80000114440918,
+        80.0999984741211
+      ],
+      "armDegrees": 0.0,
+      "releaseDegrees": 0.0
+    },
+    "74": {
+      "Ship": [
+        0.0,
+        -33.5,
+        76.0
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        3.700000047683716
+      ],
+      "QD": [
+        0.0,
+        -28.80000114440918,
+        80.0999984741211
+      ],
+      "armDegrees": 0.0,
+      "releaseDegrees": 0.0
+    },
+    "85": {
+      "Ship": [
+        0.0,
+        -33.5,
+        76.0
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        3.700000047683716
+      ],
+      "QD": [
+        0.0,
+        -25.837038040161133,
+        80.0999984741211
+      ],
+      "armDegrees": 0.0,
+      "releaseDegrees": 0.0
+    },
+    "91": {
+      "Ship": [
+        0.0,
+        -33.5,
+        76.0
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        3.700000047683716
+      ],
+      "QD": [
+        0.0,
+        -24.80000114440918,
+        80.0999984741211
+      ],
+      "armDegrees": 0.0,
+      "releaseDegrees": 0.0
+    },
+    "107": {
+      "Ship": [
+        0.0,
+        -33.5,
+        76.65953063964844
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        4.359531879425049
+      ],
+      "QD": [
+        -15.843780517578125,
+        -27.049379348754883,
+        80.0999984741211
+      ],
+      "armDegrees": -30.83630627227534,
+      "releaseDegrees": 98.9999993398314
+    },
+    "135": {
+      "Ship": [
+        0.0,
+        -33.5,
+        81.05797576904297
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        8.757979393005371
+      ],
+      "QD": [
+        -41.59187316894531,
+        -2.684612512588501,
+        80.0999984741211
+      ],
+      "armDegrees": -102.99841257052438,
+      "releaseDegrees": 98.9999993398314
+    },
+    "249": {
+      "Ship": [
+        0.0,
+        -33.5,
+        144.90988159179688
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        72.6098861694336
+      ],
+      "QD": [
+        -41.59202575683594,
+        -2.683793306350708,
+        80.0999984741211
+      ],
+      "armDegrees": -102.99999717441182,
+      "releaseDegrees": 98.9999993398314
+    },
+    "276": {
+      "Ship": [
+        0.0,
+        -33.5,
+        171.6715545654297
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        99.37155151367188
+      ],
+      "QD": [
+        -41.59202575683594,
+        -2.683793306350708,
+        80.0999984741211
+      ],
+      "armDegrees": -102.99999717441182,
+      "releaseDegrees": 98.9999993398314
+    },
+    "331": {
+      "Ship": [
+        0.0,
+        -33.5,
+        241.1199951171875
+      ],
+      "Booster": [
+        0.0,
+        -33.5,
+        168.82000732421875
+      ],
+      "QD": [
+        -41.59202575683594,
+        -2.683793306350708,
+        80.0999984741211
+      ],
+      "armDegrees": -102.99999717441182,
+      "releaseDegrees": 98.9999993398314
+    }
+  }
+}

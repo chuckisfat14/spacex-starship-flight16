@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Starbase · Exterior atlas</title>
+<style>
+:root{--bg:#f1f2ee;--ink:#0c232a;--gray:#4e6368;--accent:#00706d;--line:#c3cdc9;--spot:#ff693c;--white:#fcfdf9;--mono:'Cascadia Mono',Consolas,monospace;color-scheme:light}
+*{box-sizing:border-box}html{background:var(--bg);color:var(--ink);font:16px/1.5 'Segoe UI',system-ui,sans-serif}body{margin:0}a,button{color:inherit}a{text-decoration-thickness:1px;text-underline-offset:4px}button{background:none;font:inherit;cursor:pointer;border:0;padding:0}button:focus-visible,a:focus-visible{outline:3px solid var(--spot);outline-offset:4px}a:hover{color:var(--accent)}
+.top{background:var(--ink);color:var(--white)}
+main,.head{width:min(1530px,94%);margin-inline:auto}.head{display:flex;align-items:center;justify-content:space-between;padding:20px 0;gap:1rem}.mark{display:flex;align-items:center;gap:15px}.mark svg{width:42px;flex:none}.brand{text-transform:uppercase;font-size:22px;font-weight:700;letter-spacing:.15em;line-height:1.15}
+.sub{font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#90bfbb;margin-top:6px}.links{display:flex;gap:24px;align-items:center;font-size:14px}.links a{text-decoration:none}.links a:hover{color:#92d6cb}
+.links .file{padding:8px 15px;border:1px solid #6e9095;border-radius:4px}
+nav{display:flex;align-items:center;gap:6px;padding:22px 0;flex-wrap:wrap}.section{background:#e4e8e4;padding:7px 15px;font-weight:600;font-size:14px;letter-spacing:.01em;border:1px solid transparent;border-radius:50px}.section:hover{border-color:#79a8a2}.section[aria-pressed=true]{background:var(--accent);color:white}
+.sort{display:flex;flex:1;gap:6px;align-items:center;flex-wrap:wrap}.micro,.count,.id,.eyebrow,.ref,.north{font:12px/1.25 var(--mono);text-transform:uppercase;letter-spacing:.08em}.count{color:var(--gray);margin-right:10px;white-space:nowrap}
+.prev,.next{border:1px solid #a3b3b0;width:39px;height:39px;display:grid;place-items:center;border-radius:50%;font-size:19px}.prev:hover,.next:hover{background:var(--ink);color:#fff}
+.stage{display:grid;grid-template-columns:minmax(0,2.38fr) minmax(318px,1fr);gap:clamp(22px,2.5vw,46px);align-items:stretch}
+figure{margin:0;min-width:0;display:flex;flex-direction:column}.photo{position:relative;display:block;text-decoration:none;border-radius:7px;overflow:hidden;background:#d7dfdc;aspect-ratio:1.6}.photo img{width:100%;height:100%;object-fit:contain;display:block}.open{position:absolute;bottom:14px;right:14px;background:#102930cd;border:1px solid #ffffff66;color:white;padding:7px 10px;font:12px var(--mono);border-radius:3px}.photo:hover .open{background:var(--accent)}
+figcaption{font:12px var(--mono);display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:11px;color:var(--gray)}
+.meta{display:flex;flex-direction:column;justify-content:space-between;min-width:0}.eyebrow{display:flex;align-items:center;gap:8px;color:var(--accent);font-weight:600}.eyebrow:before{content:"";width:20px;height:3px;background:var(--spot)}
+h1{margin:9px 0 13px;letter-spacing:-.044em;font-size:clamp(29px,2.85vw,46px);font-weight:650;line-height:1.07}p{margin:0;max-width:48ch;font-size:clamp(15px,1.09vw,18px);line-height:1.55;color:#344b50}.ref{padding-top:14px;display:inline-block;color:var(--gray);font-size:11px}
+.loc{padding-top:18px}.maphead{display:flex;justify-content:space-between;align-items:center;padding-bottom:8px}.north{color:var(--gray);font-size:11px}.map{display:block;width:100%;background:#102c34;border-radius:6px}.map text{font:17px var(--mono);fill:#dcebec}.map path:not(.building,.parcel,.park,.parking){fill:none;stroke-linejoin:round;stroke-linecap:round}
+.parcel{fill:#1c4149;fill-rule:evenodd}.park{fill:#336052;fill-rule:evenodd}.parking{fill:#365761;fill-rule:evenodd}.building{fill:#8eb1af;stroke:#9ebdba;stroke-width:.6;fill-rule:evenodd}.path{stroke:#49757b;stroke-width:1}.street{stroke:#699095;stroke-width:2.6}.highway{stroke:#f3ce84;stroke-width:4.4}.measure{stroke:#dcebec;stroke-width:2.5}
+.coord{padding:10px 0 0;color:var(--gray);font:12px var(--mono);display:flex;gap:9px;justify-content:space-between}.coord button{font-size:12px;text-decoration:underline;text-underline-offset:3px}.coord button:hover{color:var(--accent)}
+.gallery{margin:27px 0 0;padding:18px 0 24px;border-top:1px solid var(--line)}.galleryhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:13px}.galleryhead span:nth-child(2){font-size:13px;color:var(--gray)}
+.filmstrip{overflow-x:auto;display:flex;gap:12px;scrollbar-color:#7e9391 #dfe4de;scrollbar-width:thin;padding:4px 3px 13px}.tile{flex:none;width:154px;text-align:left;font-size:13px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500}.tile img{display:block;width:100%;height:90px;object-fit:cover;border-radius:4px;margin-bottom:8px;opacity:.8}.tile:hover img{opacity:1}.tile[aria-current=true]{color:var(--accent);font-weight:700}.tile[aria-current=true] img{opacity:1;outline:2px solid var(--accent);outline-offset:2px}
+footer{padding:16px 0 30px;border-top:1px solid var(--line);display:flex;gap:12px;justify-content:space-between;color:var(--gray);font-size:13px}
+[hidden]{display:none!important}@media(max-width:1030px){.stage{grid-template-columns:minmax(0,1.8fr) minmax(280px,1fr)}.links{gap:13px}.coord{font-size:11px}.ref{padding-top:10px}.loc{padding-top:12px}.gallery{margin-top:23px}.galleryhead span:nth-child(2){display:none}.tile{width:135px}.tile img{height:83px}.section{padding:6px 11px}}
+@media(max-width:855px){main,.head{width:92%}.head{padding:17px 0;flex-wrap:wrap}.stage{display:block}.meta{display:grid;grid-template-columns:1fr 1fr;margin-top:22px;gap:19px}.loc{padding-top:0}.links{gap:15px;font-size:13px}.mark{gap:11px}.mark svg{width:36px}.brand{font-size:19px}.sub{font-size:10px}.sort{flex-basis:100%;padding-bottom:7px}.count{margin-right:auto}nav{padding:15px 0}.section{font-size:13px;padding:6px 9px}footer{flex-direction:column;font-size:12px}.coord{flex-wrap:wrap}}
+@media(max-width:560px){.head{gap:13px}.meta{grid-template-columns:1fr}.links{width:100%;justify-content:space-between;font-size:12px}.links .file{padding:5px 9px}.open{right:8px;bottom:8px;font-size:11px}.gallery{margin-top:22px}figcaption{font-size:11px}.tile{width:122px}.tile img{height:76px}}
+</style>
+</head>
+<body>
+<div class="top"><header class="head">
+<div class="mark"><svg aria-hidden="true" viewBox="0 0 48 48" fill="none" stroke-width="2"><circle cx="24" cy="24" r="18" stroke="#8bb7b9"/><path stroke="#fff" d="M24 1v14m0 18v14M1 24h14m18 0h14"/><circle cx="24" cy="24" r="4.5" fill="#ff693c"/></svg><div><div class="brand">Starbase</div><div class="sub">Exterior atlas &nbsp; / &nbsp; Texas</div></div></div>
+<div class="links"><a href="README.md">Project guide</a><a href="References.md">References</a><a href="Inspection/Validation.json">Checks</a><a class="file" href="Starbase.blend">Blender project ↗</a></div>
+</header></div>
+<main>
+<nav aria-label="Browse model views">
+<div class="sort" id="filters"><button class="section" data-filter="All" aria-pressed="true">All views</button><button class="section" data-filter="Production">Production</button><button class="section" data-filter="Village">Village</button><button class="section" data-filter="West">West</button><button class="section" data-filter="Launch">Launch</button></div>
+<span class="count" id="count">01 / 23</span><button class="prev" id="prev" aria-label="Previous view">←</button><button class="next" id="next" aria-label="Next view">→</button>
+</nav>
+<section class="stage">
+<figure><a id="photo" class="photo" href="Views/01_Production_campus.png" target="_blank" rel="noopener"><img id="view" alt="Production campus" src="Views/01_Production_campus.png"><span class="open">2160 × 1350 ↗</span></a><figcaption><span id="camera">Camera 01</span><span>Blender render &nbsp; · &nbsp; LOD 0</span></figcaption></figure>
+<div class="meta">
+<section aria-live="polite" aria-atomic="true"><div id="section" class="eyebrow">Production</div><h1 id="name">Production campus</h1><p id="note">A December 2026 reconstruction of Starbase for the Flight 16 experience.</p><a id="refs" class="ref" href="References.md">References</a></section>
+<div class="loc">
+<div class="maphead"><span class="micro">Local plan</span><span class="north">N ↑</span></div>
+<svg class="map" id="plan" viewBox="0 0 560 274" role="img" aria-label="Plan of the selected model area">
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".95" fill="#4a6c73"/></pattern></defs>
+<rect width="560" height="274" fill="url(#dots)"/><g id="drawing"></g><circle cx="280" cy="137" r="16" stroke="#fff" stroke-opacity=".7" stroke-width="2" fill="none"/><circle cx="280" cy="137" r="7.5" fill="#ff693c" stroke="#fff" stroke-width="2"/>
+</svg>
+<div class="coord"><span id="focus"></span><button id="units" title="Change coordinate units">Show studs</button></div>
+</div>
+</div>
+</section>
+<div class="gallery"><div class="galleryhead"><span class="micro" id="route">All views</span><span>Use the left and right arrow keys to browse.</span></div><div class="filmstrip" id="filmstrip"></div></div>
+<footer><div>Exterior reconstruction &nbsp;·&nbsp; 26 December 2026 &nbsp;·&nbsp; Coordinates refer to the scene, with Pad 2 as the origin.</div><div>Map data <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · ODbL</div></footer>
+<noscript>Enable local JavaScript to switch views or browse the PNG files inside the Views folder.</noscript>
+</main>
+<script>
+const views=@DATA@
+const $=id=>document.getElementById(id)
+const pad=i=>String(i).padStart(2,'0')
+const filters=Array.from($('filters').querySelectorAll('button'))
+let list=views,now=views.find(v=>v.id===location.hash.slice(1))||views[0],metric=true
+const thumbs=views.map(v=>{
+ const button=document.createElement('button'),im=document.createElement('img')
+ button.type='button'
+ button.className='tile'
+ button.title=v.title
+ im.alt=''
+ im.loading='lazy'
+ im.decoding='async'
+ im.src=v.file
+ button.append(im,document.createTextNode(v.title))
+ button.onclick=()=>select(v)
+ $('filmstrip').append(button)
+ return button
+})
+function coordinates(){
+ $('focus').textContent=metric?'X '+now.x+'  ·  Y '+now.y+' m':'X '+(now.x*3.5)+'  ·  Z '+(-now.y*3.5)+' studs'
+ $('units').textContent=metric?'Show studs':'Show metres'
+}
+function select(v){
+ now=v
+ $('count').textContent=pad(list.indexOf(now)+1)+' / '+pad(list.length)
+ $('photo').href=now.file
+ $('view').src=now.file
+ $('view').alt='Model view of '+now.title
+ $('camera').textContent='Camera '+now.id
+ $('name').textContent=now.title
+ $('note').textContent=now.body
+ $('section').textContent=now.group
+ $('drawing').innerHTML=now.map
+ $('plan').setAttribute('aria-label',now.title+' · '+now.w+' metres across')
+ $('refs').textContent=now.ref+' ↗'
+ coordinates()
+ thumbs.forEach((b,i)=>b.setAttribute('aria-current',String(views[i]===v)))
+ const b=thumbs[views.indexOf(v)],s=$('filmstrip')
+ s.scrollLeft=b.offsetLeft-s.offsetLeft-s.clientWidth/2+b.clientWidth/2
+ try{history.replaceState(null,'','#'+now.id)}catch(e){}
+}
+function filterBy(key){
+ list=key==='All'?views:views.filter(v=>v.group===key)
+ filters.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===key)))
+ thumbs.forEach((b,i)=>b.hidden=!list.includes(views[i]))
+ $('route').textContent=(key==='All'?'All views':key)+'  /  '+pad(list.length)
+ select(list.includes(now)?now:list[0])
+}
+function step(delta){select(list[(list.indexOf(now)+delta+list.length)%list.length])}
+$('prev').onclick=()=>step(-1)
+$('next').onclick=()=>step(1)
+$('units').onclick=()=>{metric=!metric;coordinates()}
+filters.forEach(b=>b.onclick=()=>filterBy(b.dataset.filter))
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  e.preventDefault()
+  step(e.key==='ArrowLeft'?-1:1)
+ }
+})
+filterBy('All')
+</script>
+</body>
+</html>
