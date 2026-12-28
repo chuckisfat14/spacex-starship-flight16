@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Flight 16 · How to ride</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081016;color:#edf4f6;font:16px/1.52 "Segoe UI",system-ui,sans-serif}
+main{max-width:1660px;margin:auto;padding:26px clamp(15px,4.5vw,85px) 56px}a{color:#8ee2ce;text-decoration:none}a:hover{text-decoration:underline}
+header,nav,footer,.controls,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,footer,.line{justify-content:space-between}
+header,footer{padding:10px 0;border-bottom:1px solid #2b3b44}
+small,.tag,header,footer,#keys{font:600 13px/1.55 Consolas,monospace;letter-spacing:.06em;color:#a6bcc8}
+h1{font-size:clamp(29px,3.5vw,48px);line-height:1.18;font-weight:580;letter-spacing:-.044em;margin:27px 0 18px}
+h2{font-size:clamp(22px,2vw,30px);letter-spacing:-.03em;margin:5px 0 4px}p{margin:0;color:#c0ced7;max-width:82ch}
+nav{margin:0 0 17px;gap:7px}button{border:1px solid #2c404c;border-radius:7px;background:#14212b;font:550 14px "Segoe UI",sans-serif;color:#d6e4ec;cursor:pointer;padding:9px 16px}
+button:hover,button[aria-pressed=true]{background:#183632;color:#affae2;border-color:#48736a}button:focus-visible,a:focus-visible{outline:3px solid #bce5fc;outline-offset:2px}
+.panel{background:#101c25;border:1px solid #2d424d;border-radius:10px;overflow:hidden}
+#frame{display:block;aspect-ratio:1920/903;background:black}#photo{width:100%;height:100%;display:block;object-fit:contain}
+.summary{padding:16px 23px 22px}.line{gap:15px}#keys{color:#81e1cb;text-transform:uppercase}
+#count{min-width:66px;text-align:center}.controls button{font-size:18px;padding:4px 13px}footer{margin-top:21px;border-bottom:none}
+#strip{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));margin-top:16px}
+#strip button{padding:0;border-radius:6px;overflow:hidden;text-align:left;display:flex;flex-direction:column;justify-content:flex-start}
+#strip img{width:100%;aspect-ratio:1920/903;display:block;object-fit:cover}#strip span{padding:9px 11px;font-size:13px;line-height:1.3}
+@media(min-width:1500px){#frame{max-height:61vh;margin:auto}}@media(max-width:680px){nav button{padding:7px 10px;font-size:13px}.summary{padding:14px}main{padding-top:10px}p{font-size:15px}.line{gap:8px}#keys{font-size:12px}#strip{gap:9px;grid-template-columns:repeat(2,minmax(0,1fr))}h2{margin-top:12px}}
+</style>
+</head><body>
+<main>
+<header><a href="../../Start.html">← STARBASE &nbsp; / &nbsp; FLIGHT 16</a><small>ROBLOX STUDIO</small></header>
+<div class="line"><h1>Ride Starship</h1><a href="Ride.mp4">▶ Watch the rider demo</a></div>
+<nav aria-label="Guide sections"></nav>
+<div class="panel">
+<a id="frame" title="Open the full-resolution frame"><img alt="" id="photo"></a>
+<div class="summary" aria-live="polite">
+<div class="line"><div id="keys"></div><div class="controls"><small id="count"></small><button aria-label="Previous frame" id="prev">←</button><button aria-label="Next frame" id="next">→</button></div></div>
+<h2 id="step"></h2><p id="desc"></p>
+</div>
+</div>
+<div id="strip" aria-label="Frames in this section"></div>
+<footer><a href="Recovery.mp4">Watch both catches ↗</a><a href="OrbitCompare.html">Compare orbital cameras ↗</a><a href="../Guide.md">Control reference ↗</a></footer>
+</main>
+<script>
+const list=__SCREENS__, $=id=>document.getElementById(id), nav=document.querySelector('nav');
+let current=-1;
+function press(node,yes){node.setAttribute('aria-pressed',String(yes))}
+function show(n){
+ n=(n+list.length)%list.length;
+ const r=list[n],change=!list[current]||list[current].group!==r.group;current=n;
+ $('frame').href=r.source;$('photo').src=r.source;$('photo').alt=r.title+' in Roblox Studio';
+ $('step').textContent=r.title;$('keys').textContent=r.keys;$('desc').textContent=r.caption;
+ $('count').textContent=String(n+1).padStart(2,'0')+' / '+list.length;
+ if(change){
+   $('strip').replaceChildren();
+   for(const node of nav.children)press(node,node.textContent===r.group);
+   list.forEach((v,i)=>{
+     if(v.group!==r.group)return;
+     const b=document.createElement('button'),im=document.createElement('img'),name=document.createElement('span');
+     b.dataset.id=i;im.src=v.source;im.alt='';name.textContent=v.title;b.onclick=()=>show(i);
+     b.append(im,name);$('strip').append(b);
+   });
+ }
+ for(const b of $('strip').children)press(b,Number(b.dataset.id)===current);
+}
+for(const group of new Set(list.map(v=>v.group))){
+ let b=document.createElement('button');b.textContent=group;b.onclick=()=>show(list.findIndex(v=>v.group===group));nav.append(b)
+}
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1);
+show(0);
+</script></body></html>

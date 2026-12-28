@@ -38,8 +38,13 @@
 !/work/studio/daylight.npy
 !/work/studio/OrbitParts.json
 !/work/studio/GroundSeeds.json
-!/work/studio/ground_inputs.json
-!/work/studio/turn_data.json
+!/work/studio/index.html
+!/work/studio/onboard.html
+!/work/studio/viewer.html
+!/work/studio/chapters.json
+!/work/studio/metrics.json
+!/work/studio/Ride_edit.json
+!/work/studio/RideMarks.json
 # One-off desktop diagnostics and capture automation are not part of the build.
 /work/studio/sound_receive.py
 /work/studio/connect.py
@@ -57,6 +62,9 @@
 /work/studio/inspect_r6.luau
 /work/studio/probe.luau
 /work/studio/nightrefs.cjs
+# Obsolete drafts of release notes. Maintained guides live in outputs.
+/work/studio/recovery_guide.py
+/work/studio/game_report.py
 # Per-machine state and in-use files.
 *.lock
 *.blend[0-9]*

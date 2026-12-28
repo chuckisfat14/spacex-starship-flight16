@@ -23,7 +23,7 @@ The FBX contains 103 mesh objects with 91,844 triangles in total. The wheel bank
 
 ## See it in motion
 
-In [the Studio place](../Roblox/Flight16.rbxlx), press **F5**, then **T** and choose **Unload and transfer**. Watch the service connections retract, the two arms slew, the skirt settle on the stand and the green lights come on. **Convoy to Mega Bay 1** starts at the end of that transfer. **V** selects the booster camera to follow the load while the automatic camera cuts to orbit.
+In [the Studio place](../Roblox/Flight16.rbxlx), press **F5**, then choose **Scenes → Unload and transfer**. Watch the service connections retract, the two arms slew, the skirt settle on the stand and the green lights come on. **Convoy to Mega Bay 1** starts at the end of that transfer. Cycle **Auto cam** to **Booster** to follow the load while the automatic camera cuts to orbit.
 
 [Convoy.luau](../Roblox/Source/Convoy.luau) positions the wheel banks, running lights, lift posts and escorts. [Road.luau](../Roblox/Source/Road.luau) defines the centreline at Starbase. [RoadTime.luau](../Roblox/Source/RoadTime.luau) compresses the road trip in the film. Steering angles follow the tangent at each axle. Height compensators keep the load vertical on the pad ramp.
 

@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Chase a hull panel",
+  "tag": "B23   /   LIVE PHYSICS",
+  "start": 0,
+  "rate": 1
+ },
+ {
+  "name": "Radial spread",
+  "tag": "OVERHEAD   /   HALF SPEED",
+  "start": 7.78,
+  "rate": 0.5
+ },
+ {
+  "name": "Ship scrape",
+  "tag": "TOWER 2   /   7 M/S",
+  "start": 14.8,
+  "rate": 1
+ },
+ {
+  "name": "Booster scrape",
+  "tag": "TOWER 2   /   7 M/S",
+  "start": 24.29,
+  "rate": 1
+ },
+ {
+  "name": "Booster strike",
+  "tag": "TOWER 2   /   166 M/S",
+  "start": 33.03,
+  "rate": 1
+ },
+ {
+  "name": "Ship strike",
+  "tag": "TOWER 2   /   206 M/S",
+  "start": 45.482,
+  "rate": 1
+ },
+ {
+  "name": "Heat shield in flight",
+  "tag": "S43   /   HALF SPEED",
+  "start": 56.123,
+  "rate": 0.5
+ },
+ {
+  "name": "Tower wreckage",
+  "tag": "AFTER IMPACT   /   PAD 02",
+  "start": 71.185,
+  "rate": 1
+ }
+]

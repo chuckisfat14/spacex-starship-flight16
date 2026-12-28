@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Flight 16 · Starbase</title>
+<style>
+:root{--bg:#0c1419;--panel:#121f25;--muted:#a7b8bf;--main:#f2f5f3;--accent:#72edcc;--line:#2a3b43;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:0;background:var(--bg);color:var(--main);font:15px/1.55 "Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1480px;margin:auto;padding:0 clamp(18px,4.6vw,70px)}
+a,button,select{font-family:inherit;font-size:inherit;color:inherit}
+a{color:var(--accent);text-underline-offset:4px}
+a:hover{text-decoration-color:transparent;color:white}
+button,.btn,select{cursor:pointer;border:1px solid var(--line);background:transparent;border-radius:6px;padding:9px 14px;font-weight:540;text-decoration:none;transition:background .15s ease,color .15s ease;line-height:1.4}
+button:hover,.btn:hover,select{background:#22353d}
+button[aria-pressed=true],.btn.fill{background:var(--accent);color:#081d18;border-color:var(--accent);font-weight:620}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #ffcb82;outline-offset:4px}
+header,.row,.tabs,.nav,.brand,.actions,.links,.controls,.arrows{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:16px;letter-spacing:.12em;font-weight:670;text-transform:uppercase;gap:10px}
+.nav{font-size:14px;gap:24px}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--main)}
+.small,small,.stamp,.tag,.num,.k,.title,.chapter time,.badge{font:12px/1.45 var(--mono);color:var(--muted)}
+.small,small,.stamp,.tag,.title,.badge{text-transform:uppercase;letter-spacing:.08em}
+.tag,.title,.stamp{color:var(--accent)}
+.stamp{display:flex;align-items:center;gap:9px}
+.stamp::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.1;font-weight:580;letter-spacing:-.043em}
+h1{font-size:clamp(43px,5.2vw,72px)}
+h2{font-size:clamp(30px,3vw,46px)}
+h3{font-size:clamp(22px,1.8vw,29px)}
+p{color:var(--muted);max-width:740px}
+.hero{padding:34px 0 24px;align-items:flex-end}
+.hero p{margin:11px 0 0}
+.tabs,.arrows{gap:5px}
+.tabs{padding:4px;border:1px solid var(--line);border-radius:8px}
+.tabs button{border:0;font-size:14px;padding:8px 16px;color:var(--muted)}
+.tabs button[aria-pressed=true]{color:#071916}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 302px;align-items:stretch}
+.video{position:relative;display:grid;align-items:center;background:#05090c;min-width:0}
+video{display:block;width:100%;aspect-ratio:1.85;object-fit:contain;background:#05090c}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.chapters{padding:16px 13px 11px;display:flex;flex-direction:column;justify-content:space-evenly;gap:2px;min-width:0}
+.chapters .row{padding:0 11px 10px}
+.chapter{display:grid;grid-template-columns:48px auto;gap:6px;align-items:center;text-align:left;width:100%;border:1px solid transparent;border-radius:5px;font-size:14px;padding:8px 11px;color:#d6e2e6;font-weight:430}
+.chapter:after{content:"";position:absolute}
+.chapter[aria-current=true]{border-color:#2e605a;background:#1a3738;color:#baffed;font-weight:550}
+.chapter[aria-current=true] time{color:var(--accent)}
+.controls{padding:15px 0 4px;gap:10px 21px;color:var(--muted);font-size:13px}
+.controls span{display:inline-flex;align-items:center;gap:6px}
+kbd{font:13px var(--mono);display:inline-block;text-align:center;min-width:24px;padding:3px 5px;border-radius:4px;border:1px solid #40525c;border-bottom-width:2px;color:var(--main)}
+section{margin:47px 0}
+.launcher{display:grid;grid-template-columns:1fr 1fr;gap:26px;background:linear-gradient(112deg,#17312f,#12232b 66%);padding:clamp(19px,3vw,36px);margin-top:29px}
+.launcher p{font-size:14px;margin:10px 0 17px}
+.launcher .title{display:block;margin-bottom:9px}
+b,strong{color:var(--main);font-weight:600}
+.action,.links,.actions{font-size:14px}
+.links{gap:8px 20px}
+.actions{gap:8px}
+#path{display:none;background:#0d181b;border:1px solid #476a66;color:var(--main);font:13px var(--mono);width:100%;padding:8px;margin-top:9px}
+#edcopy{color:#e9fffc;border-color:#446665}
+hr{height:1px;background:var(--line);border:0;margin:0}
+.heading{align-items:end;gap:16px;margin:12px 0 22px}
+.detail{display:grid;grid-template-columns:1.05fr 1.8fr;gap:25px}
+#motion p{margin:8px 0 15px}
+#motion .btn{display:inline-flex;align-items:center;gap:18px;margin:5px 0 12px}
+#motion .left{padding-top:9px}
+#motion .left p:last-child{font-size:13px;margin-bottom:7px}
+.frame{padding:9px 17px;overflow:auto}
+.chart{margin-top:16px;padding:13px 17px;font-size:14px}
+.chart summary{cursor:pointer;color:var(--main);font-weight:580}
+.chart summary::marker{color:var(--accent)}
+.chart .row{margin-top:13px;gap:9px}
+.chart label{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.chart .keys{display:flex;align-items:center;gap:14px;color:var(--muted);flex-wrap:wrap}
+.chart .keys span:before{content:"";display:inline-block;background:var(--key);width:12px;height:3px;margin-right:7px;vertical-align:middle}
+.chart canvas{width:100%;height:245px;display:block;margin:8px 0}
+.chart p{max-width:980px;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{text-align:right;padding:13px 8px}
+th{font:12px/1.6 var(--mono);color:var(--muted)}
+td{border-top:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left;padding-left:1px}
+td:last-child,th:last-child{padding-right:1px}
+td:nth-child(3){font-weight:600;color:var(--accent)}
+#caption{font-size:13px;border-top:1px solid var(--line);padding-top:11px;color:var(--muted);margin:0 0 7px}
+.gallery{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.gHead{padding:18px 20px;align-items:start;gap:9px}
+.gHead p{font-size:14px;margin-top:6px}
+.gHead h3{font-size:24px}
+.gallery img{width:100%;height:100%;display:block;object-fit:contain}
+.view{display:block;background:#080e12;height:clamp(320px,33vw,504px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gFoot{padding:15px 20px}
+.gFoot .row{margin-bottom:11px}
+.gFoot .links{gap:8px 18px;font-size:14px}
+.arrows button{min-width:37px;padding:4px 7px;font-size:18px}
+#arts{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:19px}
+#arts button{font-size:14px}
+.citygallery{display:grid;grid-template-columns:238px 1fr;background:#080e12}
+.places{background:var(--panel);display:flex;flex-direction:column;padding:13px;justify-content:space-evenly}
+.places button{text-align:left;border-color:transparent;color:var(--muted);font-size:14px;font-weight:500}
+.places .num{margin-right:14px}
+.places button[aria-pressed=true]{background:#193a39;border-color:#2b5b56;color:#c5fff0}
+.places button[aria-pressed=true] .num{color:var(--accent)}
+.citygallery img{width:100%;display:block;object-fit:contain}
+.citygallery a{display:grid;place-items:center}
+.info{margin-top:15px}
+.sources{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.sources p{font-size:14px;margin-top:13px}
+.sources .links{margin-top:16px}
+footer{border-top:1px solid var(--line);padding:21px 0 35px;color:var(--muted);font-size:12px;line-height:1.8}
+footer p{max-width:1100px}
+footer a{color:#b8cecf}
+@media(min-width:1400px){.chapter{padding-top:11px;padding-bottom:11px}}
+@media(max-width:1080px){
+.wrap{grid-template-columns:1fr 260px}
+.chapters{padding:9px}.chapter{padding:6px 7px}
+.detail{grid-template-columns:1fr 1.55fr;gap:16px}
+td,th{padding:12px 6px}
+.launcher{gap:18px}
+}
+@media(max-width:940px){
+.wrap,.detail,.gallery{grid-template-columns:minmax(0,1fr)}
+#chapters{display:grid;grid-template-columns:repeat(2,1fr)}
+.chapters .row{grid-column:span 2;padding:8px}
+.detail{gap:17px}
+#motion .left{padding:0}
+.view{height:clamp(336px,60vw,550px)}
+.citygallery{grid-template-columns:1fr}
+.places{display:grid;grid-template-columns:repeat(3,1fr);order:2;gap:3px}
+.places button{padding:7px}
+.citygallery a{order:1}
+header{padding:16px 0}
+.nav{gap:17px;order:3;justify-content:center}
+}
+@media(max-width:720px){
+.tabs[aria-label="Film"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+.tabs[aria-label="Film"] button{white-space:normal;line-height:1.25;min-height:36px}
+.nav{width:100%;justify-content:flex-start;gap:16px}
+.nav a{font-size:13px}
+.hero{padding:22px 0 17px}
+h1{font-size:40px}
+.hero p{font-size:14px}
+.launcher,.sources{grid-template-columns:minmax(0,1fr)}
+.launcher{gap:24px}
+.controls{gap:10px 12px}
+section{margin:35px 0}
+.places{grid-template-columns:repeat(2,minmax(0,1fr))}
+.places button{font-size:13px}
+.places .num{margin-right:7px}
+#arts button{padding:8px 9px;font-size:13px}
+.chapters .row{padding:4px 6px}
+#chapters{gap:2px;padding:9px}
+.chapter{font-size:13px;grid-template-columns:42px minmax(0,1fr);padding:7px 5px;gap:1px}
+.chapter time{font-size:11px}
+.frame{padding:9px 11px}
+.frame td{font-size:13px}
+.stamp{font-size:10px}
+}
+@media(max-width:520px){
+main{padding:0 14px}
+h1{font-size:35px}
+.nav{gap:13px}
+#chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
+.chapter{display:flex;align-items:baseline;flex-direction:column;gap:1px}
+.chapter time{font-size:10px}
+.gallery .gHead,.gFoot{padding:14px}
+.view{height:295px}
+.tabs button{padding:7px 12px;font-size:13px}
+.frame table{white-space:normal}
+.frame td,.frame th{font-size:12px;padding:8px 4px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg width="21" height="29" viewBox="0 0 22 30" aria-hidden="true"><g fill="none" stroke="#72edcc" stroke-width="1.5" stroke-linejoin="round"><path d="M7.4 23V10C7.4 6.6 8.3 3.4 11 1c2.7 2.4 3.6 5.6 3.6 9v13zM7.4 7l-3 3v2l3-1m7.2-4 3 3v2l-3-1M7.4 15l-4 5v3h4m7.2-8 4 5v3h-4M9 25v3m4-3v3"/></g></svg>Flight 16</div>
+<nav class="nav" aria-label="Contents"><a href="#film">Films</a><a href="#studio">Studio</a><a href="#motion">Debris</a><a href="#hardware">Hardware</a><a href="#city">Starbase</a></nav>
+<span class="stamp">Local project</span>
+</header>
+<div class="hero row" id="film">
+<div><h1>Starbase, Pad 2</h1><p>Ship 43 &nbsp; / &nbsp; Booster 23 &nbsp; / &nbsp; Tower 2</p></div>
+<div class="tabs" aria-label="Film"><button data-film="0" aria-pressed="true">Double recovery</button><button data-film="3" aria-pressed="false">Ride the rocket</button><button data-film="1" aria-pressed="false">Debris tests</button><button data-film="2" aria-pressed="false">Ground impacts</button></div>
+</div>
+<div class="wrap card">
+<div class="video"><video id="filmPlayer" preload="metadata" controls playsinline poster="Roblox/Review/Recovery.jpg" src="Roblox/Review/Recovery.mp4" aria-label="Flight 16 Studio footage"></video></div>
+<div class="chapters" id="chapters"></div>
+</div>
+<div class="controls">
+<span><kbd>Space</kbd> Pause or resume</span><span>Free cam · Drag to orbit</span><span>Scroll to zoom</span><span>Middle-drag to pan</span>
+</div>
+<section class="launcher card" id="studio">
+<div><span class="title">Roblox Studio</span><h3>Play the full place</h3>
+<p>Start Play for both catches. Choose <b>Scenes → Starlink deploy</b> to follow all 24 satellites. For a ride, choose <b>Scenes → Walk up and ride</b>. Hold <b>E</b> at either hull to attach, then select <b>Launch</b>.</p>
+<div class="actions"><a class="btn fill" href="Roblox/Flight16.rbxlx" id="file">Flight16.rbxlx ↗</a><button id="edcopy">Copy file path</button></div><input readonly aria-label="Path to the local place" id="path">
+</div>
+<div><span class="title">Local assets</span><h3>Using another PC?</h3>
+<p>The full place reads the installed <b>Flight16_Stack</b> folder. On a fresh install, use the portable place for an easier setup. Press <b>F5</b> and allow time for it to assemble. It uses lighter models and built-in sounds.</p>
+<div class="links"><a href="Roblox/Flight16_Portable.rbxlx">Portable place</a><a href="Roblox/Flight16_Stack.zip">Asset archive</a><a href="Roblox/Guide.md">Studio guide</a></div></div>
+</section>
+<hr>
+<div class="links info"><a href="Roblox/Review/OnBoard.html">Riding and flight controls ↗</a><a href="Roblox/Review/OrbitCompare.html">Compare the orbital views ↗</a><a href="Roblox/References.md">Footage and model notes ↗</a></div>
+<section id="motion">
+<span class="title">01 &nbsp; / &nbsp; Destruction</span>
+<div class="row heading"><h2>Debris in motion</h2><div class="tabs" aria-label="Test build"><button data-edition="Full" aria-pressed="true">Full</button><button data-edition="Portable" aria-pressed="false">Portable</button></div></div>
+<div class="detail">
+<div class="left"><h3>Follow the fragments</h3>
+<p>Orbit the paths of individual pieces from six Studio runs. Switch to the side view to see lift, then look straight down to compare the spread.</p>
+<a class="btn fill" href="Roblox/Review/Paths.html">Explore 3D paths <span>↗</span></a>
+<p>Slow scrapes remove a local section. Above the 40 m/s game threshold, damage spreads through the tower. Resting pieces freeze to reduce the physics load.</p></div>
+<div class="frame card">
+<table aria-label="Performance in Studio"><thead><tr><th>Impact</th><th>Peak bodies</th><th>Live FPS</th><th>Scripted FPS</th><th>Live p95</th></tr></thead><tbody id="stats"></tbody></table>
+<p id="caption"></p></div>
+</div>
+<details class="card chart" id="chart"><summary>Compare frame times after impact</summary>
+<div class="row"><label>Scene <select id="sceneChoice"><option>Booster into tower</option><option>Ship into tower</option><option>Booster ground</option><option>Ship ground</option></select></label>
+<div class="keys"><span style="--key:#72edcc">Live</span><span style="--key:#ffc380">Scripted</span></div></div>
+<canvas id="frameGraph" role="img" aria-label="Median and maximum frame times over the first 9.8 seconds after impact"></canvas>
+<p>Lower is faster. Each line shows the median frame time in 0.2-second intervals across two runs. The dots show the slowest frame in each interval. A constant 30 FPS corresponds to 33.3 ms per frame.</p>
+</details>
+<div class="links info"><a href="Roblox/Review/Performance.md">Timing report</a><a href="Roblox/Review/Frame_times.csv">Frame data</a><a href="Roblox/Validation.json">Studio checks</a><a href="Roblox/Review/Displacement.json">Travel distances</a></div>
+</section>
+<hr>
+<section id="hardware"><span class="title">02 &nbsp; / &nbsp; Blender</span><div class="heading row"><h2>Inspect the hardware</h2><a href="LaunchSite/Flight16.blend">Open the combined project ↗</a></div>
+<nav id="arts" aria-label="Assembly"></nav>
+<div class="card">
+<div class="gHead row"><div><h3 id="name"></h3><p id="desc"></p></div><div class="links"><a id="blendLink" href="LaunchSite/Flight16.blend">Blender file</a><a id="guideLink" href="LaunchSite/Guide.md">Guide &amp; exports</a></div></div>
+<a class="view" id="large" href="LaunchSite/View_01.png"><img id="art" loading="lazy" alt="Flight 16 launch site"></a>
+<div class="row gFoot"><div><span id="count" class="mono small"></span> &nbsp; <span id="alt"></span></div><div class="arrows"><button aria-label="Previous image" id="prev">←</button><button aria-label="Next image" id="next">→</button></div></div>
+</div>
+<div class="links info"><a href="Ship43/Ship43_Fragments.blend">Ship fragments</a><a href="Booster23/Booster23_Fragments.blend">Booster fragments</a><a href="StarlinkV3/Guide.md">Starlink V3</a><a href="Mechazilla/Previews/Tower2_Motion.mp4">Tower motion test</a><a href="Build%20progress.md">Production notes</a></div>
+</section>
+<hr>
+<section id="city"><span class="title">03 &nbsp; / &nbsp; Starbase</span><div class="heading row"><h2>Nine places to explore</h2>
+<div class="tabs"><button data-view="Fly" aria-pressed="true">Aerial</button><button data-view="Walk" aria-pressed="false">On foot</button></div></div>
+<div class="card citygallery"><nav id="places" class="places" aria-label="Starbase places"></nav><a id="spotLink" href="Roblox/Review/Starbase/Stop_01_Fly.jpg"><img alt="Pad 2" loading="lazy" id="spot" width="1785" height="974" style="height:auto"></a></div>
+<div class="row info"><p>In Studio, select <b>Explore</b>, choose a destination under <b>Places</b> and switch between <b>Fly</b> and <b>Walk</b>. In Fly, drag to look around and use the on-screen arrows.
+<div class="links"><a href="Starbase/Explore.html">City atlas ↗</a><a href="Starbase/Ground/Guide.md">Ground maps</a><a href="Starbase/Starbase.blend">Starbase.blend</a></div></div>
+</section>
+<hr>
+<section class="sources">
+<div><h3>Flight and simulation</h3><p>The models follow the Flight 16 configuration. The game compresses the ascent and depicts a fictional loss of both stages. The clips use Studio viewport footage and a separate mix of the project’s original sound effects.</p><div class="links"><a href="Roblox/References.md">Flight and audio references</a><a href="README.md">Project index</a></div></div>
+<div><h3>Reference registers</h3><p>Each register separates visible hardware from estimates. The local build is a single-viewer simulation. Neither place has been published.</p>
+<div class="links"><a href="Ship43/References.md">Ship</a><a href="Booster23/References.md">Booster</a><a href="Mechazilla/References.md">Tower</a><a href="Pad2/Guide.md">Mount</a><a href="Starbase/References.md">City</a></div></div>
+</section>
+<footer><p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Land cover © ESA WorldCover project 2021. Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const movies=__MOVIES__,art=__ASSETS__,sites=__SITES__,scores=__PERFORMANCE__;
+let active=0,selection=0,pic=0,site=0,kind="Fly";
+const player=$("filmPlayer");
+function num(v){return String(v).padStart(2,'0');}
+function stamp(t){return num(Math.floor(t/60))+":"+num(Math.floor(t%60));}
+function press(selector,element){for(const node of document.querySelectorAll(selector))node.setAttribute("aria-pressed",node===element);}
+function highlight(){
+ const buttons=$("chapters").querySelectorAll(".chapter");
+ let j=0;
+ const t=player.currentTime;
+ movies[active].chapters.forEach((a,i)=>{if(t+.01>=a[1])j=i;});
+ buttons.forEach((b,i)=>b.setAttribute("aria-current",i===j?"true":"false"));
+}
+function movie(i){
+ player.style.aspectRatio=i===0||i===3?"43 / 20":"37 / 20";
+ const film=movies[i];if(i!==active){
+ player.pause();active=i;player.poster="Roblox/Review/"+film.poster;player.src="Roblox/Review/"+film.src;player.load();}
+ player.setAttribute("aria-label",film.name+" · Roblox Studio");
+ const holder=$("chapters");holder.replaceChildren();
+ const head=document.createElement('div');head.className="row";
+ head.innerHTML='<small>Chapters</small><a class="small" href="Roblox/Review/'+film.src+'">Open MP4 ↗</a>';holder.append(head);
+ for(const [name,t] of film.chapters){
+   const b=document.createElement("button");
+   b.className="chapter";b.innerHTML="<time>"+stamp(t)+"</time><span>"+name+"</span>";
+   b.onclick=()=>{player.currentTime=t;player.play().catch(()=>{});highlight();};holder.append(b);
+ }
+ highlight();
+}
+for(const node of document.querySelectorAll("[data-film]"))node.onclick=()=>{press("[data-film]",node);movie(Number(node.dataset.film));};
+player.addEventListener('timeupdate',highlight);
+movie(0);
+$("edcopy").onclick=async()=>{
+ let value=decodeURIComponent(new URL($("file").href).pathname);
+ if(/^\/[A-Za-z]:\//.test(value))value=value.slice(1).replaceAll('/','\\');
+ try{await navigator.clipboard.writeText(value);$("edcopy").textContent="Path copied";setTimeout(()=>$("edcopy").textContent="Copy file path",2000);}
+ catch{let p=$("path");p.value=value;p.style.display="block";p.focus();p.select();}};
+const traces=__TRACES__;
+let edition="Full";
+function drawGraph(){
+ if(!$('chart').open)return;
+ const c=$('frameGraph'),g=c.getContext("2d"),w=c.clientWidth,h=c.clientHeight;
+ if(w<110||h<80)return;
+ const dpi=Math.min(2,window.devicePixelRatio||1);
+ c.width=Math.round(w*dpi);c.height=Math.round(h*dpi);g.scale(dpi,dpi);
+ const choice=$("sceneChoice").value,lines=traces[edition][choice];
+ const hi=Math.max(50,Math.ceil(Math.max(...Object.values(lines).flat().map(v=>v[1]))/10)*10);
+ const x=t=>48+(w-70)*t/9.8,y=v=>h-29-(h-55)*v/hi;
+ g.font="12px Consolas,monospace";g.fillStyle="#acbec3";g.textAlign="left";g.fillText("ms",15,13);
+ g.fillText(edition+" place",48,13);
+ g.textAlign="right";
+ for(let i=0;i<=hi;i+=(hi>90?20:10)){
+  g.strokeStyle="#2c4149";g.beginPath();g.moveTo(48,y(i));g.lineTo(w-22,y(i));g.stroke();g.fillText(i,37,y(i)+4);
+ }
+ g.setLineDash([3,6]);g.strokeStyle="#71868d";g.beginPath();g.moveTo(48,y(1000/30));g.lineTo(w-22,y(1000/30));g.stroke();g.setLineDash([]);
+ g.textAlign="center";
+ for(const t of (w<530?[0,3,6,9.8]:[0,1,2,3,4,5,6,7,8,9.8]))g.fillText(t+" s",x(t),h-7);
+ for(const [key,color] of [["Authored","#ffc380"],["Live","#72edcc"]]){
+  const r=lines[key];g.strokeStyle=g.fillStyle=color;g.lineWidth=2.1;g.lineJoin="round";g.beginPath();
+  r.forEach((v,i)=>{let a=x((i+.5)*.2);if(i)g.lineTo(a,y(v[0]));else g.moveTo(a,y(v[0]))});g.stroke();g.globalAlpha=.85;
+  r.forEach((v,i)=>{g.beginPath();g.arc(x((i+.5)*.2),y(v[1]),w<530?1.7:2.6,0,Math.PI*2);g.fill()});g.globalAlpha=1;
+ }
+ c.setAttribute("aria-label",edition+" "+choice+". The slowest live frame took "+scores[edition][choice].Live.maxMs+" milliseconds. The slowest scripted frame took "+scores[edition][choice].Authored.maxMs+" milliseconds.");
+}
+$("chart").ontoggle=drawGraph;$("sceneChoice").onchange=drawGraph;
+new ResizeObserver(drawGraph).observe($('frameGraph'));
+function table(k){
+ edition=k;drawGraph();
+ const e=scores[k],h=$('stats');h.replaceChildren();let peak=0;
+ for(const [name,data] of Object.entries(e)){
+   if(!data.Authored)continue;
+   const tr=document.createElement("tr");
+   for(const val of [name,data.Live.peakActive,data.Live.fps.toFixed(2),data.Authored.fps.toFixed(2),data.Live.p95Ms.toFixed(1)+" ms"]){
+     const td=document.createElement("td");td.textContent=val;tr.append(td);}
+   h.append(tr);peak=Math.max(peak,data.Live.maxMs);
+ }
+ $("caption").textContent="Two runs per mode on one PC, sampled for 9.8 seconds after contact. In live mode, 95% of frames took at most the p95 time shown. The slowest frame took "+peak.toFixed(1)+" ms.";
+}
+for(const node of document.querySelectorAll("[data-edition]"))node.onclick=()=>{press("[data-edition]",node);table(node.dataset.edition);};
+table("Full");
+function renderArt(){
+ const [label,blend,guide,line,media]=art[selection];const [img,title]=media[pic];
+ $("name").textContent=label;$("desc").textContent=line;
+ $("blendLink").href=blend;$("guideLink").href=guide;
+ $("large").href=$("art").src=img;$("art").alt=label+" · "+title;
+ $("count").textContent=num(pic+1)+" / "+num(media.length);$("alt").textContent=title;
+}
+art.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.setAttribute("aria-pressed",i===0);
+ b.onclick=()=>{press("#arts button",b);selection=i;pic=0;renderArt();};$("arts").append(b);});
+function move(d){let n=art[selection][4].length;pic=(pic+d+n)%n;renderArt();}
+$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);renderArt();
+function renderPlace(){$("spotLink").href=$("spot").src="Roblox/Review/Starbase/Stop_"+num(site+1)+"_"+kind+".jpg";$("spot").alt=sites[site]+(kind==="Fly"?" from the air":" on foot");}
+sites.forEach((name,i)=>{let b=document.createElement('button');b.innerHTML='<span class="num">'+num(i+1)+'</span>'+name;b.setAttribute("aria-pressed",i===0);b.onclick=()=>{press("#places button",b);site=i;renderPlace();};$("places").append(b);});
+for(const n of document.querySelectorAll("[data-view]"))n.onclick=()=>{press("[data-view]",n);kind=n.dataset.view;renderPlace();};
+renderPlace();
+</script></body></html>
