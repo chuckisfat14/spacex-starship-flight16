@@ -1,0 +1,215 @@
+{
+  "windMissing": 0,
+  "ambientSilent": 1,
+  "released": 24,
+  "phases": [
+    [
+      -10,
+      "Flame diverter"
+    ],
+    [
+      -3,
+      "Engine startup"
+    ],
+    [
+      0,
+      "Liftoff"
+    ],
+    [
+      4.8,
+      "Ascent"
+    ],
+    [
+      16.6,
+      "Booster cutoff"
+    ],
+    [
+      17.8,
+      "Hot staging"
+    ],
+    [
+      19.7,
+      "Separation"
+    ],
+    [
+      20.2,
+      "Boostback burn"
+    ],
+    [
+      28.2,
+      "Booster coast"
+    ],
+    [
+      36,
+      "Ship ascent"
+    ],
+    [
+      44,
+      "Booster descent"
+    ],
+    [
+      46.6,
+      "Landing burn"
+    ],
+    [
+      53.6,
+      "Final approach"
+    ],
+    [
+      61,
+      "Arms closing"
+    ],
+    [
+      64,
+      "Super Heavy caught"
+    ],
+    [
+      69,
+      "Lowering to mount"
+    ],
+    [
+      83,
+      "Reconnecting booster"
+    ],
+    [
+      86,
+      "Propellant offload"
+    ],
+    [
+      97.3,
+      "Quick disconnect"
+    ],
+    [
+      101,
+      "Lifting clear"
+    ],
+    [
+      107,
+      "Moving to transporter"
+    ],
+    [
+      117,
+      "Seating on stand"
+    ],
+    [
+      122,
+      "Releasing booster"
+    ],
+    [
+      129,
+      "Leaving Pad 2"
+    ],
+    [
+      139,
+      "Transport to Starbase"
+    ],
+    [
+      158,
+      "Production site"
+    ],
+    [
+      165,
+      "Mega Bay 1"
+    ],
+    [
+      170,
+      "Ship in orbit"
+    ],
+    [
+      178,
+      "Atmospheric entry"
+    ],
+    [
+      191,
+      "Return from WNW"
+    ],
+    [
+      201,
+      "Guided descent"
+    ],
+    [
+      210,
+      "Belly descent"
+    ],
+    [
+      214,
+      "Landing burn"
+    ],
+    [
+      215,
+      "Flip to vertical"
+    ],
+    [
+      220,
+      "Tower approach"
+    ],
+    [
+      226,
+      "Arms closing"
+    ],
+    [
+      232,
+      "Starship caught"
+    ],
+    [
+      237,
+      "Lowering to service"
+    ],
+    [
+      245.9,
+      "Connecting Ship"
+    ],
+    [
+      251.2,
+      "Double recovery complete"
+    ],
+    [
+      252,
+      "Complete"
+    ]
+  ],
+  "frames": 13428,
+  "lastShake": 0,
+  "roarSilent": 1,
+  "gantry": false,
+  "stages": {
+    "EngineB": 33,
+    "Released": 24,
+    "EngineS": 6,
+    "NightFactor": 1,
+    "BayOpen": 1
+  },
+  "restarts": 0,
+  "lastPower": 0,
+  "slow": 4,
+  "ended": "Complete",
+  "played": 252,
+  "windInSpace": 0,
+  "windTimes": [],
+  "silentTimes": [
+    -7.995658398792148
+  ],
+  "roarWraps": 18,
+  "anyStopped": 0,
+  "samples": 4517,
+  "peaks": {
+    "Wind": 8.838919639587402,
+    "Radio": 8.399999618530273,
+    "Static": 6.699999809265137,
+    "Crawler": 0.17499999701976776,
+    "Airband": 3.759999990463257,
+    "B23 roar": 0.5820642113685608,
+    "Reentry": 0.19300000369548798,
+    "S43 bell": 0.42473822832107544,
+    "Gusts": 9.692051887512207
+  },
+  "maxPixels1080": 1.4267198587353724,
+  "roarSamples": 293,
+  "lowestCombined": 0,
+  "version": "PublishHD-2",
+  "wallt": 262.2,
+  "maxRad": 0.00185,
+  "shakeErrors": 0,
+  "transitions": 13,
+  "materials": 837
+}

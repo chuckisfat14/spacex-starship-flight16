@@ -3,6 +3,19 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+# HD releases, their build inputs, source mirrors and recorded checks.
+!/Build/
+/Build/*
+!/Build/Publish.md
+!/Build/Flight16_Publish*.rbxlx
+!/Build/*.png
+!/Build/PublishQA/
+!/Build/PlayerUpdate/
+!/Build/PlayerUpdate[0-9]*/
+/Build/*/*.rbxlx
+# Reusable muted base required by the --test builders.
+!/Build/PublishQA/Flight16_HD_Test.rbxlx
+/Build/**/*.building
 !/tools/
 !/outputs/
 !/work/

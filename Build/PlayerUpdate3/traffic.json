@@ -1,0 +1,203 @@
+{
+  "drift": 0.0013810679083690047,
+  "night": {
+    "lights": 88,
+    "total": 43,
+    "active": 8,
+    "body": 18,
+    "solid": 0,
+    "lit": 88,
+    "beams": 31,
+    "truck": 5,
+    "near": 5,
+    "n": 18
+  },
+  "move": 24,
+  "checks": {
+    "18": {
+      "convoy": false,
+      "t": -6,
+      "vehicles": 7,
+      "expected": -6
+    },
+    "9": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 142,
+      "expected": 142
+    },
+    "1": {
+      "convoy": false,
+      "t": 2,
+      "vehicles": 9,
+      "expected": 2
+    },
+    "15": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 137,
+      "expected": 137
+    },
+    "3": {
+      "convoy": false,
+      "t": 64,
+      "vehicles": 0,
+      "expected": 64
+    },
+    "2": {
+      "convoy": false,
+      "t": 60,
+      "vehicles": 9,
+      "expected": 60
+    },
+    "5": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 84,
+      "expected": 84
+    },
+    "4": {
+      "convoy": false,
+      "t": 83,
+      "vehicles": 0,
+      "expected": 83
+    },
+    "7": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 122,
+      "expected": 122
+    },
+    "6": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 107,
+      "expected": 107
+    },
+    "14": {
+      "arrived": true,
+      "vehicles": 8,
+      "convoy": true,
+      "t": 179,
+      "expected": 179
+    },
+    "8": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 129,
+      "expected": 129
+    },
+    "16": {
+      "convoy": false,
+      "t": 41,
+      "vehicles": 9,
+      "expected": 41
+    },
+    "17": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 162,
+      "expected": 162
+    },
+    "13": {
+      "arrived": true,
+      "vehicles": 8,
+      "convoy": true,
+      "t": 174,
+      "expected": 174
+    },
+    "12": {
+      "arrived": true,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 171,
+      "expected": 171
+    },
+    "11": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 169.5,
+      "expected": 169.5
+    },
+    "10": {
+      "arrived": false,
+      "vehicles": 0,
+      "convoy": true,
+      "t": 156,
+      "expected": 156
+    }
+  },
+  "day": {
+    "lights": 88,
+    "total": 43,
+    "active": 0,
+    "body": 18,
+    "solid": 0,
+    "lit": 0,
+    "beams": 31,
+    "truck": 5,
+    "near": 5,
+    "n": 18
+  },
+  "paused": 0,
+  "rotate": 2,
+  "places": {
+    "loc6": {
+      "lights": 118,
+      "total": 43,
+      "active": 0,
+      "body": 23,
+      "solid": 0,
+      "lit": 0,
+      "beams": 41,
+      "truck": 5,
+      "near": 3,
+      "n": 23
+    },
+    "loc1": {
+      "lights": 52,
+      "total": 43,
+      "active": 0,
+      "body": 10,
+      "solid": 0,
+      "lit": 0,
+      "beams": 18,
+      "truck": 2,
+      "near": 0,
+      "n": 10
+    },
+    "loc8": {
+      "lights": 96,
+      "total": 43,
+      "active": 0,
+      "body": 18,
+      "solid": 0,
+      "lit": 0,
+      "beams": 33,
+      "truck": 3,
+      "near": 2,
+      "n": 18
+    },
+    "loc4": {
+      "lights": 88,
+      "total": 43,
+      "active": 0,
+      "body": 18,
+      "solid": 0,
+      "lit": 0,
+      "beams": 31,
+      "truck": 5,
+      "near": 5,
+      "n": 18
+    }
+  },
+  "bad": 0
+}

@@ -1,0 +1,104 @@
+{
+  "results": {
+    "1": {
+      "orbit": false,
+      "wind": 3.814690351486206,
+      "ambient": true,
+      "radio": 4.6200056076049805,
+      "camera": 0,
+      "time": -5.207818798720837,
+      "gust": 3.380768060684204
+    },
+    "3": {
+      "orbit": false,
+      "wind": 3.176283597946167,
+      "ambient": true,
+      "radio": 8.399999618530273,
+      "camera": 3,
+      "time": 84.8011800032109,
+      "gust": 3.789813280105591
+    },
+    "2": {
+      "orbit": true,
+      "wind": 0,
+      "ambient": true,
+      "radio": 7.308000087738037,
+      "camera": 4,
+      "time": 68.83270899578929,
+      "gust": 0
+    },
+    "5": {
+      "orbit": false,
+      "wind": 2.497577667236328,
+      "ambient": true,
+      "radio": 8.399999618530273,
+      "camera": 3,
+      "time": 118.7882688883692,
+      "gust": 4.226541519165039
+    },
+    "4": {
+      "orbit": true,
+      "wind": 0,
+      "ambient": true,
+      "radio": 7.30800199508667,
+      "camera": 4,
+      "time": 104.79744479060173,
+      "gust": 0
+    },
+    "7": {
+      "orbit": false,
+      "wind": 8.518291473388672,
+      "ambient": true,
+      "radio": 8.399999618530273,
+      "camera": 4,
+      "time": 196.78458979912102,
+      "gust": 7.4175028800964355
+    },
+    "6": {
+      "orbit": true,
+      "wind": 0,
+      "ambient": true,
+      "radio": 7.30800199508667,
+      "camera": 4,
+      "time": 185.815461197868,
+      "gust": 0
+    },
+    "9": {
+      "orbit": false,
+      "wind": 3.4381377696990967,
+      "ambient": true,
+      "radio": 8.399999618530273,
+      "camera": 0,
+      "time": 250.7724795024842,
+      "gust": 3.629446506500244
+    },
+    "8": {
+      "orbit": false,
+      "wind": 6.655636787414551,
+      "ambient": true,
+      "radio": 8.399999618530273,
+      "camera": 4,
+      "time": 215.77608610503376,
+      "gust": 8.697299003601074
+    },
+    "11": {
+      "orbit": false,
+      "wind": 2.436419725418091,
+      "ambient": true,
+      "radio": 4.619999885559082,
+      "camera": "fly",
+      "time": -10,
+      "gust": 4.2721662521362305
+    },
+    "10": {
+      "orbit": false,
+      "wind": 3.4604668617248535,
+      "ambient": true,
+      "radio": 4.62000846862793,
+      "camera": "walk",
+      "time": -10,
+      "gust": 3.6172187328338623
+    }
+  },
+  "errors": 0
+}

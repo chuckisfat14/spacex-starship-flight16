@@ -1,0 +1,61 @@
+{
+  "1": {
+    "engineShake": 0,
+    "scene": "Flight",
+    "active": "Booster impact",
+    "clock": 45.62834666736424,
+    "t": 44.74423047155142,
+    "ambience": true,
+    "mixInstances": 29
+  },
+  "3": {
+    "collapse": false,
+    "engineShake": 0,
+    "scene": "Booster scrape",
+    "active": "Glancing contact",
+    "clock": 27.173056670120225,
+    "t": 26.270559172993764,
+    "ambience": true,
+    "mixInstances": 25
+  },
+  "2": {
+    "collapse": false,
+    "engineShake": 0,
+    "scene": "Ship scrape",
+    "active": "Glancing contact",
+    "clock": 27.69486378770886,
+    "t": 26.798651289312225,
+    "ambience": true,
+    "mixInstances": 25
+  },
+  "5": {
+    "collapse": true,
+    "engineShake": 0,
+    "scene": "Booster strike",
+    "active": "Tower collapse",
+    "clock": 44.859502150297025,
+    "t": 43.96698385092602,
+    "ambience": true,
+    "mixInstances": 37
+  },
+  "4": {
+    "collapse": true,
+    "engineShake": 0,
+    "scene": "Ship strike",
+    "active": "Tower collapse",
+    "clock": 55.44582694994902,
+    "t": 54.540738546947594,
+    "ambience": true,
+    "mixInstances": 37
+  },
+  "6": {
+    "collapse": false,
+    "engineShake": 0.0004991375745828874,
+    "scene": "Double catch",
+    "active": "Liftoff",
+    "clock": 3.401489895507693,
+    "t": 2.5,
+    "ambience": true,
+    "mixInstances": 50
+  }
+}

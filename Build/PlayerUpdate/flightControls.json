@@ -1,0 +1,41 @@
+{
+  "respectsPause": true,
+  "launch": "Flame diverter",
+  "descent": {
+    "1": -2.06668758392334,
+    "4": 15.085315704345703,
+    "3": -15.085315704345703,
+    "2": -3.1086244689504383e-15
+  },
+  "fly": "Fly",
+  "explore": "Walk",
+  "walkLock": "Enum.MouseBehavior.LockCenter",
+  "ret": "Walk",
+  "move": {
+    "1": 45.2629508972168,
+    "4": 45.69273376464844,
+    "3": 0.00768280029296875,
+    "2": -5.773159728050814e-15
+  },
+  "up": {
+    "1": 9.848503112792969,
+    "4": 71.88443756103516,
+    "3": 71.88690948486328,
+    "2": -8.43769498715119e-15
+  },
+  "speed": "Fast",
+  "hover": 0,
+  "state": "Paused",
+  "off": true,
+  "walkDefault": "Enum.MouseBehavior.Default",
+  "control": {
+    "1": -1.8772621154785156,
+    "4": 13.702648162841797,
+    "3": -13.702648162841797,
+    "2": -3.1086244689504383e-15
+  },
+  "tap": 40.87554168701172,
+  "again": "Fly",
+  "lockAfterDown": "Enum.MouseBehavior.Default",
+  "after": "Enum.MouseBehavior.Default"
+}

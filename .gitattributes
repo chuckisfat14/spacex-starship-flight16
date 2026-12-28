@@ -13,6 +13,8 @@
 *.mp4 filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
 *.rbxlx filter=lfs diff=lfs merge=lfs -text
+Build/PublishQA/*.packed filter=lfs diff=lfs merge=lfs -text
+Build/PublishQA/*.xml filter=lfs diff=lfs merge=lfs -text
 *.npy filter=lfs diff=lfs merge=lfs -text
 **/Textures/*.png filter=lfs diff=lfs merge=lfs -text
 

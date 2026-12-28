@@ -1,0 +1,90 @@
+{
+  "sheets": 12,
+  "nozzles": 39,
+  "rows": {
+    "1": {
+      "flow": 0,
+      "spray": 0,
+      "shake": 0,
+      "t": -4,
+      "valid": 0
+    },
+    "3": {
+      "flow": 33,
+      "spray": 12,
+      "shake": 0,
+      "t": 5.7,
+      "valid": 33
+    },
+    "2": {
+      "flow": 33,
+      "spray": 10,
+      "shake": 0,
+      "t": 1.5,
+      "valid": 33
+    },
+    "5": {
+      "flow": 9,
+      "spray": 0,
+      "shake": 0,
+      "t": 18.95,
+      "valid": 9
+    },
+    "4": {
+      "flow": 33,
+      "spray": 0,
+      "shake": 0,
+      "t": 12,
+      "valid": 33
+    },
+    "7": {
+      "flow": 12,
+      "spray": 0,
+      "shake": 0,
+      "t": 48.42,
+      "valid": 12
+    },
+    "6": {
+      "flow": 19,
+      "spray": 0,
+      "shake": 0,
+      "t": 23,
+      "valid": 19
+    },
+    "9": {
+      "flow": 0,
+      "spray": 12,
+      "shake": 0,
+      "t": 65,
+      "valid": 0
+    },
+    "8": {
+      "flow": 3,
+      "spray": 0,
+      "shake": 0,
+      "t": 55,
+      "valid": 3
+    },
+    "12": {
+      "flow": 33,
+      "spray": 12,
+      "shake": 0,
+      "t": 2.63,
+      "valid": 33
+    },
+    "11": {
+      "flow": 0,
+      "spray": 12,
+      "shake": 0,
+      "t": 235,
+      "valid": 0
+    },
+    "10": {
+      "flow": 3,
+      "spray": 0,
+      "shake": 0,
+      "t": 217,
+      "valid": 3
+    }
+  }
+}

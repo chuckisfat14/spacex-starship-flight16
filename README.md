@@ -1,6 +1,8 @@
 # Starship • Flight 16
 
-A local Roblox Studio recreation of Ship 43, Booster 23 and the second launch tower at Starbase. The default 4 minute 22 second simulation follows liftoff, separation, the booster catch and convoy, a compressed lap with 24 Starlink V3 deployments, then Ship’s return and catch. Separate scenarios cover engine-out crashes, local tower damage and full collapse.
+A Roblox recreation of Ship 43, Booster 23 and the second launch tower at Starbase. The default 4 minute 22 second simulation follows liftoff, separation, the booster catch and convoy, a compressed lap with 24 Starlink V3 deployments, then Ship’s return and catch. Separate scenarios cover engine-out crashes, local tower damage and full collapse.
+
+**Current Roblox release** · [Flight16_Publish_v4.rbxlx](Build/Flight16_Publish_v4.rbxlx) · [Controls and previews](Build/PlayerUpdate4/README.md) · [v4 source](Build/PlayerUpdate4/Source/) · [Earlier builds](Build/Publish.md)
 
 [Studio guide](outputs/Roblox/Guide.md) · [Asset catalogue](outputs/README.md) · [Flight references](outputs/Roblox/References.md) · [Validation](outputs/Roblox/Review/Checks.md)
 
@@ -17,26 +19,34 @@ cd spacex-starship-flight16
 git lfs pull
 ```
 
-For a lighter checkout, clone with `GIT_LFS_SKIP_SMUDGE=1` set in your shell and run `git lfs pull --include="outputs/Roblox/Flight16_Portable.rbxlx"`. Full package verification requires all LFS files.
+To get just the current HD place and the regular Git files, clone with `GIT_LFS_SKIP_SMUDGE=1` set in your shell and run `git lfs pull --include="Build/Flight16_Publish_v4.rbxlx"`. Full package verification requires all LFS files.
 
 ## Play in Studio
 
-1. **Portable** is the simplest way to start. Open [Flight16_Portable.rbxlx](outputs/Roblox/Flight16_Portable.rbxlx) in Roblox Studio. Select **Play** and let the progress bar finish. Geometry loads during play. This version uses lighter meshes and built-in sounds.
-2. **Full detail** includes Edit-mode models and the original sound effects. Follow the [local content instructions](outputs/Roblox/Guide.md#if-a-studio-update-changes-the-content-directory) for [Flight16_Stack.zip](outputs/Roblox/Flight16_Stack.zip) before opening [Flight16.rbxlx](outputs/Roblox/Flight16.rbxlx). The content folder belongs beside Studio's installed assets and can need restoring after an update.
+1. **HD v4** is the version published to Roblox. Open [Flight16_Publish_v4.rbxlx](Build/Flight16_Publish_v4.rbxlx), select **Play** and wait for `F16 READY PublishHD-4`. Models load during play. This build includes solid city traffic, the corrected convoy route, the boarding bridge fix, updated sound and the camera menu.
+2. **Portable** uses lighter meshes and built-in sounds. Open [Flight16_Portable.rbxlx](outputs/Roblox/Flight16_Portable.rbxlx) in Roblox Studio and select **Play**.
+3. **Original editing edition** includes Edit-mode models and the original sound effects. Follow the [local content instructions](outputs/Roblox/Guide.md#if-a-studio-update-changes-the-content-directory) for [Flight16_Stack.zip](outputs/Roblox/Flight16_Stack.zip) before opening [Flight16.rbxlx](outputs/Roblox/Flight16.rbxlx). The content folder belongs beside Studio's installed assets and can need restoring after an update.
 
-Open [Start.html](outputs/Start.html) locally after a full checkout for the five films, measured debris paths, model views and Starbase atlas. The project runs locally. There is no published Roblox place or shared multiplayer flight state.
+Open [Start.html](outputs/Start.html) locally after a full checkout for the five films, measured debris paths, model views and Starbase atlas. Each player controls their own simulation.
 
 | Try this | Where to find it |
 | --- | --- |
 | Pause and inspect Ship | **Space** toggles playback. **Free cam** lets you drag around either vehicle, pan with the middle mouse button and zoom by scrolling or pinching. Click **S43 ⇄** or **B23 ⇄** to follow the other stage. |
 | Follow the payload | **Scenes → Starlink deploy** shows the retracting bay door, feed mechanism and unfolding arrays. |
 | Board the stack | **Scenes → Walk up and ride**. Hold **E** at the hull to attach or detach. Select **Launch**. The upper deck is accessible by stairs or lift. |
-| Read telemetry | **Sensors** and **3D map** start hidden. Select either to see stage motion relative to Tower 2. |
+| Read telemetry | **Sensors** and **Coordinates** start hidden. Select either to see stage motion relative to Tower 2. |
+| Explore in v4 | Double-tap **Space** to fly or land. Point the camera and use **WASD** to move. |
 | Explore and damage the pad | **Explore → Places** opens the city. **Scenes** also contains the individual scrapes, strikes and ground impacts, plus speed and debris settings. |
 
 ## Make changes
 
-[outputs/Roblox/Source/](outputs/Roblox/Source/) is the editable Luau mirror shared by both editions. Studio runs the scripts embedded in its place files. To copy script changes into test places without modifying the originals, use Python 3.10 or later. No third-party Python packages are required for these commands.
+### Published HD v4
+
+Edit the 39 scripts in [Build/PlayerUpdate4/Source/](Build/PlayerUpdate4/Source/). From the repository root, run `python Build/PlayerUpdate4/build_update.py` to replace the local v4 place with a rebuilt copy. Use `--test F16_Test01` for a separate muted Studio test. The [release verifier](Build/PlayerUpdate4/verify_release.py) checks this specific release against its sources and earlier places. Run `python Build/PlayerUpdate4/verify_checks.py` to validate the recorded Studio results.
+
+### Original editing and portable editions
+
+[outputs/Roblox/Source/](outputs/Roblox/Source/) is the editable Luau mirror shared by these two editions. Studio runs the scripts embedded in its place files. To copy script changes into test places without modifying the originals, use Python 3.10 or later. No third-party Python packages are required for these commands.
 
 ```sh
 python tools/studio.py check

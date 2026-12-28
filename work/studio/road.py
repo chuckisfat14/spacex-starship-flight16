@@ -43,6 +43,18 @@ def test(pts):
         nearest=whole.distance(poly)
         if nearest<6.58:issues.append([round(nearest,2),n,d,tuple(map(int,q.mean(axis=0).round())),round(z,2)])
     print('possible conflicts',len(issues),sorted(issues)[:16])
+def apron_height(pts):
+    # The SH4 access road doubles back beside the ramp. After the first exit
+    # the same longitudinal coordinates describe level pavement, not a climb.
+    angle=np.deg2rad(33)
+    u=np.cos(angle)*pts[:,0]-np.sin(angle)*(pts[:,1]+33.5)
+    exit_index=np.flatnonzero(u>=110)[0]
+    z=np.full(len(pts),-12.97)
+    z[:exit_index]=.015-12.96*np.clip((u[:exit_index]-45)/65,0,1)
+    z[z< -12.914]=-12.97
+    assert np.all(np.diff(z)<=1e-8), 'Unexpected uphill leg on the outbound ramp'
+    return z
+
 def build():
     # Keep the full twin trailer clear of the east feed tray and vault.
     # Align with the 14 m apron ramp after the last pair of axles clears.
@@ -61,9 +73,7 @@ def build():
     pts=path(t)
     test(pts)
     yaw=np.unwrap(np.arctan2(*path(t,1).T))
-    rise=(np.cos(np.deg2rad(33))*pts[:,0]-np.sin(np.deg2rad(33))*(pts[:,1]+33.5))
-    z=np.where(t>175,-12.97,-12.96*np.clip((rise-45)/65,0,1)+.015)
-    z[z< -12.914]=-12.97
+    z=apron_height(pts)
     final=np.column_stack((t,pts,z,yaw))
     export(final)
     diagrams(pts)

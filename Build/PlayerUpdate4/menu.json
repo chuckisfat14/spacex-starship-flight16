@@ -1,0 +1,30 @@
+{
+  "resume": "Ascent",
+  "free": "Scenes / Sound off / Explore / Sensors / Coordinates / Auto / S43  \u21c4 / Free cam / Recenter",
+  "switchMenu": true,
+  "match": true,
+  "picker": "Auto cam / Booster / Onboard / Ground / Ship / Close",
+  "day": "Day",
+  "play": "Scenes / Sound off / Explore / Sensors / Coordinates / Auto / Auto cam / Free cam",
+  "size": "114, 36",
+  "explore": "Places / Sound / Launch / Sensors / Coordinates / Auto",
+  "blue": true,
+  "places": true,
+  "night": "Night",
+  "angles": {
+    "1": "Onboard",
+    "4": "Auto cam",
+    "3": "Ship",
+    "2": "Ground"
+  },
+  "smallest": 22,
+  "back": true,
+  "tucked": true,
+  "instrument": true,
+  "bad": 0,
+  "paused": "Paused",
+  "scenes": true,
+  "open": true,
+  "switched": true,
+  "running": true
+}

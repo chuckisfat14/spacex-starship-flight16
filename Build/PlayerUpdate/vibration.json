@@ -1,0 +1,225 @@
+{
+  "reducedMotion": false,
+  "results": {
+    "20": {
+      "free": true,
+      "peak": 0.2774404060887703,
+      "metres": 16,
+      "orbit": true,
+      "limit": 0.2774404104683795,
+      "fov": 47,
+      "ship": 6,
+      "load": 6,
+      "rms": 0.10477077676157867
+    },
+    "19": {
+      "free": false,
+      "peak": 0.6880962556585573,
+      "metres": 16,
+      "orbit": false,
+      "limit": 0.688096256121973,
+      "fov": 47,
+      "ship": 6,
+      "load": 6,
+      "rms": 0.2598481547835688
+    },
+    "18": {
+      "free": false,
+      "peak": 0.5767725924423024,
+      "metres": 16,
+      "orbit": false,
+      "limit": 0.5767729189204364,
+      "fov": 120,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.21780867554863734
+    },
+    "9": {
+      "free": true,
+      "peak": 0.944186639799885,
+      "metres": 100,
+      "orbit": false,
+      "limit": 0.9441867224780243,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.35655646564312604
+    },
+    "1": {
+      "free": false,
+      "peak": 0,
+      "metres": 16,
+      "orbit": false,
+      "limit": 0,
+      "fov": 47,
+      "ship": 0,
+      "load": 0,
+      "rms": 0
+    },
+    "15": {
+      "free": false,
+      "peak": 1.9800404852992621,
+      "metres": 16,
+      "orbit": false,
+      "limit": 1.9800404494382027,
+      "fov": 8,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.7477294893346942
+    },
+    "3": {
+      "free": false,
+      "peak": 0.4477242396580015,
+      "metres": 16,
+      "orbit": false,
+      "limit": 0.4477242293322082,
+      "fov": 47,
+      "ship": 0,
+      "load": 3,
+      "rms": 0.1690756413440397
+    },
+    "2": {
+      "free": false,
+      "peak": 0.22656635967753738,
+      "metres": 16,
+      "orbit": false,
+      "limit": 0.22656635597496844,
+      "fov": 47,
+      "ship": 0,
+      "load": 1,
+      "rms": 0.0855590326872594
+    },
+    "5": {
+      "free": false,
+      "peak": 1.1113228491489822,
+      "metres": 16,
+      "orbit": false,
+      "limit": 1.111322988383352,
+      "fov": 47,
+      "ship": 0,
+      "load": 13,
+      "rms": 0.4196726976675843
+    },
+    "4": {
+      "free": false,
+      "peak": 0.6880962556585573,
+      "metres": 16,
+      "orbit": false,
+      "limit": 0.688096256121973,
+      "fov": 47,
+      "ship": 0,
+      "load": 6,
+      "rms": 0.2598481547835688
+    },
+    "7": {
+      "free": true,
+      "peak": 1.278719660219708,
+      "metres": 0,
+      "orbit": false,
+      "limit": 1.2787200000000003,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.4828873888058031
+    },
+    "6": {
+      "free": false,
+      "peak": 1.9800395918100486,
+      "metres": 16,
+      "orbit": false,
+      "limit": 1.9800404494382025,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.7477293214740538
+    },
+    "14": {
+      "free": true,
+      "peak": 0,
+      "metres": 1200,
+      "orbit": false,
+      "limit": 0,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0
+    },
+    "8": {
+      "free": true,
+      "peak": 1.1210694258268583,
+      "metres": 63,
+      "orbit": false,
+      "limit": 1.1210695890410958,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.4233533380674018
+    },
+    "16": {
+      "free": false,
+      "peak": 1.9800401387860362,
+      "metres": 16,
+      "orbit": false,
+      "limit": 1.9800404494382025,
+      "fov": 26,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.7477294446852155
+    },
+    "17": {
+      "free": false,
+      "peak": 1.0527257492675572,
+      "metres": 16,
+      "orbit": false,
+      "limit": 1.0527263451556814,
+      "fov": 87,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.39754455077865136
+    },
+    "13": {
+      "free": true,
+      "peak": 0,
+      "metres": 650,
+      "orbit": false,
+      "limit": 0,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0
+    },
+    "12": {
+      "free": true,
+      "peak": 0.05346599890561494,
+      "metres": 500,
+      "orbit": false,
+      "limit": 0.05346600006833492,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.020190549586062187
+    },
+    "11": {
+      "free": true,
+      "peak": 0.23028553660559295,
+      "metres": 350,
+      "orbit": false,
+      "limit": 0.2302855347546661,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.08696351896361125
+    },
+    "10": {
+      "free": true,
+      "peak": 0.5290014347180889,
+      "metres": 200,
+      "orbit": false,
+      "limit": 0.5290014258911819,
+      "fov": 47,
+      "ship": 0,
+      "load": 33,
+      "rms": 0.19976862889930988
+    }
+  }
+}

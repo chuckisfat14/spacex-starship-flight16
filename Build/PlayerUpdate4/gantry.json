@@ -1,0 +1,20 @@
+{
+  "floor": 37.999996185302734,
+  "visibleNow": true,
+  "samples": 173,
+  "catwalks": 29,
+  "restored": true,
+  "grounded": "DiamondPlate",
+  "back": true,
+  "removedAtLaunch": true,
+  "lost": 0,
+  "village": true,
+  "disabled": true,
+  "states": {
+    "1": "Fly",
+    "3": "Fly",
+    "2": "Walk",
+    "5": "Fly",
+    "4": "Walk"
+  }
+}
