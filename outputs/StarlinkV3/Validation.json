@@ -1,0 +1,91 @@
+{
+  "objects": {
+    "V3_Bus": {
+      "vertices": 2356,
+      "triangles": 3948,
+      "solids": 191,
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nonManifoldEdges": 0
+    },
+    "V3_OptionalImager": {
+      "vertices": 146,
+      "triangles": 260,
+      "solids": 8,
+      "pivot_m": [
+        -0.66,
+        -1.9055,
+        0.065
+      ],
+      "nonManifoldEdges": 0
+    },
+    "V3_Array_L": {
+      "vertices": 544,
+      "triangles": 816,
+      "solids": 68,
+      "pivot_m": [
+        -2.85,
+        0.0,
+        0.0
+      ],
+      "nonManifoldEdges": 0
+    },
+    "V3_Array_R": {
+      "vertices": 544,
+      "triangles": 816,
+      "solids": 68,
+      "pivot_m": [
+        2.85,
+        0.0,
+        0.0
+      ],
+      "nonManifoldEdges": 0
+    }
+  },
+  "variants": {
+    "StarlinkV3": {
+      "extent_m": [
+        43.7,
+        3.945,
+        0.3025
+      ],
+      "triangles": 5840,
+      "parts": [
+        "V3_Bus",
+        "V3_OptionalImager",
+        "V3_Array_L",
+        "V3_Array_R"
+      ],
+      "fbx_extent_studs": [
+        152.95,
+        13.8075,
+        1.05875
+      ],
+      "roundTrip": true
+    },
+    "StarlinkV3_Stowed": {
+      "extent_m": [
+        5.73,
+        3.945,
+        0.3025
+      ],
+      "triangles": 4208,
+      "parts": [
+        "V3_Bus",
+        "V3_OptionalImager"
+      ],
+      "fbx_extent_studs": [
+        20.055,
+        13.8075,
+        1.05875
+      ],
+      "roundTrip": true
+    }
+  },
+  "embeddedPNG": 4,
+  "metric": true,
+  "blender": "5.3.0"
+}
