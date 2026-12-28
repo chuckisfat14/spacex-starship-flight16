@@ -80,8 +80,15 @@ def manifest():
 
 
 def verify():
-    total = 0
-    for path, row in manifest():
+    files = list(manifest())
+    declared = {path for path, _ in files}
+    expect(files and len(declared) == len(files), "Empty index or duplicate paths in File_index.csv")
+    local = {f.resolve() for f in OUTPUTS.rglob("*") if f.is_file()
+             and f.name not in {"File_index.csv", ".DS_Store", "Thumbs.db", "desktop.ini"}
+             and f.suffix != ".lock" and not re.search(r"\.blend\d+$", f.name)}
+    missing = local - declared
+    expect(not missing, "Unindexed release files: " + ", ".join(sorted(str(f) for f in missing)[:5]))
+    for path, row in files:
         expect(path.is_file(), f"Missing {path}")
         expect(path.stat().st_size == int(row["Bytes"]), f"Wrong size for {path}. Check git lfs pull.")
         d = hashlib.sha256()
@@ -89,8 +96,7 @@ def verify():
             for buf in iter(lambda: fp.read(2**20), b""):
                 d.update(buf)
         expect(d.hexdigest() == row["SHA-256"], f"Changed file {path}")
-        total += 1
-    print(f"Verified {total} release files against outputs/File_index.csv")
+    print(f"Verified {len(files)} release files against outputs/File_index.csv")
 
 
 def main():

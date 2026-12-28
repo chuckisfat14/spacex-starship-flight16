@@ -22,6 +22,9 @@ def run(finish=False):
     assert len(set(map(tuple,sizes)))==1
     if not finish:return
     cut.W,cut.H=sizes[0]
+    launch=Scene(seq[1][0])
+    frame=launch.getids(np.array([4.84]))[0]
+    pipe(['-ss',launch.stamps[frame],'-i',launch.url,'-an','-frames:v',1,'-q:v',2,'-y',rb/'Review/Recovery.jpg'])
     tags=[
         (.21,4.65,'STARBASE    /    ROBLOX SIMULATION','Flight 16    ·    Double recovery',623),
         (7.33,10.77,'PAD 2    /    IGNITION','Booster 23 + Ship 43',476),

@@ -41,6 +41,11 @@ def build():
     events=rows('RideMarks')
     rideChapters[1:1]=[('Attach',events[1][0]/1000-1.45),('Detach',events[2][0]/1000-1.08)]
     shows.append(dict(src='Ride.mp4',poster=ride.relative_to(rb/'Review').as_posix(),name='Ride the rocket',chapters=rideChapters))
+    bay=rb/'Review/Deployment.jpg'
+    assert bay.is_file()
+    shows.append(dict(src='Deployment.mp4',poster=bay.relative_to(rb/'Review').as_posix(),name='Starlink V3',
+        chapters=[('Payload bay',0),('First release',5.02),('Unfurling arrays',8.32),('Inside the stack',14.56),
+                  ('Satellite view',19.19),('Night side',26.03),('Final group',40.12),('All 24 clear',46.48)]))
     for _,path,guide,_,images in assets:
         for item in [path,guide]+[pic[0] for pic in images]:assert (out/item).exists(),item
     doc=(p/'index.html').read_text(encoding='utf8')

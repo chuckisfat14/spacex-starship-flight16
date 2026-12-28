@@ -49,6 +49,13 @@ def rec(c,slug,length,action):
         m=json.loads(c.run('video_capture',is_start=False,datamodel_type='Client'))
     meta=json.load(open(m['artifacts']['manifest']))
     print(name,meta['video']['encoded_frame_count'],meta['video']['duration_seconds'],flush=True)
+    from timing import pipe
+    import numpy as np
+    raw=pipe(['-i',m['artifacts']['video'],'-an','-vf','fps=4,scale=90:42','-pix_fmt','gray','-f','rawvideo','-'])
+    luma=np.frombuffer(raw,dtype='uint8').reshape((-1,42,90))[:,8:-8,12:-12]
+    # A bright cloud transition is intentionally uniform. A minimized Studio viewport is flat grey.
+    missing=(luma.std(axis=(1,2))<1.7)&(abs(luma.mean(axis=(1,2))-26)<5)
+    assert len(luma)>5 and missing.sum()<2,'Studio stopped rendering the ride'
     media=here/'f16_takes'
     media.mkdir(exist_ok=True)
     for key,src in list(m['artifacts'].items()):
@@ -74,8 +81,7 @@ def begin(c,stage):
         time.sleep(1.03)
     data=fire(c)
     assert data['State']=='Walk'
-def record(c):
-    start(c)
+def board(c):
     begin(c,'B')
     # An actual stair/ramp approach. Add a pause on either side of each hold so the release can be inspected.
     action='local route="B"\n'+drive.replace('task.wait(.25)','task.wait(if action=="Detach" then 1.92 else 1.23)').replace('local constraint=workspace','task.wait(1.61)\n    local constraint=workspace')
@@ -92,7 +98,17 @@ task.delay(1.56,function()
     w.Director:Fire("launch")
 end)
 return 'Running'""")
+def record(c):
+    start(c)
+    resume=next((a.split('=',1)[1] for a in sys.argv if a.startswith('from=')),None)
+    if resume:
+        begin(c,'S')
+        held=fire(c,"clip('S')",.75)
+        assert held['RiderSockets']==5 and held['RiderWaiting']
+        fire(c,"f('launch')",.8)
+    else:board(c)
     shots=[('Pass',14.9,8.15),('Blue',37.58,14.24),('Night',145.54,8.76),('Entry',183.1,11.79),('Arms',224.28,12.60)]
+    if resume:shots=shots[[k for k,_,_ in shots].index(resume):]
     for name,t,duration in ([] if 'boarding' in sys.argv else shots):
         fire(c,f'jump({t})',.69)
         rec(c,name,duration,'task.delay(.23,function() w.Director:Fire("pause") end)\nreturn "Running"')

@@ -1,4 +1,4 @@
-// Offline rendering and control checks on the two local project pages.
+// Offline rendering and control checks on the local project pages.
 const {chromium}=require('playwright');
 const {pathToFileURL,fileURLToPath}=require('node:url');
 const assert=require('node:assert').strict,fs=require('node:fs'),path=require('node:path');
@@ -24,14 +24,28 @@ const dir=path.resolve(__dirname,"../../outputs");
  const actual=async id=>await page.locator(id).evaluate(img=>img.decode().then(()=>img.naturalWidth));
  await go('Start.html');
  await screen('desktopIndex');
- for(const ix of ['0','3','1','2']){
+ for(const width of [330,387,720,900,960,1080,1170,1279,1280,1400,1590,1920]){
+   await page.setViewportSize({width,height:908});
+   const [screenWidth,docWidth]=await dims();
+   assert(docWidth<=screenWidth+1,'Overflow at '+width);
+   const [player,holder]=await page.locator('#filmPlayer').evaluate(v=>[v.clientHeight,v.parentElement.clientHeight]);
+   assert(holder-player<10,'Unwanted empty space at '+width+' px: '+(holder-player));
+ }
+ await page.setViewportSize({width:1450,height:916});
+ for(const ix of ['0','4','3','1','2']){
    await page.click('[data-film="'+ix+'"]');
    const it=page.locator('#filmPlayer');
    await it.evaluate(v=>{v.muted=true;});
    await page.waitForFunction(()=>document.getElementById('filmPlayer').readyState>0);
-   console.log('video',ix,await it.evaluate(v=>[v.duration,v.videoWidth,v.videoHeight]));
+   const [duration,width,height]=await it.evaluate(v=>[v.duration,v.videoWidth,v.videoHeight]);
+   console.log('video',ix,duration,width,height);
+   assert(width>=1500&&height>=720&&duration>10);
+   if(ix==='4')assert(Math.abs(duration-54.5)<.1);
+   if(ix==='0')assert(Math.abs(duration-262)<.1);
+   const ratio=await it.evaluate(v=>{const r=v.getBoundingClientRect();return r.width/r.height});
+   assert(Math.abs(ratio-width/height)<.02,'Mismatched video frame '+ix+' '+ratio+' vs '+width+'/'+height);
    const cells=page.locator('.chapter');const n=await cells.count();
-   assert.equal(n,[10,8,9,10][Number(ix)]);
+   assert.equal(n,[12,8,9,10,8][Number(ix)]);
    for(let j=0;j<n;j++){
      await cells.nth(j).click();
      await page.waitForFunction(()=>{let v=document.getElementById('filmPlayer');return !v.seeking&&v.readyState>=2});
@@ -74,7 +88,9 @@ const dir=path.resolve(__dirname,"../../outputs");
  let d=await dims();assert(d[1]<=d[0]+1);
  await go('Roblox/Review/OnBoard.html');
  await screen('phoneRide');d=await dims();assert(d[1]<=d[0]+1);
- for(let i=0;i<22;i++){
+ const slides=Number((await page.locator('#count').textContent()).split('/')[1]);
+ assert.equal(slides,33);
+ for(let i=0;i<slides;i++){
    const width=await actual('#photo');assert(width>1000);
    assert.equal(Number((await page.locator('#count').textContent()).split('/')[0]),i+1);
    if(i===5)await page.setViewportSize({width:1420,height:925});

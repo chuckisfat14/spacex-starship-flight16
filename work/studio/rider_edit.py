@@ -44,6 +44,7 @@ def run(finish):
         return s,offset
     deck,origin=take('Deck',None,-8.7,'PAD 2    /    ON FOOT','Walk up to the hull',429)
     (_,attach,release,rejoin,count)=deck.spec['events']
+    (p/'RideMarks.json').write_text(json.dumps(deck.spec['events'],indent=1))
     put(attach[0]/1000-1.52,release[0]/1000-1.25,'HOLD E    /    ATTACH','The rope takes your weight',562)
     put(release[0]/1000-1.08,rejoin[0]/1000-.66,'HOLD E    /    DETACH','Step back onto the deck',517)
     put(rejoin[0]/1000-.52,count[0]/1000+.90,'HOLD E    /    REATTACH','Go limp before launch',482)
@@ -61,5 +62,3 @@ def run(finish):
     cut.W,cut.H=deck.size
     produce('Ride',seq,mixlist,labels,'Flight 16 | Ride the rocket')
 if __name__=='__main__':run('finish' in sys.argv)
-
-    (p/'RideMarks.json').write_text(json.dumps(deck.spec['events'],indent=1))

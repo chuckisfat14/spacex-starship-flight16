@@ -117,13 +117,23 @@ td:nth-child(3){font-weight:600;color:var(--accent)}
 footer{border-top:1px solid var(--line);padding:21px 0 35px;color:var(--muted);font-size:12px;line-height:1.8}
 footer p{max-width:1100px}
 footer a{color:#b8cecf}
-@media(min-width:1400px){.chapter{padding-top:11px;padding-bottom:11px}}
+@media(min-width:1280px){
+.chapters{padding:12px 13px 10px;gap:1px}
+.chapters .row{padding-bottom:6px}
+.chapter{line-height:1.22;padding-block:clamp(4px,calc(1.5vw - 15px),7px)}
+}
 @media(max-width:1080px){
 .wrap{grid-template-columns:1fr 260px}
 .chapters{padding:9px}.chapter{padding:6px 7px}
 .detail{grid-template-columns:1fr 1.55fr;gap:16px}
 td,th{padding:12px 6px}
 .launcher{gap:18px}
+}
+@media(min-width:941px) and (max-width:1279px){
+.wrap{grid-template-columns:minmax(0,1fr)}
+#chapters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.chapters .row{grid-column:1/-1;padding:6px 9px}
+.chapter{padding-inline:8px}
 }
 @media(max-width:940px){
 .wrap,.detail,.gallery{grid-template-columns:minmax(0,1fr)}
@@ -142,6 +152,7 @@ header{padding:16px 0}
 @media(max-width:720px){
 .tabs[aria-label="Film"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
 .tabs[aria-label="Film"] button{white-space:normal;line-height:1.25;min-height:36px}
+.tabs[aria-label="Film"] button:first-child:nth-last-child(odd){grid-column:1/-1}
 .nav{width:100%;justify-content:flex-start;gap:16px}
 .nav a{font-size:13px}
 .hero{padding:22px 0 17px}
@@ -187,14 +198,14 @@ h1{font-size:35px}
 </header>
 <div class="hero row" id="film">
 <div><h1>Starbase, Pad 2</h1><p>Ship 43 &nbsp; / &nbsp; Booster 23 &nbsp; / &nbsp; Tower 2</p></div>
-<div class="tabs" aria-label="Film"><button data-film="0" aria-pressed="true">Double recovery</button><button data-film="3" aria-pressed="false">Ride the rocket</button><button data-film="1" aria-pressed="false">Debris tests</button><button data-film="2" aria-pressed="false">Ground impacts</button></div>
+<div class="tabs" aria-label="Film"><button data-film="0" aria-pressed="true">Double recovery</button><button data-film="4" aria-pressed="false">Starlink V3</button><button data-film="3" aria-pressed="false">Ride the rocket</button><button data-film="1" aria-pressed="false">Debris tests</button><button data-film="2" aria-pressed="false">Ground impacts</button></div>
 </div>
 <div class="wrap card">
 <div class="video"><video id="filmPlayer" preload="metadata" controls playsinline poster="Roblox/Review/Recovery.jpg" src="Roblox/Review/Recovery.mp4" aria-label="Flight 16 Studio footage"></video></div>
 <div class="chapters" id="chapters"></div>
 </div>
 <div class="controls">
-<span><kbd>Space</kbd> Pause or resume</span><span>Free cam · Drag to orbit</span><span>Scroll to zoom</span><span>Middle-drag to pan</span>
+<span class="title">In Studio</span><span><kbd>Space</kbd> Pause or resume</span><span>Free cam · Drag to orbit</span><span>Scroll to zoom</span><span>Middle-drag to pan</span>
 </div>
 <section class="launcher card" id="studio">
 <div><span class="title">Roblox Studio</span><h3>Play the full place</h3>
@@ -269,7 +280,7 @@ function highlight(){
  buttons.forEach((b,i)=>b.setAttribute("aria-current",i===j?"true":"false"));
 }
 function movie(i){
- player.style.aspectRatio=i===0||i===3?"43 / 20":"37 / 20";
+ player.style.aspectRatio=[0,3,4].includes(i)?"43 / 20":"37 / 20";
  const film=movies[i];if(i!==active){
  player.pause();active=i;player.poster="Roblox/Review/"+film.poster;player.src="Roblox/Review/"+film.src;player.load();}
  player.setAttribute("aria-label",film.name+" · Roblox Studio");

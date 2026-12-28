@@ -36,7 +36,7 @@ def produce(name,shots,ac,captions,subtitle,save=True):
     duration=master(ac,wave)
     vf=f'ass={name}.ass,fade=t=in:st=0:d=.17,fade=t=out:st={duration-.61}:d=.585,setsar=1'.replace('d=.','d=0.')
     cmd=[ffmpeg,'-hide_banner','-loglevel','error','-y','-f','rawvideo','-pixel_format','yuv420p','-video_size',str(W)+'x'+str(H),'-framerate',str(FPS),'-i','-','-i',wave,'-vf',vf,'-pix_fmt','yuv420p','-c:v','libx264','-preset','medium','-threads','8','-crf','16','-movflags','+faststart','-c:a','aac','-b:a','256k','-ar','48000','-metadata','title='+subtitle,'-metadata','comment=Roblox Studio capture | Original sound effects | Fictional damage sequence | Map data © OpenStreetMap contributors and ESA WorldCover 2021','-shortest',str(dest)]
-    if name in ('Recovery','Ride'):
+    if name in ('Recovery','Ride','Deployment'):
         cmd[cmd.index('-metadata')+3]='comment=Original Roblox Studio simulation and effects | Condensed illustrative flight | NASA GIBS | Map data © OpenStreetMap contributors and ESA WorldCover 2021'
     total=0
     clock=0

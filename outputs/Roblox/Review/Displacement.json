@@ -1,0 +1,362 @@
+{
+  "notes": [
+    "Positions from a separate Studio playtest of the full edition. Frames sampled roughly every 0.1 seconds. Each trajectory starts when its assembly root first appears.",
+    "maxRadius and medianRadius measure horizontal motion in metres from the first observed position of each body. maxRise is the greatest gain in height in metres. They are lower bounds on full travel.",
+    "beyond25m and beyond50m count bodies whose horizontal motion exceeded the specified distance at least once. Tower refers to major tower members. Large includes tower members and vehicle panels and assemblies. Shards includes small fragments from either source.",
+    "Bounds and initial mean position are Roblox XYZ in studs with Y up. Last time and maximum sample interval are milliseconds. These gameplay trials do not predict any real event."
+  ],
+  "runs": {
+    "1B": {
+      "name": "Booster impact",
+      "impact": 44.74423047155142,
+      "samples": 99,
+      "maxSampleGapMs": 129,
+      "lastTime": 9821,
+      "groups": {
+        "all": {
+          "count": 486,
+          "maxRadius": 242.01,
+          "medianRadius": 75.26,
+          "maxRise": 78.5,
+          "beyond25m": 462,
+          "beyond50m": 374
+        },
+        "vehicle": {
+          "count": 102,
+          "maxRadius": 135.97,
+          "medianRadius": 50.66,
+          "maxRise": 26.07,
+          "beyond25m": 89,
+          "beyond50m": 52
+        },
+        "shards": {
+          "count": 384,
+          "maxRadius": 242.01,
+          "medianRadius": 83.33,
+          "maxRise": 78.5,
+          "beyond25m": 373,
+          "beyond50m": 322
+        },
+        "large": {
+          "count": 102,
+          "maxRadius": 135.97,
+          "medianRadius": 50.66,
+          "maxRise": 26.07,
+          "beyond25m": 89,
+          "beyond50m": 52
+        }
+      },
+      "firstPositions": [
+        865.21,
+        0.92,
+        2479.95
+      ],
+      "low": [
+        299.75,
+        -45.75,
+        1897.5
+      ],
+      "high": [
+        1606.25,
+        256.0,
+        3129.75
+      ]
+    },
+    "1S": {
+      "name": "Ship impact",
+      "impact": 55.178706003353,
+      "samples": 99,
+      "maxSampleGapMs": 125,
+      "lastTime": 9822,
+      "groups": {
+        "all": {
+          "count": 479,
+          "maxRadius": 244.62,
+          "medianRadius": 73.87,
+          "maxRise": 78.43,
+          "beyond25m": 451,
+          "beyond50m": 348
+        },
+        "vehicle": {
+          "count": 119,
+          "maxRadius": 183.6,
+          "medianRadius": 46.57,
+          "maxRise": 25.64,
+          "beyond25m": 103,
+          "beyond50m": 53
+        },
+        "shards": {
+          "count": 360,
+          "maxRadius": 244.62,
+          "medianRadius": 81.47,
+          "maxRise": 78.43,
+          "beyond25m": 348,
+          "beyond50m": 295
+        },
+        "large": {
+          "count": 119,
+          "maxRadius": 183.6,
+          "medianRadius": 46.57,
+          "maxRise": 25.64,
+          "beyond25m": 103,
+          "beyond50m": 53
+        }
+      },
+      "firstPositions": [
+        1668.78,
+        -15.7,
+        5420.79
+      ],
+      "low": [
+        885.75,
+        -46.0,
+        4830.75
+      ],
+      "high": [
+        2426.25,
+        250.75,
+        6242.25
+      ]
+    },
+    "4S": {
+      "name": "Ship strike",
+      "impact": 54.540738546947594,
+      "samples": 99,
+      "maxSampleGapMs": 131,
+      "lastTime": 9810,
+      "groups": {
+        "all": {
+          "count": 1012,
+          "maxRadius": 232.84,
+          "medianRadius": 49.55,
+          "maxRise": 22.0,
+          "beyond25m": 781,
+          "beyond50m": 500
+        },
+        "vehicle": {
+          "count": 119,
+          "maxRadius": 139.4,
+          "medianRadius": 59.81,
+          "maxRise": 6.36,
+          "beyond25m": 113,
+          "beyond50m": 81
+        },
+        "tower": {
+          "count": 289,
+          "maxRadius": 89.27,
+          "medianRadius": 26.39,
+          "maxRise": 5.0,
+          "beyond25m": 150,
+          "beyond50m": 47
+        },
+        "shards": {
+          "count": 604,
+          "maxRadius": 232.84,
+          "medianRadius": 59.49,
+          "maxRise": 22.0,
+          "beyond25m": 518,
+          "beyond50m": 372
+        },
+        "large": {
+          "count": 408,
+          "maxRadius": 139.4,
+          "medianRadius": 35.71,
+          "maxRise": 6.36,
+          "beyond25m": 263,
+          "beyond50m": 128
+        }
+      },
+      "firstPositions": [
+        16.27,
+        384.65,
+        5.36
+      ],
+      "low": [
+        -706.5,
+        -46.0,
+        -497.25
+      ],
+      "high": [
+        472.5,
+        583.0,
+        603.0
+      ]
+    },
+    "5B": {
+      "name": "Booster strike",
+      "impact": 43.96698385092602,
+      "samples": 99,
+      "maxSampleGapMs": 125,
+      "lastTime": 9826,
+      "groups": {
+        "all": {
+          "count": 1019,
+          "maxRadius": 218.26,
+          "medianRadius": 50.17,
+          "maxRise": 21.21,
+          "beyond25m": 772,
+          "beyond50m": 511
+        },
+        "vehicle": {
+          "count": 102,
+          "maxRadius": 130.31,
+          "medianRadius": 62.47,
+          "maxRise": 8.5,
+          "beyond25m": 90,
+          "beyond50m": 72
+        },
+        "tower": {
+          "count": 289,
+          "maxRadius": 96.05,
+          "medianRadius": 25.97,
+          "maxRise": 4.5,
+          "beyond25m": 152,
+          "beyond50m": 49
+        },
+        "shards": {
+          "count": 628,
+          "maxRadius": 218.26,
+          "medianRadius": 59.29,
+          "maxRise": 21.21,
+          "beyond25m": 530,
+          "beyond50m": 390
+        },
+        "large": {
+          "count": 391,
+          "maxRadius": 130.31,
+          "medianRadius": 33.34,
+          "maxRise": 8.5,
+          "beyond25m": 242,
+          "beyond50m": 121
+        }
+      },
+      "firstPositions": [
+        -22.48,
+        350.02,
+        36.21
+      ],
+      "low": [
+        -536.75,
+        -45.75,
+        -536.5
+      ],
+      "high": [
+        654.5,
+        673.75,
+        569.25
+      ]
+    },
+    "2S": {
+      "name": "Ship scrape",
+      "impact": 26.798651289312225,
+      "samples": 70,
+      "maxSampleGapMs": 123,
+      "lastTime": 6917,
+      "groups": {
+        "all": {
+          "count": 26,
+          "maxRadius": 27.29,
+          "medianRadius": 13.68,
+          "maxRise": 3.29,
+          "beyond25m": 1,
+          "beyond50m": 0
+        },
+        "tower": {
+          "count": 1,
+          "maxRadius": 11.59,
+          "medianRadius": 11.59,
+          "maxRise": 0.14,
+          "beyond25m": 0,
+          "beyond50m": 0
+        },
+        "shards": {
+          "count": 25,
+          "maxRadius": 27.29,
+          "medianRadius": 13.71,
+          "maxRise": 3.29,
+          "beyond25m": 1,
+          "beyond50m": 0
+        },
+        "large": {
+          "count": 1,
+          "maxRadius": 11.59,
+          "medianRadius": 11.59,
+          "maxRise": 0.14,
+          "beyond25m": 0,
+          "beyond50m": 0
+        }
+      },
+      "firstPositions": [
+        3.55,
+        150.09,
+        35.75
+      ],
+      "low": [
+        -53.5,
+        -40.0,
+        -2.25
+      ],
+      "high": [
+        77.0,
+        192.5,
+        106.0
+      ]
+    },
+    "3B": {
+      "name": "Booster scrape",
+      "impact": 26.270559172993764,
+      "samples": 70,
+      "maxSampleGapMs": 126,
+      "lastTime": 6900,
+      "groups": {
+        "all": {
+          "count": 26,
+          "maxRadius": 25.76,
+          "medianRadius": 13.29,
+          "maxRise": 3.0,
+          "beyond25m": 1,
+          "beyond50m": 0
+        },
+        "tower": {
+          "count": 1,
+          "maxRadius": 15.0,
+          "medianRadius": 15.0,
+          "maxRise": 0.29,
+          "beyond25m": 0,
+          "beyond50m": 0
+        },
+        "shards": {
+          "count": 25,
+          "maxRadius": 25.76,
+          "medianRadius": 13.08,
+          "maxRise": 3.0,
+          "beyond25m": 1,
+          "beyond50m": 0
+        },
+        "large": {
+          "count": 1,
+          "maxRadius": 15.0,
+          "medianRadius": 15.0,
+          "maxRise": 0.29,
+          "beyond25m": 0,
+          "beyond50m": 0
+        }
+      },
+      "firstPositions": [
+        3.29,
+        174.51,
+        35.53
+      ],
+      "low": [
+        -59.25,
+        -41.25,
+        6.25
+      ],
+      "high": [
+        66.0,
+        224.25,
+        115.25
+      ]
+    }
+  }
+}

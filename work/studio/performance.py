@@ -65,8 +65,8 @@ def run():
     worst=max(v['Live']['maxMs'] for v in large)
     hitches=sum(v['Live']['over50ms'] for v in large)
     total=sum(v['Live']['numberOfFrames'] for v in large)
-    text=['# Debris performance in Roblox Studio','',
-      f'**Live physics is the default.** In the full place, the four large impacts averaged {minfps:.2f} to {maxfps:.2f} FPS in live mode. The largest difference between paired modes was {maxdelta:.2f} FPS. Of {total:,} live frames, {hitches} took longer than 50 ms. The slowest took {worst:.1f} ms. Press **D** to switch to Choreographed if a device struggles with the physics load.',
+    text=['# Debris performance in Roblox Studio','','These paired measurements were collected before the Starlink and terrain update. See [the current build checks](Checks.md) for the latest Studio tests.','',
+      f'**Live physics is the default.** In the full place, the four large impacts averaged {minfps:.2f} to {maxfps:.2f} FPS in live mode. The largest difference between paired modes was {maxdelta:.2f} FPS. Of {total:,} live frames, {hitches} took longer than 50 ms. The slowest took {worst:.1f} ms. Open **Scenes** and select **Live physics** to switch to Choreographed if a device struggles with the physics load.',
       '',
       'Each large impact has two complete runs per motion mode in each edition. The order of the two modes was reversed in the second round. Recording was off, game sounds were muted and the regular HUD was visible. Setup preceded the measurement window. The two editions were tested in different Studio sessions on one PC. Compare modes within an edition. Device load and the exact resting positions of loose parts vary.',
       '',
@@ -110,10 +110,10 @@ def run():
         text+=['', 'Travel and rise are measured from each piece’s own release point. The table uses the highest observed value across the two timing runs. The interactive viewer uses a separate recording and measures from the first sample of each piece, so its maxima will differ.','', 'The two single-run scrape checks covered 7 seconds each. Each released one section and 25 small fragments.']
         for label,a in small:text.append(f'- {label} averaged {a["fps"]:.2f} FPS, with a 95th-percentile frame time of {a["p95Ms"]:.1f} ms.')
     text+=['','## How to compare on another PC','',
-        '1. Press **T** to open Scenes and choose **Booster strike**. Keep the automatic camera at normal speed.',
-        '2. Watch through the falling structure and the first contacts with the ground. **R** restarts the shot.',
-        '3. Press **D** to restart the same scene with Choreographed motion. Press **D** again to return to live physics.',
-        '4. Use **C** to follow a panel or cycle **V** to Overhead to inspect spread. Camera changes alter the rendering load, so use the same view for timing comparisons.',
+        '1. Open **Scenes** and choose **Booster strike**. Keep the automatic camera at normal speed.',
+        '2. Watch through the falling structure and the first contacts with the ground. **Restart** repeats the shot.',
+        '3. In **Scenes**, switch **Live physics** to **Choreographed** to restart the same scene. Switch it back for a fresh live run.',
+        '4. Cycle the camera button to **Chase** to follow a panel or **Overhead** to inspect spread. Camera changes alter the rendering load, so use the same view for timing comparisons.',
         '',
         '## Stability checks','',
         'One early portable test produced an extreme secondary bounce when a shard hit the ground. Both editions now limit extreme increases in speed and spin while allowing the initial debris spray. The tables above use the revised builds. A separate stress test forces one falling shard upward at 540 studs/s, checks the speed correction after 0.32 seconds and tracks it to rest. No impulses were injected during performance measurement.','',

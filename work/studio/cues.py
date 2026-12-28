@@ -62,15 +62,30 @@ def mix(rows,begin,duration,speed=1,windows=None):
         y=data[ix]+(data[nxt]-data[ix])*(tc-ix)[:,None]
         output[i:j]+=y*env[:,None]
     return output
+def payload_audio():
+    """Close-up film mix. Reuse original mechanical effects for structure-borne movement."""
+    import re
+    script=(rb/'Source/Payload.luau').read_text(encoding='utf8')
+    times=[float(t) for t in re.search(r'local exits=\{([^}]+)\}',script).group(1).split(',')]
+    assert len(times)==24 and times==sorted(times)
+    out=[['Hoist',80.2,84.41,.81,.17,.28,.48,False,1.18,True],
+         ['Hoist',126.53,128.94,1.06,.16,.16,.26,False,2.35,True]]
+    for i,t in enumerate(times):
+        # The push begins 0.89 s before clearance. The next bus settles into place at the end.
+        gain=1 if t<88 or 94.25<=t<98.86 or 119.74<=t<=129.62 else .24
+        out.append(['Hoist',t-.89,t-.23,1.23+.03*(i%4),.235*gain,.066,.115,False,.9+(i%6)*.72,True])
+        if i<23:out.append(['Shear',t-.095,t+.205,.74+.048*(i%3),.164*gain,.016,.212,False,.82,True])
+    return out
 def master(seq,src):
     pieces=[]
     events={}
     for mode,begin,length,speed in seq:
         if mode not in events:
-            events[mode]=cues(8 if mode==81 else mode)
+            events[mode]=cues(8 if mode in (81,82) else mode)
+            if mode==82:events[mode].extend(payload_audio())
             if mode==81:
                 events[mode].append(['Slipstream',-45,-9.75,.67,.042,1,.35,1,0,0])
-        windows=[(44,191)] if mode==81 else [(85,93),(144.3,156.1),(170,191)] if mode==8 else None
+        windows=[(44,191)] if mode in (81,82) else [(72.34,76.53),(85,94.25),(124.1,129.62),(144.3,156.1),(161.15,166.24),(170,191)] if mode==8 else None
         a=mix(events[mode],begin,length,speed,windows)
         edge=int(RATE*.128)
         a[:edge]*=ease(np.arange(edge)/edge)[:,None]

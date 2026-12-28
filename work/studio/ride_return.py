@@ -22,7 +22,7 @@ def check(c,n):
     print('All three ride exits returned to default locomotion',flush=True)
 if __name__=='__main__':
     n=int(sys.argv[1])
-    assert n in (59,60)
+    assert n>=59
     with Project(f'LocalRun{n}.rbxlx') as c:
         assert 'Mode: Edit' in c.status()
         try:
