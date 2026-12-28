@@ -7,7 +7,7 @@
 Open **Flight16.rbxlx** in Studio and press **F5**. The full place reads the installed **Flight16_Stack** content folder. Both editions are local and unpublished.
 
 - Select **Free cam**. Drag to rotate, scroll or pinch to zoom and middle-drag to pan. Click **S43 ⇄** or **B23 ⇄** to change stages. **Space** is the only viewer shortcut and toggles pause.
-- Choose **Scenes → Starlink deploy** to follow the [24 V3 satellites](StarlinkV3/Guide.md) through the open payload slot. The full recovery also shows the deployment.
+- Choose **Scenes → Starlink deploy** to follow the [24 V3 satellites](StarlinkV3/Guide.md) through the open payload slot. [Watch the payload sequence](Roblox/Review/Deployment.mp4) for a closer view of the dispenser and both solar arrays.
 - **Scenes → Walk up and ride** starts at Pad 2. Approach B23 or take the tower stairs or lift to S43. Hold **E** at the hull to attach and ragdoll immediately. Hold again to detach before launch. Select **Launch** to fly.
 - Use the on-screen **Sensors**, **3D map**, **Onboard**, **Pad** and lighting controls. Choose **Explore → Places** to visit Starbase, then **Fly** or **Walk**.
 - Choose **Scenes** for the alternate ground impacts, tower strikes and local scrapes. Change speed or switch from live physics to choreographed paths there. Cycle the camera button to **Chase** for individual debris.
@@ -18,6 +18,7 @@ The 4 minute 22 second recovery follows both catches, the offload and road convo
 | Review | Contents |
 | --- | --- |
 | [Double recovery](Roblox/Review/Recovery.mp4) | The default flight, with original sound effects |
+| [Starlink V3 deployment](Roblox/Review/Deployment.mp4) | Dispenser, exit slot, spacecraft cameras and solar array rollout |
 | [Ride the rocket](Roblox/Review/Ride.mp4) | Native hold, immediate ragdoll, release on deck and the ride into orbit |
 | [Riding and controls](Roblox/Review/OnBoard.html) | Boarding, rope physics, sensors, night views and changes of perspective |
 | [Orbit comparison](Roblox/Review/OrbitCompare.html) | Eight matching views before and after widening the horizon |

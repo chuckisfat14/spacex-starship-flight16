@@ -383,23 +383,23 @@
   "files": [
     {
       "file": "FBX/Tower2_Fragments_L0.fbx",
-      "bytes": 191404,
-      "sha256": "9ca3e38b402aa746e758f3e8855eef23c7790b7dc3afca593019f9cfab8205f7"
+      "bytes": 190252,
+      "sha256": "b266e2b6a6694a7dcb581d78c64d8404928e00596486b9f46f5336424f19ef3f"
     },
     {
       "file": "FBX/Tower2_Fragments_L1.fbx",
-      "bytes": 158844,
-      "sha256": "171ede83032e8e0574267e552d1d388259dc1c7f7bc1ef7828ee2900a8d5a857"
+      "bytes": 157692,
+      "sha256": "3f556edd6241ecf5e0f926400bb773aa91ff2e6d78da6c11671ad0abdaea0cad"
     },
     {
       "file": "FBX/Tower2_Sections_L0.fbx",
-      "bytes": 33399900,
-      "sha256": "b64a534ff1f887979a152c4207769bc97b3f6d7bd66499948b4d521ed4b2ebba"
+      "bytes": 33398748,
+      "sha256": "dd1d055b8e58f0a8d7c9300ffdefa738b560da7c1ad2379e0180223f1cb31ea8"
     },
     {
       "file": "FBX/Tower2_Sections_L1.fbx",
-      "bytes": 6129004,
-      "sha256": "000a74a006324a58cb47c07788be5d8c0464a7b918c8d6fc9a77ad18ad0ed72e"
+      "bytes": 6127852,
+      "sha256": "ba849dd121eb75989e1f36679a75bb9628e173cc85564b9d9696dfcc214e3994"
     },
     {
       "file": "Guide.md",
@@ -408,38 +408,38 @@
     },
     {
       "file": "Previews/BoosterScrape_179.png",
-      "bytes": 2360938,
-      "sha256": "b5d3a8daf31962a3fe631155a09edfaf87fe14342c48af667e0430adb4900377"
+      "bytes": 2360788,
+      "sha256": "1ba9221ff49580c44061148703e847e23de0ab0673306ac260a17987b788dda6"
     },
     {
       "file": "Previews/BoosterStrike_057.png",
-      "bytes": 2164399,
-      "sha256": "195363cbefa94d749e7b1aa8cec71d8298d972ebc7c4c2f2af898509362b80b8"
+      "bytes": 2164249,
+      "sha256": "800f77523dbcc7d979bedaa53478f838f90d67b267dc31b42c0979036c5bc5c5"
     },
     {
       "file": "Previews/FragmentKit_001.png",
-      "bytes": 1531862,
-      "sha256": "5d10b64a4943567bac29976524403979e75ac4026e8a5bc37ac82c38398fa55f"
+      "bytes": 1531712,
+      "sha256": "4634be698131964a05ca3e111d7e80089f57b70e8e1713fd53e21c33a072f49c"
     },
     {
       "file": "Previews/ShipScrape_052.png",
-      "bytes": 2489951,
-      "sha256": "d38835bb22308885fc2b74db9a56c301819391ec31d56f6b3c9309b2ef8caee8"
+      "bytes": 2489801,
+      "sha256": "eee970413ae9fa284863c9a4e59312b971cd5473a35b45970c1618c2aa7a024c"
     },
     {
       "file": "Previews/ShipStrike_001.png",
-      "bytes": 2011788,
-      "sha256": "23c5479e9f478422ceea75da05228f588b540647db50065067e62a9da20f376f"
+      "bytes": 2011638,
+      "sha256": "840e384861596e3bb330843d133dfff44509190c0642c81e801df8924196c513"
     },
     {
       "file": "Previews/ShipStrike_096.png",
-      "bytes": 2263939,
-      "sha256": "3df7da87f24870532da97daaef7e6250920c3d3524ae47821dc7f5278fc29463"
+      "bytes": 2263789,
+      "sha256": "50bfc006d22f50ee5c24879628983b4bc8317276b91eaee72c766df9b7887c42"
     },
     {
       "file": "Previews/ShipStrike_238.png",
-      "bytes": 2185140,
-      "sha256": "6b5322e6286db55e69e859579d6b1490d05d254358001c591a336ea2f16e6cdb"
+      "bytes": 2184990,
+      "sha256": "582561d14cae8a1a75fd5b36f759251e30374611e6e18e02368d215179b89e87"
     },
     {
       "file": "Roblox/Flight.luau",
@@ -483,8 +483,8 @@
     },
     {
       "file": "Tower2_Damage.blend",
-      "bytes": 74936453,
-      "sha256": "af06d06f54e7416cad917339ab452bd7ebeec47897dae56bfb8f59f0d94d2d22"
+      "bytes": 74926060,
+      "sha256": "23bb15f44073b3f9da5c391ee83ed87b05454ee0132dc2ba1a1632763b2d43ee"
     }
   ]
 }

@@ -24,7 +24,7 @@ For a lighter checkout, clone with `GIT_LFS_SKIP_SMUDGE=1` set in your shell and
 1. **Portable** is the simplest way to start. Open [Flight16_Portable.rbxlx](outputs/Roblox/Flight16_Portable.rbxlx) in Roblox Studio. Select **Play** and let the progress bar finish. Geometry loads during play. This version uses lighter meshes and built-in sounds.
 2. **Full detail** includes Edit-mode models and the original sound effects. Follow the [local content instructions](outputs/Roblox/Guide.md#if-a-studio-update-changes-the-content-directory) for [Flight16_Stack.zip](outputs/Roblox/Flight16_Stack.zip) before opening [Flight16.rbxlx](outputs/Roblox/Flight16.rbxlx). The content folder belongs beside Studio's installed assets and can need restoring after an update.
 
-Open [Start.html](outputs/Start.html) locally after a full checkout for the film, measured debris paths, model views and Starbase atlas. The project runs locally. There is no published Roblox place or shared multiplayer flight state.
+Open [Start.html](outputs/Start.html) locally after a full checkout for the five films, measured debris paths, model views and Starbase atlas. The project runs locally. There is no published Roblox place or shared multiplayer flight state.
 
 | Try this | Where to find it |
 | --- | --- |
@@ -42,15 +42,23 @@ Open [Start.html](outputs/Start.html) locally after a full checkout for the film
 python tools/studio.py check
 python tools/studio.py build --out Build/first-test
 python tools/studio.py verify
+python -m unittest discover -s tools
 ```
 
 - `check` compares the source mirror with both releases. Run it before editing.
 - `build` writes two new places from the mirror. Pick a fresh directory for each build. It preserves every other byte, including instance references, names and embedded art. It does not add or remove scripts.
 - `verify` checks a clean release against [File_index.csv](outputs/File_index.csv). Edits in `outputs` will change the recorded hashes.
+- The offline tests cover unchanged builds, source edits, missing scripts, Git LFS pointers and incomplete or altered releases.
 
 The [combined Blender scene](outputs/LaunchSite/Flight16.blend) contains the assembled stack, pad and city. Projects for [Ship](outputs/Ship43/Guide.md), [Booster](outputs/Booster23/Guide.md), [Tower 2](outputs/Mechazilla/Guide.md), [Starlink](outputs/StarlinkV3/Guide.md), [terrain](outputs/Starbase/Ground/Guide.md) and the [transporter](outputs/Transport/Guide.md) include edit sources and export notes. Blender units are metres. The Studio scene uses 3.5 studs per metre.
 
 [work/](work/) contains the authoring and test scripts for the different production stages. Some expect Blender 5.3, the Studio MCP server, third-party Python libraries, or intermediate captures and mesh caches from the original workstation. Those transient files and installed programs are excluded. Use the delivered places, models and script builder as the starting point for a fresh checkout.
+
+## On orbit
+
+[![A Starlink V3 satellite emerging from Ship 43 in Roblox Studio](outputs/Roblox/Review/Deployment.jpg)](outputs/Roblox/Review/Deployment.mp4)
+
+[Watch the 54-second deployment](outputs/Roblox/Review/Deployment.mp4) · [Watch the full flight and both catches](outputs/Roblox/Review/Recovery.mp4) · [Browse the controls](outputs/Roblox/Review/OnBoard.html)
 
 ## Sources and scope
 

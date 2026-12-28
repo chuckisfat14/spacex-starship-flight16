@@ -1,6 +1,6 @@
 # Starlink V3 | Flight 16
 
-[Blender source](StarlinkV3.blend) · [Extended FBX](StarlinkV3.fbx) · [Stowed FBX](StarlinkV3_Stowed.fbx) · [2048 px PBR maps](Textures/) · [Geometry checks](Validation.json)
+[Blender source](StarlinkV3.blend) · [Extended FBX](StarlinkV3.fbx) · [Stowed FBX](StarlinkV3_Stowed.fbx) · [2048 px PBR maps](Textures/) · [Geometry checks](Validation.json) · [Watch deployment in Studio](../Roblox/Review/Deployment.mp4)
 
 ![Twin roll-out blankets](Deployment.png)
 

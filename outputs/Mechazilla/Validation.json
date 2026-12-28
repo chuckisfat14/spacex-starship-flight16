@@ -1509,88 +1509,88 @@
   },
   "files_excluding_this_report": {
     "FBX/Tower2_COL_Exterior.fbx": {
-      "bytes": 152476,
-      "sha256": "7310ecb6c3020fe3f4d88b1bc74ac688e8d87c697314301489d03163f125976b"
+      "bytes": 151212,
+      "sha256": "5f3df2a71039ceebd7313275dd43281c829b53399c2040c8305c52baedd58723"
     },
     "FBX/Tower2_COL_Galleries.fbx": {
-      "bytes": 981708,
-      "sha256": "bfbdc4cf7948268a9366a735d9e41237da8dd48db8039dd15c7768487b13d092"
+      "bytes": 980444,
+      "sha256": "9babfee3e98caf624966603649f6d190f72e28ed6b53471c4598678bce871672"
     },
     "FBX/Tower2_LOD0.fbx": {
-      "bytes": 24303116,
-      "sha256": "9e8864d57930f9980e41e11c2d81d6a2f8d9c34f4ba79cfd144d05bc13c4125e"
+      "bytes": 24301852,
+      "sha256": "6a9c7a7c4fe9e4fe2ce86331c8dd287a88121b11da2be6bc4eac15ef91a12f6a"
     },
     "FBX/Tower2_LOD1.fbx": {
-      "bytes": 3179164,
-      "sha256": "18c24d4614947a820b7f68243efabbaf8d4885469dfa7cef5d4b623cf3c4847f"
+      "bytes": 3177900,
+      "sha256": "7adbdde088c0ede0559e8a57697aa36b84bfc64fda180a4731e163305ed8e442"
     },
     "FBX/Tower2_LOD2.fbx": {
-      "bytes": 758940,
-      "sha256": "49be9333f5601ffd5bb4a3615c66604a9f9b724b9bba35a852aa9d06d3d6a21d"
+      "bytes": 757676,
+      "sha256": "2d790d6fc3d8ede3bc2dfdd93d62e3c2650c414be2a394dcbd79cf67299b8af9"
     },
     "FBX/Tower2_RigidRig.fbx": {
-      "bytes": 13429452,
-      "sha256": "b4abe12f1a0d569c50bb2ff734614f10bcab921bf18a5f4d2f176455e75a653d"
+      "bytes": 13428188,
+      "sha256": "f4b0e1d3761edbd35f06491179f0d9d0032f73a8778b0a00a4ceb0d8f0c5a03f"
     },
     "Guide.md": {
       "bytes": 9793,
       "sha256": "e3c5d418d5478ac9b5a9657b4ba00064f28f5fce61f34353ca89995516bdd944"
     },
     "Mechazilla_Tower2.blend": {
-      "bytes": 55301664,
-      "sha256": "64e4ea1d55fabb52345c9924ef0c9ae626f381c3fa56959b8247b8dc79cd29cd"
+      "bytes": 55265191,
+      "sha256": "a1f60c54bf051e9a7003b7971e2f0d6d457e62452155185d86f586a1bd3b31a8"
     },
     "Previews/Arms.png": {
-      "bytes": 3870589,
-      "sha256": "cf2542b25c077aad23528866acf7581402f003eb8e16777f161dba25b5fac1aa"
+      "bytes": 3870447,
+      "sha256": "f960ce900a09ffd911d2419ebfb52a9de389e6d2e68e7e1b21c30393a2296ee3"
     },
     "Previews/Carriage.png": {
-      "bytes": 4697610,
-      "sha256": "1e886676d4e7bb025473da11caaa9f53bffcc44022cf1db46a4706ef97a777ad"
+      "bytes": 4697468,
+      "sha256": "8430a010340f2603a2c1cf993ede5b6bbb695109e11095644e06f68fa0658233"
     },
     "Previews/Catch.png": {
-      "bytes": 3811695,
-      "sha256": "b69410298c068c99ed7a30eff49af91f62aef2588e24276bbfc8a1a5bbd22171"
+      "bytes": 3811553,
+      "sha256": "e9b58f5fb9f8334730f1a398a6a23a58df1096bca5762928ffc55a458582ba3a"
     },
     "Previews/Clear.png": {
-      "bytes": 3787874,
-      "sha256": "db75d155da57c308132edc2f92fd877387ca9f919488de77b5b563e415d06cd0"
+      "bytes": 3787732,
+      "sha256": "5fe6648c32bfd1d805de534a75475e3ff0f4c9d442778b42d089bd10256d3da4"
     },
     "Previews/Couplings.png": {
-      "bytes": 2916442,
-      "sha256": "9211a127e9845a970b0400acb245a0ba6138e16bd3ac0f4237161f4ab76cce12"
+      "bytes": 2916300,
+      "sha256": "f48c4bf16aa07c84ec9bb496dcc9899c1fab872dd4d113f34546a5add1bf17bc"
     },
     "Previews/Electrical.png": {
-      "bytes": 2872508,
-      "sha256": "b3df255b1c8a729a264d0e84e9e1c2d6144d18e9ad85d260d43575b88f4aaf3c"
+      "bytes": 2872366,
+      "sha256": "7ff85dc6414c11981bbc8ec127de122a4cfa0932e193895fc09d0359cd4a3425"
     },
     "Previews/Service.png": {
-      "bytes": 3047705,
-      "sha256": "e32e8a62532024c1efa279bb94fe1310125f0ebfe0effa88f845e6e56fe069d8"
+      "bytes": 3047563,
+      "sha256": "ebe753de6e1c5309e5f3a093ae660c5ae77b79abc64a6667b4457e84ac20ea74"
     },
     "Previews/Stairs.png": {
-      "bytes": 3394166,
-      "sha256": "9f32897c7cb752514ebb4cea195129d2005a1f72e02504962b4ed03a443d9158"
+      "bytes": 3394024,
+      "sha256": "acbb6a04908739cb65b563250c76568a6b9b367d56c34a952d4181a4271506da"
     },
     "Previews/Tower2.png": {
-      "bytes": 4210689,
-      "sha256": "5fa5088a66d5d2ba55b5992c1a8698fd8803f0c83e1b1cd747421db56861ad05"
+      "bytes": 4210547,
+      "sha256": "d306895700a37d864ca7ecbba6602f0b71fe7d81caed2277ef8422455362f606"
     },
     "Previews/Tower2_Motion.mp4": {
       "bytes": 14700012,
       "sha256": "36317bd7b9094730f3d2ff8520eebc9c464d181a3b18bf2cadefb1303bb5fd4e"
     },
     "Previews/Wide.png": {
-      "bytes": 4138219,
-      "sha256": "8306f2be3a16a6fef9bfdaac344139b9ee276cd64bbf1c40b82ced7da3ea64ac"
+      "bytes": 4138077,
+      "sha256": "785e51d7b4c285a443e4cd2ab24f64cd82f6393fe1a5de3dc69423b9a0c4efe9"
     },
     "Progress.md": {
       "bytes": 1807,
       "sha256": "9ab5542eb43da748b5ab552553391e36a859e8449fcd7a91cc62af106f57bc96"
     },
     "Progress.png": {
-      "bytes": 392613,
-      "sha256": "6b4b6920d7861f1935094865f762d48ac4e4c1496f5419ae667e960b1d2177ab"
+      "bytes": 392487,
+      "sha256": "bee44a7bea5f65eb370725b793155ab8f99224577653b446d3257d16cfe8b00d"
     },
     "Reference/Components.csv": {
       "bytes": 50885,

@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Flight 16 · Starbase</title>
+<style>
+:root{--bg:#0c1419;--panel:#121f25;--muted:#a7b8bf;--main:#f2f5f3;--accent:#72edcc;--line:#2a3b43;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:0;background:var(--bg);color:var(--main);font:15px/1.55 "Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1480px;margin:auto;padding:0 clamp(18px,4.6vw,70px)}
+a,button,select{font-family:inherit;font-size:inherit;color:inherit}
+a{color:var(--accent);text-underline-offset:4px}
+a:hover{text-decoration-color:transparent;color:white}
+button,.btn,select{cursor:pointer;border:1px solid var(--line);background:transparent;border-radius:6px;padding:9px 14px;font-weight:540;text-decoration:none;transition:background .15s ease,color .15s ease;line-height:1.4}
+button:hover,.btn:hover,select{background:#22353d}
+button[aria-pressed=true],.btn.fill{background:var(--accent);color:#081d18;border-color:var(--accent);font-weight:620}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #ffcb82;outline-offset:4px}
+header,.row,.tabs,.nav,.brand,.actions,.links,.controls,.arrows{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.row{justify-content:space-between}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:16px;letter-spacing:.12em;font-weight:670;text-transform:uppercase;gap:10px}
+.nav{font-size:14px;gap:24px}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--main)}
+.small,small,.stamp,.tag,.num,.k,.title,.chapter time,.badge{font:12px/1.45 var(--mono);color:var(--muted)}
+.small,small,.stamp,.tag,.title,.badge{text-transform:uppercase;letter-spacing:.08em}
+.tag,.title,.stamp{color:var(--accent)}
+.stamp{display:flex;align-items:center;gap:9px}
+.stamp::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.1;font-weight:580;letter-spacing:-.043em}
+h1{font-size:clamp(43px,5.2vw,72px)}
+h2{font-size:clamp(30px,3vw,46px)}
+h3{font-size:clamp(22px,1.8vw,29px)}
+p{color:var(--muted);max-width:740px}
+.hero{padding:34px 0 24px;align-items:flex-end}
+.hero p{margin:11px 0 0}
+.tabs,.arrows{gap:5px}
+.tabs{padding:4px;border:1px solid var(--line);border-radius:8px}
+.tabs button{border:0;font-size:14px;padding:8px 16px;color:var(--muted)}
+.tabs button[aria-pressed=true]{color:#071916}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 302px;align-items:stretch}
+.video{position:relative;display:grid;align-items:center;background:#05090c;min-width:0}
+video{display:block;width:100%;aspect-ratio:1.85;object-fit:contain;background:#05090c}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.chapters{padding:16px 13px 11px;display:flex;flex-direction:column;justify-content:space-evenly;gap:2px;min-width:0}
+.chapters .row{padding:0 11px 10px}
+.chapter{display:grid;grid-template-columns:48px auto;gap:6px;align-items:center;text-align:left;width:100%;border:1px solid transparent;border-radius:5px;font-size:14px;padding:8px 11px;color:#d6e2e6;font-weight:430}
+.chapter:after{content:"";position:absolute}
+.chapter[aria-current=true]{border-color:#2e605a;background:#1a3738;color:#baffed;font-weight:550}
+.chapter[aria-current=true] time{color:var(--accent)}
+.controls{padding:15px 0 4px;gap:10px 21px;color:var(--muted);font-size:13px}
+.controls span{display:inline-flex;align-items:center;gap:6px}
+kbd{font:13px var(--mono);display:inline-block;text-align:center;min-width:24px;padding:3px 5px;border-radius:4px;border:1px solid #40525c;border-bottom-width:2px;color:var(--main)}
+section{margin:47px 0}
+.launcher{display:grid;grid-template-columns:1fr 1fr;gap:26px;background:linear-gradient(112deg,#17312f,#12232b 66%);padding:clamp(19px,3vw,36px);margin-top:29px}
+.launcher p{font-size:14px;margin:10px 0 17px}
+.launcher .title{display:block;margin-bottom:9px}
+b,strong{color:var(--main);font-weight:600}
+.action,.links,.actions{font-size:14px}
+.links{gap:8px 20px}
+.actions{gap:8px}
+#path{display:none;background:#0d181b;border:1px solid #476a66;color:var(--main);font:13px var(--mono);width:100%;padding:8px;margin-top:9px}
+#edcopy{color:#e9fffc;border-color:#446665}
+hr{height:1px;background:var(--line);border:0;margin:0}
+.heading{align-items:end;gap:16px;margin:12px 0 22px}
+.detail{display:grid;grid-template-columns:1.05fr 1.8fr;gap:25px}
+#motion p{margin:8px 0 15px}
+#motion .btn{display:inline-flex;align-items:center;gap:18px;margin:5px 0 12px}
+#motion .left{padding-top:9px}
+#motion .left p:last-child{font-size:13px;margin-bottom:7px}
+.frame{padding:9px 17px;overflow:auto}
+.chart{margin-top:16px;padding:13px 17px;font-size:14px}
+.chart summary{cursor:pointer;color:var(--main);font-weight:580}
+.chart summary::marker{color:var(--accent)}
+.chart .row{margin-top:13px;gap:9px}
+.chart label{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.chart .keys{display:flex;align-items:center;gap:14px;color:var(--muted);flex-wrap:wrap}
+.chart .keys span:before{content:"";display:inline-block;background:var(--key);width:12px;height:3px;margin-right:7px;vertical-align:middle}
+.chart canvas{width:100%;height:245px;display:block;margin:8px 0}
+.chart p{max-width:980px;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{text-align:right;padding:13px 8px}
+th{font:12px/1.6 var(--mono);color:var(--muted)}
+td{border-top:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left;padding-left:1px}
+td:last-child,th:last-child{padding-right:1px}
+td:nth-child(3){font-weight:600;color:var(--accent)}
+#caption{font-size:13px;border-top:1px solid var(--line);padding-top:11px;color:var(--muted);margin:0 0 7px}
+.gallery{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+.gHead{padding:18px 20px;align-items:start;gap:9px}
+.gHead p{font-size:14px;margin-top:6px}
+.gHead h3{font-size:24px}
+.gallery img{width:100%;height:100%;display:block;object-fit:contain}
+.view{display:block;background:#080e12;height:clamp(320px,33vw,504px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gFoot{padding:15px 20px}
+.gFoot .row{margin-bottom:11px}
+.gFoot .links{gap:8px 18px;font-size:14px}
+.arrows button{min-width:37px;padding:4px 7px;font-size:18px}
+#arts{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:19px}
+#arts button{font-size:14px}
+.citygallery{display:grid;grid-template-columns:238px 1fr;background:#080e12}
+.places{background:var(--panel);display:flex;flex-direction:column;padding:13px;justify-content:space-evenly}
+.places button{text-align:left;border-color:transparent;color:var(--muted);font-size:14px;font-weight:500}
+.places .num{margin-right:14px}
+.places button[aria-pressed=true]{background:#193a39;border-color:#2b5b56;color:#c5fff0}
+.places button[aria-pressed=true] .num{color:var(--accent)}
+.citygallery img{width:100%;display:block;object-fit:contain}
+.citygallery a{display:grid;place-items:center}
+.info{margin-top:15px}
+.sources{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.sources p{font-size:14px;margin-top:13px}
+.sources .links{margin-top:16px}
+footer{border-top:1px solid var(--line);padding:21px 0 35px;color:var(--muted);font-size:12px;line-height:1.8}
+footer p{max-width:1100px}
+footer a{color:#b8cecf}
+@media(min-width:1280px){
+.chapters{padding:12px 13px 10px;gap:1px}
+.chapters .row{padding-bottom:6px}
+.chapter{line-height:1.22;padding-block:clamp(4px,calc(1.5vw - 15px),7px)}
+}
+@media(max-width:1080px){
+.wrap{grid-template-columns:1fr 260px}
+.chapters{padding:9px}.chapter{padding:6px 7px}
+.detail{grid-template-columns:1fr 1.55fr;gap:16px}
+td,th{padding:12px 6px}
+.launcher{gap:18px}
+}
+@media(min-width:941px) and (max-width:1279px){
+.wrap{grid-template-columns:minmax(0,1fr)}
+#chapters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.chapters .row{grid-column:1/-1;padding:6px 9px}
+.chapter{padding-inline:8px}
+}
+@media(max-width:940px){
+.wrap,.detail,.gallery{grid-template-columns:minmax(0,1fr)}
+#chapters{display:grid;grid-template-columns:repeat(2,1fr)}
+.chapters .row{grid-column:span 2;padding:8px}
+.detail{gap:17px}
+#motion .left{padding:0}
+.view{height:clamp(336px,60vw,550px)}
+.citygallery{grid-template-columns:1fr}
+.places{display:grid;grid-template-columns:repeat(3,1fr);order:2;gap:3px}
+.places button{padding:7px}
+.citygallery a{order:1}
+header{padding:16px 0}
+.nav{gap:17px;order:3;justify-content:center}
+}
+@media(max-width:720px){
+.tabs[aria-label="Film"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+.tabs[aria-label="Film"] button{white-space:normal;line-height:1.25;min-height:36px}
+.tabs[aria-label="Film"] button:first-child:nth-last-child(odd){grid-column:1/-1}
+.nav{width:100%;justify-content:flex-start;gap:16px}
+.nav a{font-size:13px}
+.hero{padding:22px 0 17px}
+h1{font-size:40px}
+.hero p{font-size:14px}
+.launcher,.sources{grid-template-columns:minmax(0,1fr)}
+.launcher{gap:24px}
+.controls{gap:10px 12px}
+section{margin:35px 0}
+.places{grid-template-columns:repeat(2,minmax(0,1fr))}
+.places button{font-size:13px}
+.places .num{margin-right:7px}
+#arts button{padding:8px 9px;font-size:13px}
+.chapters .row{padding:4px 6px}
+#chapters{gap:2px;padding:9px}
+.chapter{font-size:13px;grid-template-columns:42px minmax(0,1fr);padding:7px 5px;gap:1px}
+.chapter time{font-size:11px}
+.frame{padding:9px 11px}
+.frame td{font-size:13px}
+.stamp{font-size:10px}
+}
+@media(max-width:520px){
+main{padding:0 14px}
+h1{font-size:35px}
+.nav{gap:13px}
+#chapters{grid-template-columns:repeat(2,minmax(0,1fr))}
+.chapter{display:flex;align-items:baseline;flex-direction:column;gap:1px}
+.chapter time{font-size:10px}
+.gallery .gHead,.gFoot{padding:14px}
+.view{height:295px}
+.tabs button{padding:7px 12px;font-size:13px}
+.frame table{white-space:normal}
+.frame td,.frame th{font-size:12px;padding:8px 4px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg width="21" height="29" viewBox="0 0 22 30" aria-hidden="true"><g fill="none" stroke="#72edcc" stroke-width="1.5" stroke-linejoin="round"><path d="M7.4 23V10C7.4 6.6 8.3 3.4 11 1c2.7 2.4 3.6 5.6 3.6 9v13zM7.4 7l-3 3v2l3-1m7.2-4 3 3v2l-3-1M7.4 15l-4 5v3h4m7.2-8 4 5v3h-4M9 25v3m4-3v3"/></g></svg>Flight 16</div>
+<nav class="nav" aria-label="Contents"><a href="#film">Films</a><a href="#studio">Studio</a><a href="#motion">Debris</a><a href="#hardware">Hardware</a><a href="#city">Starbase</a></nav>
+<span class="stamp">Local project</span>
+</header>
+<div class="hero row" id="film">
+<div><h1>Starbase, Pad 2</h1><p>Ship 43 &nbsp; / &nbsp; Booster 23 &nbsp; / &nbsp; Tower 2</p></div>
+<div class="tabs" aria-label="Film"><button data-film="0" aria-pressed="true">Double recovery</button><button data-film="4" aria-pressed="false">Starlink V3</button><button data-film="3" aria-pressed="false">Ride the rocket</button><button data-film="1" aria-pressed="false">Debris tests</button><button data-film="2" aria-pressed="false">Ground impacts</button></div>
+</div>
+<div class="wrap card">
+<div class="video"><video id="filmPlayer" preload="metadata" controls playsinline poster="Roblox/Review/Recovery.jpg" src="Roblox/Review/Recovery.mp4" aria-label="Flight 16 Studio footage"></video></div>
+<div class="chapters" id="chapters"></div>
+</div>
+<div class="controls">
+<span class="title">In Studio</span><span><kbd>Space</kbd> Pause or resume</span><span>Free cam · Drag to orbit</span><span>Scroll to zoom</span><span>Middle-drag to pan</span>
+</div>
+<section class="launcher card" id="studio">
+<div><span class="title">Roblox Studio</span><h3>Play the full place</h3>
+<p>Start Play for both catches. Choose <b>Scenes → Starlink deploy</b> to follow all 24 satellites. For a ride, choose <b>Scenes → Walk up and ride</b>. Hold <b>E</b> at either hull to attach, then select <b>Launch</b>.</p>
+<div class="actions"><a class="btn fill" href="Roblox/Flight16.rbxlx" id="file">Flight16.rbxlx ↗</a><button id="edcopy">Copy file path</button></div><input readonly aria-label="Path to the local place" id="path">
+</div>
+<div><span class="title">Local assets</span><h3>Using another PC?</h3>
+<p>The full place reads the installed <b>Flight16_Stack</b> folder. On a fresh install, use the portable place for an easier setup. Press <b>F5</b> and allow time for it to assemble. It uses lighter models and built-in sounds.</p>
+<div class="links"><a href="Roblox/Flight16_Portable.rbxlx">Portable place</a><a href="Roblox/Flight16_Stack.zip">Asset archive</a><a href="Roblox/Guide.md">Studio guide</a></div></div>
+</section>
+<hr>
+<div class="links info"><a href="Roblox/Review/OnBoard.html">Riding and flight controls ↗</a><a href="Roblox/Review/OrbitCompare.html">Compare the orbital views ↗</a><a href="Roblox/References.md">Footage and model notes ↗</a></div>
+<section id="motion">
+<span class="title">01 &nbsp; / &nbsp; Destruction</span>
+<div class="row heading"><h2>Debris in motion</h2><div class="tabs" aria-label="Test build"><button data-edition="Full" aria-pressed="true">Full</button><button data-edition="Portable" aria-pressed="false">Portable</button></div></div>
+<div class="detail">
+<div class="left"><h3>Follow the fragments</h3>
+<p>Orbit the paths of individual pieces from six Studio runs. Switch to the side view to see lift, then look straight down to compare the spread.</p>
+<a class="btn fill" href="Roblox/Review/Paths.html">Explore 3D paths <span>↗</span></a>
+<p>Slow scrapes remove a local section. Above the 40 m/s game threshold, damage spreads through the tower. Resting pieces freeze to reduce the physics load.</p></div>
+<div class="frame card">
+<table aria-label="Performance in Studio"><thead><tr><th>Impact</th><th>Peak bodies</th><th>Live FPS</th><th>Scripted FPS</th><th>Live p95</th></tr></thead><tbody id="stats"></tbody></table>
+<p id="caption"></p></div>
+</div>
+<details class="card chart" id="chart"><summary>Compare frame times after impact</summary>
+<div class="row"><label>Scene <select id="sceneChoice"><option>Booster into tower</option><option>Ship into tower</option><option>Booster ground</option><option>Ship ground</option></select></label>
+<div class="keys"><span style="--key:#72edcc">Live</span><span style="--key:#ffc380">Scripted</span></div></div>
+<canvas id="frameGraph" role="img" aria-label="Median and maximum frame times over the first 9.8 seconds after impact"></canvas>
+<p>Lower is faster. Each line shows the median frame time in 0.2-second intervals across two runs. The dots show the slowest frame in each interval. A constant 30 FPS corresponds to 33.3 ms per frame.</p>
+</details>
+<div class="links info"><a href="Roblox/Review/Performance.md">Timing report</a><a href="Roblox/Review/Frame_times.csv">Frame data</a><a href="Roblox/Validation.json">Studio checks</a><a href="Roblox/Review/Displacement.json">Travel distances</a></div>
+</section>
+<hr>
+<section id="hardware"><span class="title">02 &nbsp; / &nbsp; Blender</span><div class="heading row"><h2>Inspect the hardware</h2><a href="LaunchSite/Flight16.blend">Open the combined project ↗</a></div>
+<nav id="arts" aria-label="Assembly"></nav>
+<div class="card">
+<div class="gHead row"><div><h3 id="name"></h3><p id="desc"></p></div><div class="links"><a id="blendLink" href="LaunchSite/Flight16.blend">Blender file</a><a id="guideLink" href="LaunchSite/Guide.md">Guide &amp; exports</a></div></div>
+<a class="view" id="large" href="LaunchSite/View_01.png"><img id="art" loading="lazy" alt="Flight 16 launch site"></a>
+<div class="row gFoot"><div><span id="count" class="mono small"></span> &nbsp; <span id="alt"></span></div><div class="arrows"><button aria-label="Previous image" id="prev">←</button><button aria-label="Next image" id="next">→</button></div></div>
+</div>
+<div class="links info"><a href="Ship43/Ship43_Fragments.blend">Ship fragments</a><a href="Booster23/Booster23_Fragments.blend">Booster fragments</a><a href="StarlinkV3/Guide.md">Starlink V3</a><a href="Mechazilla/Previews/Tower2_Motion.mp4">Tower motion test</a><a href="Build%20progress.md">Production notes</a></div>
+</section>
+<hr>
+<section id="city"><span class="title">03 &nbsp; / &nbsp; Starbase</span><div class="heading row"><h2>Nine places to explore</h2>
+<div class="tabs"><button data-view="Fly" aria-pressed="true">Aerial</button><button data-view="Walk" aria-pressed="false">On foot</button></div></div>
+<div class="card citygallery"><nav id="places" class="places" aria-label="Starbase places"></nav><a id="spotLink" href="Roblox/Review/Starbase/Stop_01_Fly.jpg"><img alt="Pad 2" loading="lazy" id="spot" width="1785" height="974" style="height:auto"></a></div>
+<div class="row info"><p>In Studio, select <b>Explore</b>, choose a destination under <b>Places</b> and switch between <b>Fly</b> and <b>Walk</b>. In Fly, drag to look around and use the on-screen arrows.
+<div class="links"><a href="Starbase/Explore.html">City atlas ↗</a><a href="Starbase/Ground/Guide.md">Ground maps</a><a href="Starbase/Starbase.blend">Starbase.blend</a></div></div>
+</section>
+<hr>
+<section class="sources">
+<div><h3>Flight and simulation</h3><p>The models follow the Flight 16 configuration. The game compresses the ascent and depicts a fictional loss of both stages. The clips use Studio viewport footage and a separate mix of the project’s original sound effects.</p><div class="links"><a href="Roblox/References.md">Flight and audio references</a><a href="README.md">Project index</a></div></div>
+<div><h3>Reference registers</h3><p>Each register separates visible hardware from estimates. The local build is a single-viewer simulation. Neither place has been published.</p>
+<div class="links"><a href="Ship43/References.md">Ship</a><a href="Booster23/References.md">Booster</a><a href="Mechazilla/References.md">Tower</a><a href="Pad2/Guide.md">Mount</a><a href="Starbase/References.md">City</a></div></div>
+</section>
+<footer><p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Land cover © ESA WorldCover project 2021. Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const movies=[{"src":"Recovery.mp4","poster":"Recovery.jpg","name":"Double recovery","chapters":[["Pad 2",0],["Liftoff",7],["Hot staging",26.7],["Booster catch",66.2],["Insertion",82.4],["Starlink V3",95],["Lift and transfer",111],["Night convoy",139],["Deorbit",171.2],["Entry",180],["Return from WNW",201],["Ship catch",224]]},{"src":"Debris.mp4","poster":"Breakup.png","name":"Debris tests","chapters":[["Chase a hull panel",0],["Radial spread",7.78],["Ship scrape",14.8],["Booster scrape",24.29],["Booster strike",33.03],["Ship strike",45.482],["Heat shield in flight",56.123],["Tower wreckage",71.185]]},{"src":"Flight16.mp4","poster":"Launch.png","name":"Ground impacts","chapters":[["Countdown",0],["Liftoff",7],["Ascent",13.45],["Vehicle camera",18.75],["Hot staging",26.48],["All engines off",32],["Booster fall",40.5],["Booster impact",52.1],["Ship impact",62.4]]},{"src":"Ride.mp4","poster":"OnBoard/boarding-05.jpg","name":"Ride the rocket","chapters":[["Walk up to B23",0],["Attach",4.772],["Detach",8.361],["Board Ship 43",14.6],["Liftoff",20.033],["Hot staging",26.733],["Into orbit",32.0],["Orbital coast",43.7],["Reentry",50.167],["Ship catch",59.633]]},{"src":"Deployment.mp4","poster":"Deployment.jpg","name":"Starlink V3","chapters":[["Payload bay",0],["First release",5.02],["Unfurling arrays",8.32],["Inside the stack",14.56],["Satellite view",19.19],["Night side",26.03],["Final group",40.12],["All 24 clear",46.48]]}],art=[["Launch assembly","LaunchSite/Flight16.blend","LaunchSite/Guide.md","26 animated objects · 331 frames",[["LaunchSite/View_01.png","Launch site"],["LaunchSite/View_02.png","On the coast"],["LaunchSite/View_03.png","The upper carriage"],["LaunchSite/View_04.png","Hold-down clamps"],["LaunchSite/View_05.png","Ship disconnect"],["LaunchSite/View_06.png","From the apron"],["LaunchSite/View_07.png","Tower clearance"],["LaunchSite/View_08.png","The two pads"],["LaunchSite/View_09.png","Tower elevation"],["LaunchSite/View_10.png","On approach"],["LaunchSite/View_11.png","Heat shield"],["LaunchSite/View_12.png","Service hardware"]]],["Ship 43","Ship43/Ship43.blend","Ship43/Guide.md","52.1 m · 50 primary assemblies",[["Ship43/Review/Propulsion.png","Six Raptor engines"],["Ship43/Review/Heat_shield.png","Tile detail"],["Ship43/Review/Forward_flaps.png","Forward flaps"],["Ship43/Review/Nose_detail.png","Nose markings"],["Ship43/Review/Aft_detail.png","Aft hardware"],["Ship43/Review/Ship_43.png","Steel side"],["Ship43/Review/Shield_profile.png","Windward side"],["Ship43/Review/Fragment_gallery.png","Fragment variants"]]],["Booster 23","Booster23/Booster23.blend","Booster23/Guide.md","72.3 m · 60 primary assemblies",[["Booster23/Review/02_Raptors.png","Raptors"],["Booster23/Review/01_Flight16.png","Flight 16"],["Booster23/Review/03_HotStage.png","Hot staging"],["Booster23/Review/04_CatchBar.png","Catch bar"],["Booster23/Review/05_Serial.png","Serial"],["Booster23/Review/06_Nozzles.png","Nozzles"],["Booster23/Review/07_Fins.png","Fins"],["Booster23/Review/08_Manifolds.png","Manifolds"],["Booster23/Review/09_Portside.png","Portside"],["Booster23/Review/10_UpperBelt.png","Upper belt"],["Booster23/Review/11_Detached.png","Detached"],["Booster23/Review/12_LODs.png","LODs"],["Booster23/Review/13_Library.png","Library"],["Booster23/Review/14_Breakup.png","Breakup"]]],["Tower 2","Mechazilla/Mechazilla_Tower2.blend","Mechazilla/Guide.md","146.3 m · Separate carriage and arms",[["Mechazilla/Previews/Arms.png","Arms"],["Mechazilla/Previews/Carriage.png","Carriage"],["Mechazilla/Previews/Catch.png","Catch"],["Mechazilla/Previews/Couplings.png","Couplings"],["Mechazilla/Previews/Electrical.png","Electrical"],["Mechazilla/Previews/Clear.png","Clear"],["Mechazilla/Previews/Service.png","Service"],["Mechazilla/Previews/Stairs.png","Stairs"],["Mechazilla/Previews/Tower2.png","Tower 2"],["Mechazilla/Previews/Wide.png","Wide"]]],["Pad 2","Pad2/Pad2.blend","Pad2/Guide.md","20 clamps · Two booster connections",[["LaunchSite/View_04.png","Hold-down clamps"],["LaunchSite/View_10.png","On approach"],["LaunchSite/View_06.png","From the apron"],["LaunchSite/View_08.png","The two pads"]]],["Starlink V3","StarlinkV3/StarlinkV3.blend","StarlinkV3/Guide.md","24 payloads · Two roll-out blankets each",[["StarlinkV3/Deployment.png","Extended solar arrays"],["StarlinkV3/Stowed.png","Stowed for deployment"],["StarlinkV3/Optics.png","Optical heads and inspection camera"]]],["Transporter","Transport/Transport.blend","Transport/Guide.md","24 steerable axles · 96 tires · Three escorts",[["Transport/Stand.png","Booster transport stand"],["Transport/Axles.png","Wheel banks"],["Transport/Escort.png","Pilot truck"],["Transport/Convoy.png","Convoy layout"]]],["Tower damage","Mechazilla/Destruction/Tower2_Damage.blend","Mechazilla/Destruction/Guide.md","290 sections · 20 fragment shapes",[["Mechazilla/Destruction/Previews/ShipStrike_096.png","Collapse in progress"],["Mechazilla/Destruction/Previews/ShipStrike_238.png","Settled wreckage"],["Mechazilla/Destruction/Previews/BoosterStrike_057.png","Booster contact"],["Mechazilla/Destruction/Previews/ShipStrike_001.png","Before contact"],["Mechazilla/Destruction/Previews/ShipScrape_052.png","Ship scrape"],["Mechazilla/Destruction/Previews/BoosterScrape_179.png","Booster scrape"],["Mechazilla/Destruction/Previews/FragmentKit_001.png","Fragments"]]]],sites=["Pad 2","Starhopper","Pad 1","Starbase sign","Gigabay","Mega Bays","Rocket Garden","Starbase Village","Massey’s"],scores={"Full":{"Booster ground":{"Live":{"runs":[32.21,32.17],"numberOfFrames":631,"fps":32.19,"medianMs":30.72,"p95Ms":33.16,"p99Ms":34.22,"maxMs":41.35,"over50ms":0,"peakActive":486,"bodiesLaunched":486,"maxRangeStuds":873,"maxRiseStuds":282,"sampledPhysicsP95Ms":4.4,"expired":0},"Authored":{"runs":[31.64,31.62],"numberOfFrames":620,"fps":31.63,"medianMs":31.64,"p95Ms":32.6,"p99Ms":33.24,"maxMs":40.9,"over50ms":0,"peakActive":0,"bodiesLaunched":0,"maxRangeStuds":0,"maxRiseStuds":0,"sampledPhysicsP95Ms":0.21,"expired":0}},"Ship ground":{"Live":{"runs":[33.43,33.38],"numberOfFrames":655,"fps":33.41,"medianMs":29.6,"p95Ms":32.17,"p99Ms":33.86,"maxMs":51.42,"over50ms":1,"peakActive":479,"bodiesLaunched":479,"maxRangeStuds":869,"maxRiseStuds":279,"sampledPhysicsP95Ms":4.55,"expired":0},"Authored":{"runs":[32.92,32.84],"numberOfFrames":645,"fps":32.88,"medianMs":30.25,"p95Ms":31.94,"p99Ms":33.01,"maxMs":48.88,"over50ms":0,"peakActive":0,"bodiesLaunched":0,"maxRangeStuds":0,"maxRiseStuds":0,"sampledPhysicsP95Ms":0.24,"expired":0}},"Ship into tower":{"Live":{"runs":[30.3,31.0],"numberOfFrames":600,"fps":30.65,"medianMs":32.0,"p95Ms":36.41,"p99Ms":37.59,"maxMs":57.39,"over50ms":2,"peakActive":976,"bodiesLaunched":1012,"maxRangeStuds":825,"maxRiseStuds":80,"sampledPhysicsP95Ms":11.67,"expired":0},"Authored":{"runs":[29.12,30.72],"numberOfFrames":587,"fps":29.92,"medianMs":33.26,"p95Ms":36.49,"p99Ms":45.96,"maxMs":55.06,"over50ms":1,"peakActive":0,"bodiesLaunched":0,"maxRangeStuds":0,"maxRiseStuds":0,"sampledPhysicsP95Ms":0.29,"expired":0}},"Booster into tower":{"Live":{"runs":[30.14,30.26],"numberOfFrames":593,"fps":30.2,"medianMs":32.42,"p95Ms":36.44,"p99Ms":37.47,"maxMs":48.13,"over50ms":0,"peakActive":990,"bodiesLaunched":1019,"maxRangeStuds":784,"maxRiseStuds":78,"sampledPhysicsP95Ms":11.02,"expired":0},"Authored":{"runs":[29.76,29.92],"numberOfFrames":584,"fps":29.84,"medianMs":33.65,"p95Ms":35.28,"p99Ms":36.18,"maxMs":48.33,"over50ms":0,"peakActive":0,"bodiesLaunched":0,"maxRangeStuds":0,"maxRiseStuds":0,"sampledPhysicsP95Ms":0.25,"expired":0}},"Ship scrape":{"Live":{"runs":[34.24],"numberOfFrames":240,"fps":34.24,"medianMs":29.12,"p95Ms":30.07,"p99Ms":30.35,"maxMs":31.69,"over50ms":0,"peakActive":26,"bodiesLaunched":26,"maxRangeStuds":94,"maxRiseStuds":13,"sampledPhysicsP95Ms":1.28,"expired":0}},"Booster scrape":{"Live":{"runs":[34.49],"numberOfFrames":241,"fps":34.49,"medianMs":28.87,"p95Ms":29.72,"p99Ms":30.33,"maxMs":32.97,"over50ms":0,"peakActive":24,"bodiesLaunched":26,"maxRangeStuds":90,"maxRiseStuds":15,"sampledPhysicsP95Ms":1.18,"expired":0}}},"Portable":{"Booster ground":{"Live":{"runs":[30.55,30.05],"numberOfFrames":594,"fps":30.3,"medianMs":32.54,"p95Ms":36.62,"p99Ms":38.52,"maxMs":54.19,"over50ms":1,"peakActive":486,"bodiesLaunched":486,"maxRangeStuds":853,"maxRiseStuds":282,"sampledPhysicsP95Ms":6.98,"expired":0},"Authored":{"runs":[30.17,30.09],"numberOfFrames":591,"fps":30.13,"medianMs":33.1,"p95Ms":35.32,"p99Ms":36.74,"maxMs":46.34,"over50ms":0,"peakActive":0,"bodiesLaunched":0,"maxRangeStuds":0,"maxRiseStuds":0,"sampledPhysicsP95Ms":0.34,"expired":0}},"Ship ground":{"Live":{"runs":[38.24,31.08],"numberOfFrames":679,"fps":34.67,"medianMs":28.33,"p95Ms":34.23,"p99Ms":37.15,"maxMs":45.25,"over50ms":0,"peakActive":479,"bodiesLaunched":479,"maxRangeStuds":877,"maxRiseStuds":280,"sampledPhysicsP95Ms":6.8,"expired":0},"Authored":{"runs":[30.85,30.71],"numberOfFrames":603,"fps":30.78,"medianMs":32.26,"p95Ms":34.86,"p99Ms":36.14,"maxMs":49.69,"over50ms":0,"peakActive":0,"bodiesLaunched":0,"maxRangeStuds":0,"maxRiseStuds":0,"sampledPhysicsP95Ms":0.33,"expired":0}},"Ship into tower":{"Live":{"runs":[28.06,29.03],"numberOfFrames":559,"fps":28.54,"medianMs":33.94,"p95Ms":40.49,"p99Ms":43.86,"maxMs":56.51,"over50ms":3,"peakActive":976,"bodiesLaunched":1012,"maxRangeStuds":875,"maxRiseStuds":80,"sampledPhysicsP95Ms":16.56,"expired":0},"Authored":{"runs":[28.05,29.04],"numberOfFrames":559,"fps":28.55,"medianMs":35.31,"p95Ms":38.44,"p99Ms":40.56,"maxMs":54.95,"over50ms":1,"peakActive":0,"bodiesLaunched":0,"maxRangeStuds":0,"maxRiseStuds":0,"sampledPhysicsP95Ms":0.34,"expired":0}},"Booster into tower":{"Live":{"runs":[28.55,28.05],"numberOfFrames":556,"fps":28.3,"medianMs":33.8,"p95Ms":50.44,"p99Ms":80.85,"maxMs":116.41,"over50ms":30,"peakActive":982,"bodiesLaunched":1019,"maxRangeStuds":779,"maxRiseStuds":80,"sampledPhysicsP95Ms":37.12,"expired":0},"Authored":{"runs":[26.96,27.64],"numberOfFrames":535,"fps":27.3,"medianMs":36.31,"p95Ms":41.6,"p99Ms":47.08,"maxMs":58.39,"over50ms":4,"peakActive":0,"bodiesLaunched":0,"maxRangeStuds":0,"maxRiseStuds":0,"sampledPhysicsP95Ms":0.4,"expired":0}},"Ship scrape":{"Live":{"runs":[32.74],"numberOfFrames":229,"fps":32.74,"medianMs":30.23,"p95Ms":32.6,"p99Ms":33.62,"maxMs":34.25,"over50ms":0,"peakActive":26,"bodiesLaunched":26,"maxRangeStuds":86,"maxRiseStuds":13,"sampledPhysicsP95Ms":1.66,"expired":0}},"Booster scrape":{"Live":{"runs":[32.61],"numberOfFrames":228,"fps":32.61,"medianMs":30.52,"p95Ms":31.96,"p99Ms":33.87,"maxMs":35.38,"over50ms":0,"peakActive":24,"bodiesLaunched":26,"maxRangeStuds":86,"maxRiseStuds":15,"sampledPhysicsP95Ms":1.68,"expired":0}}}};
+let active=0,selection=0,pic=0,site=0,kind="Fly";
+const player=$("filmPlayer");
+function num(v){return String(v).padStart(2,'0');}
+function stamp(t){return num(Math.floor(t/60))+":"+num(Math.floor(t%60));}
+function press(selector,element){for(const node of document.querySelectorAll(selector))node.setAttribute("aria-pressed",node===element);}
+function highlight(){
+ const buttons=$("chapters").querySelectorAll(".chapter");
+ let j=0;
+ const t=player.currentTime;
+ movies[active].chapters.forEach((a,i)=>{if(t+.01>=a[1])j=i;});
+ buttons.forEach((b,i)=>b.setAttribute("aria-current",i===j?"true":"false"));
+}
+function movie(i){
+ player.style.aspectRatio=[0,3,4].includes(i)?"43 / 20":"37 / 20";
+ const film=movies[i];if(i!==active){
+ player.pause();active=i;player.poster="Roblox/Review/"+film.poster;player.src="Roblox/Review/"+film.src;player.load();}
+ player.setAttribute("aria-label",film.name+" · Roblox Studio");
+ const holder=$("chapters");holder.replaceChildren();
+ const head=document.createElement('div');head.className="row";
+ head.innerHTML='<small>Chapters</small><a class="small" href="Roblox/Review/'+film.src+'">Open MP4 ↗</a>';holder.append(head);
+ for(const [name,t] of film.chapters){
+   const b=document.createElement("button");
+   b.className="chapter";b.innerHTML="<time>"+stamp(t)+"</time><span>"+name+"</span>";
+   b.onclick=()=>{player.currentTime=t;player.play().catch(()=>{});highlight();};holder.append(b);
+ }
+ highlight();
+}
+for(const node of document.querySelectorAll("[data-film]"))node.onclick=()=>{press("[data-film]",node);movie(Number(node.dataset.film));};
+player.addEventListener('timeupdate',highlight);
+movie(0);
+$("edcopy").onclick=async()=>{
+ let value=decodeURIComponent(new URL($("file").href).pathname);
+ if(/^\/[A-Za-z]:\//.test(value))value=value.slice(1).replaceAll('/','\\');
+ try{await navigator.clipboard.writeText(value);$("edcopy").textContent="Path copied";setTimeout(()=>$("edcopy").textContent="Copy file path",2000);}
+ catch{let p=$("path");p.value=value;p.style.display="block";p.focus();p.select();}};
+const traces={"Full":{"Booster ground":{"Live":[[33.14,41.35],[32.19,34.43],[30.7,32.62],[30.67,32.74],[31.29,33.28],[30.79,32.83],[31.05,32.6],[30.75,33.41],[30.95,32.79],[30.96,33.75],[31.07,33.03],[30.98,34.99],[30.89,33.54],[30.8,33.16],[31.21,33.45],[30.75,32.87],[31.54,34.26],[31.09,33.43],[31.16,33.73],[31.01,33.74],[31.11,33.49],[31.17,35.31],[30.98,33.24],[30.86,33.24],[30.6,32.95],[31.19,32.6],[30.77,33.35],[30.68,32.44],[30.91,32.36],[30.74,32.55],[31.01,32.22],[30.29,31.8],[30.34,32.66],[30.1,32.0],[30.6,31.77],[30.74,32.43],[30.61,31.84],[30.59,31.64],[30.14,31.53],[29.95,31.75],[30.35,31.67],[30.29,30.95],[30.1,30.47],[30.2,31.1],[30.06,30.68],[30.1,30.92],[30.39,31.05],[29.89,30.56],[30.0,30.7]],"Authored":[[31.71,40.9],[31.81,32.84],[31.84,32.25],[32.01,32.75],[31.8,32.62],[32.12,33.45],[31.99,32.93],[31.8,32.45],[32.03,32.89],[32.1,32.52],[32.1,32.47],[32.13,32.76],[32.31,33.22],[32.0,32.46],[32.13,32.73],[32.01,32.52],[32.1,32.84],[32.01,32.6],[32.0,33.25],[31.8,32.68],[32.23,33.63],[31.66,36.99],[31.8,32.85],[31.67,32.14],[31.73,32.39],[31.68,32.3],[31.95,32.83],[31.58,31.89],[31.59,32.06],[31.7,32.32],[31.46,33.15],[31.5,32.35],[31.19,32.08],[31.2,31.64],[30.95,31.46],[31.21,31.99],[30.98,31.35],[31.02,31.45],[30.87,31.39],[30.8,31.07],[30.77,31.28],[31.14,31.58],[30.89,31.41],[30.8,31.54],[30.68,31.78],[30.68,31.31],[30.84,31.34],[30.88,31.29],[30.9,31.47]]},"Ship ground":{"Live":[[34.24,51.42],[31.62,33.8],[30.47,32.4],[30.54,32.5],[30.31,32.66],[30.38,32.21],[30.34,32.76],[30.1,32.12],[30.27,32.34],[30.19,32.69],[30.05,33.0],[30.46,32.97],[30.07,32.24],[29.49,32.13],[29.62,31.99],[29.61,31.9],[30.0,32.18],[29.53,31.54],[29.39,31.62],[29.54,31.32],[29.35,31.68],[29.73,31.77],[29.46,31.64],[29.68,31.26],[30.18,32.7],[29.6,31.13],[29.91,31.31],[29.51,32.09],[29.34,30.51],[29.17,30.91],[29.31,30.54],[29.14,30.35],[29.32,30.55],[29.15,30.47],[29.21,30.41],[28.97,30.4],[28.95,30.08],[28.95,30.01],[28.93,29.94],[28.84,30.16],[28.86,29.69],[28.86,30.43],[28.82,29.8],[28.8,29.77],[28.81,29.77],[28.91,29.79],[28.64,29.68],[28.7,29.54],[28.77,29.75]],"Authored":[[31.94,48.88],[31.72,33.39],[31.42,32.12],[31.55,32.05],[31.51,32.23],[31.42,32.14],[31.33,32.0],[31.66,33.18],[31.43,32.28],[31.35,32.24],[31.81,32.68],[31.38,32.36],[31.54,32.97],[30.64,31.16],[30.67,31.09],[30.51,31.12],[30.36,30.63],[30.38,31.17],[30.35,30.93],[30.31,31.59],[30.45,31.04],[30.29,30.74],[30.3,30.53],[30.58,31.47],[30.89,31.57],[30.74,32.49],[30.34,31.12],[30.11,30.52],[30.23,30.84],[29.97,30.41],[29.93,30.19],[29.99,30.74],[29.71,31.09],[29.82,30.61],[29.66,29.84],[29.59,29.96],[29.73,30.59],[29.59,29.98],[29.55,30.45],[29.39,30.22],[29.37,30.42],[29.34,30.12],[29.38,29.9],[29.4,29.99],[29.21,30.04],[29.12,29.55],[29.07,29.41],[29.27,29.83],[29.11,29.41]]},"Ship into tower":{"Live":[[36.85,57.39],[33.16,35.71],[33.01,35.95],[32.8,35.59],[33.03,35.9],[33.2,37.05],[33.23,36.66],[33.35,37.26],[33.5,37.02],[32.77,36.88],[33.08,37.11],[32.5,36.57],[32.11,35.79],[32.14,35.75],[32.34,36.14],[32.41,36.44],[31.81,36.19],[31.4,35.53],[31.77,35.76],[32.09,36.15],[32.38,37.63],[31.63,36.84],[32.23,38.68],[32.31,36.67],[32.25,36.67],[32.8,38.68],[32.19,37.28],[31.61,35.99],[31.57,36.36],[31.54,35.92],[31.45,35.84],[31.46,36.14],[31.35,36.77],[31.09,35.67],[30.8,35.01],[30.94,35.44],[30.95,35.01],[30.92,34.6],[30.58,35.09],[30.61,33.53],[30.77,33.99],[30.74,33.94],[30.66,33.74],[30.52,33.72],[30.88,32.53],[30.57,33.39],[30.42,33.31],[30.36,32.73],[30.23,32.5]],"Authored":[[33.68,55.06],[33.39,33.78],[33.19,33.92],[33.38,34.71],[33.77,34.54],[34.38,35.91],[34.71,36.54],[34.6,35.7],[34.61,36.53],[35.1,37.24],[34.45,36.25],[34.31,35.77],[34.95,36.79],[34.69,35.94],[34.69,36.07],[34.95,35.86],[34.38,36.75],[34.33,35.83],[34.97,36.13],[33.76,47.73],[34.02,49.91],[33.8,45.83],[33.67,45.17],[34.33,36.3],[34.07,34.92],[33.17,35.62],[33.27,37.91],[33.09,37.14],[33.02,35.13],[32.83,35.42],[32.48,34.68],[31.92,35.72],[32.78,34.15],[32.48,35.35],[31.99,33.28],[31.95,33.49],[31.55,32.69],[31.2,33.99],[31.22,31.54],[31.12,32.45],[30.91,31.8],[31.12,32.1],[31.77,32.7],[31.02,32.14],[31.2,32.68],[30.98,32.04],[30.95,31.63],[30.72,31.9],[30.84,31.29]]},"Booster into tower":{"Live":[[34.73,48.13],[32.97,35.43],[32.62,34.93],[33.8,35.87],[33.9,36.81],[33.0,36.51],[32.87,35.84],[33.07,38.21],[32.75,38.8],[32.42,35.54],[32.48,36.34],[32.03,36.24],[32.16,35.87],[32.64,35.96],[32.3,35.7],[32.6,36.52],[32.36,37.18],[32.16,36.05],[32.77,36.18],[32.64,37.44],[32.41,36.77],[32.53,36.87],[32.95,36.91],[32.55,37.02],[33.47,36.9],[33.17,37.86],[32.72,37.91],[32.59,36.5],[32.64,36.78],[32.27,36.81],[32.47,36.36],[32.11,36.75],[31.84,36.12],[32.19,36.59],[32.0,36.29],[31.97,35.73],[31.77,36.43],[31.82,35.87],[31.62,35.33],[31.58,35.08],[32.05,34.4],[31.12,33.8],[31.19,33.39],[31.15,33.14],[31.27,32.75],[31.34,32.92],[30.93,32.81],[31.05,34.95],[30.15,32.35]],"Authored":[[32.88,48.33],[33.52,34.23],[33.58,34.62],[33.73,35.15],[33.73,34.06],[34.06,34.73],[34.36,35.79],[34.66,38.59],[34.7,35.12],[34.66,35.2],[34.52,35.07],[35.06,35.31],[34.81,36.1],[34.83,35.93],[34.58,34.95],[34.81,36.39],[34.93,35.32],[34.94,36.02],[35.0,36.57],[34.42,35.36],[34.61,35.38],[34.69,35.09],[34.37,35.77],[34.65,35.47],[34.46,35.46],[34.16,34.82],[34.02,34.82],[33.58,34.1],[33.24,34.05],[33.36,34.24],[33.28,33.7],[32.91,33.76],[32.86,34.21],[32.75,33.54],[32.61,33.84],[32.54,33.56],[32.47,33.75],[32.22,32.81],[32.2,33.07],[31.95,32.31],[32.01,32.54],[32.09,33.45],[31.93,32.35],[31.81,33.56],[31.56,32.63],[31.57,33.26],[31.25,32.55],[31.02,36.14],[30.68,31.23]]}},"Portable":{"Booster ground":{"Live":[[37.48,54.19],[33.95,37.59],[34.36,36.75],[32.94,38.09],[33.63,37.53],[33.62,36.39],[33.7,36.8],[32.93,35.35],[33.89,37.45],[33.12,36.71],[33.82,36.83],[33.25,36.68],[32.73,36.76],[33.11,35.84],[33.46,36.32],[33.47,37.25],[33.22,37.42],[32.89,36.46],[34.16,36.89],[34.04,38.66],[34.03,37.09],[34.4,41.52],[33.05,35.36],[32.55,36.58],[32.44,36.13],[32.55,35.99],[33.17,34.89],[32.87,35.5],[32.3,34.26],[32.17,34.81],[32.6,36.69],[32.77,34.0],[32.23,35.2],[32.29,35.13],[31.57,34.39],[31.82,33.59],[31.2,32.88],[31.49,32.88],[31.44,32.7],[31.04,34.35],[31.11,32.69],[31.08,32.94],[31.25,32.54],[31.27,32.43],[31.52,32.34],[31.33,32.51],[30.95,33.03],[31.43,33.43],[30.93,31.69]],"Authored":[[33.24,46.34],[33.66,35.96],[33.69,36.74],[33.66,34.5],[34.36,35.36],[33.92,35.66],[33.47,35.12],[33.36,35.71],[33.35,35.39],[33.97,36.78],[34.34,35.42],[34.19,35.94],[34.04,37.92],[33.27,34.53],[33.49,34.99],[33.66,35.53],[33.9,36.79],[34.25,36.41],[33.25,35.9],[33.87,36.25],[32.95,34.07],[33.42,36.34],[33.34,35.91],[34.03,34.44],[32.7,34.02],[32.81,34.04],[33.24,34.48],[33.24,35.64],[33.05,36.07],[33.03,33.56],[32.82,38.78],[32.58,35.68],[32.8,33.8],[32.61,33.45],[32.53,34.57],[32.94,35.01],[32.06,33.49],[32.42,35.24],[32.23,34.55],[31.87,32.26],[32.15,33.02],[32.31,33.91],[32.03,32.89],[31.75,33.72],[32.09,33.16],[31.75,33.29],[31.84,33.74],[31.98,34.13],[31.46,33.93]]},"Ship ground":{"Live":[[32.66,45.25],[28.98,37.22],[29.07,33.87],[28.89,35.36],[28.12,34.88],[28.38,35.42],[28.7,35.5],[30.75,35.29],[28.95,37.86],[28.18,35.1],[29.2,37.86],[29.05,36.4],[28.77,36.16],[28.79,34.68],[28.41,35.18],[29.95,34.5],[27.18,35.82],[28.39,34.03],[27.0,34.12],[28.13,33.9],[26.84,35.15],[27.71,33.11],[28.48,37.13],[29.1,36.0],[27.64,33.9],[26.9,33.34],[27.18,33.41],[27.3,33.72],[27.48,34.24],[28.04,33.17],[28.82,32.83],[27.52,33.78],[29.55,34.3],[27.48,33.18],[26.77,32.43],[27.19,32.28],[27.24,33.73],[28.58,32.45],[27.21,31.58],[27.51,32.98],[26.12,33.37],[25.6,32.29],[28.31,33.5],[25.32,32.54],[25.41,32.4],[25.62,31.97],[26.1,31.13],[25.92,31.88],[26.06,32.99]],"Authored":[[33.24,49.69],[33.66,35.7],[33.72,36.05],[33.59,36.3],[33.84,34.82],[33.83,34.54],[33.35,34.51],[33.97,35.91],[34.87,36.91],[34.1,36.14],[33.72,35.37],[34.02,35.07],[33.49,35.83],[32.22,35.77],[32.22,33.24],[32.28,34.45],[31.81,33.01],[31.82,32.85],[31.87,32.67],[31.64,33.08],[32.52,33.77],[32.5,35.07],[32.75,34.32],[32.14,32.67],[31.97,34.08],[32.55,33.56],[32.84,37.45],[32.28,36.41],[32.5,33.51],[32.36,33.45],[32.97,34.91],[32.15,33.91],[31.84,34.72],[31.39,32.86],[31.28,32.79],[31.71,32.4],[32.2,33.91],[31.73,33.5],[31.45,32.68],[31.86,32.51],[31.53,31.92],[31.46,32.66],[31.16,32.57],[30.67,32.35],[31.42,32.92],[31.74,33.38],[31.05,32.38],[30.76,32.09],[30.59,31.81]]},"Ship into tower":{"Live":[[40.48,56.51],[35.95,39.01],[34.69,38.21],[34.69,41.77],[36.35,40.46],[35.44,42.08],[36.13,41.23],[36.02,42.93],[34.43,39.17],[34.17,40.0],[34.95,39.94],[35.17,39.6],[34.3,38.94],[34.08,39.45],[34.31,55.11],[35.42,46.99],[33.58,41.44],[33.47,38.4],[34.08,39.08],[34.21,39.89],[33.55,38.72],[33.69,41.14],[34.1,40.69],[33.82,41.8],[33.84,39.81],[34.82,44.87],[34.54,39.84],[34.57,41.32],[34.28,42.3],[33.9,39.41],[33.31,39.24],[33.61,38.67],[33.3,41.07],[33.03,39.8],[33.47,38.82],[34.11,42.53],[32.99,38.87],[33.01,38.27],[33.22,38.73],[35.04,41.02],[33.98,36.83],[32.43,38.46],[32.32,37.98],[33.2,35.55],[32.5,35.03],[32.28,36.85],[32.45,34.58],[32.95,44.83],[33.09,35.43]],"Authored":[[34.54,54.95],[36.33,38.8],[36.12,40.69],[35.38,36.86],[36.35,38.17],[37.29,38.23],[36.94,38.91],[37.51,38.49],[37.84,38.99],[36.8,38.54],[37.23,39.49],[36.92,38.58],[36.31,43.1],[37.06,38.6],[36.87,39.17],[36.59,37.27],[36.74,38.97],[36.53,37.63],[36.67,38.66],[36.68,38.02],[35.63,38.41],[35.83,36.84],[36.62,37.74],[36.64,39.37],[35.97,40.46],[35.59,36.92],[36.01,37.52],[34.75,40.16],[35.44,37.0],[34.12,36.35],[33.84,35.94],[33.9,35.12],[34.8,37.0],[32.77,37.18],[33.36,36.78],[32.88,34.86],[32.87,36.14],[32.78,34.98],[32.72,34.12],[32.19,33.8],[32.57,34.62],[32.52,34.1],[31.87,32.76],[32.34,39.91],[31.88,42.06],[31.98,34.49],[32.17,42.05],[31.96,33.58],[31.65,33.63]]},"Booster into tower":{"Live":[[38.17,111.23],[36.15,100.99],[33.65,66.18],[35.23,47.02],[34.71,65.67],[32.96,37.77],[34.2,40.82],[32.1,40.91],[35.49,40.15],[36.94,57.65],[34.65,39.75],[33.47,39.19],[32.99,38.79],[33.58,43.19],[40.67,47.11],[34.66,83.43],[38.19,82.25],[36.86,116.41],[36.87,94.34],[37.03,66.31],[37.96,73.51],[37.27,78.26],[39.69,78.97],[49.56,60.33],[35.83,46.41],[33.97,41.69],[32.73,40.77],[33.28,44.03],[33.88,40.52],[32.98,43.91],[33.56,40.4],[33.53,42.67],[31.9,40.08],[33.0,40.79],[33.45,41.78],[33.55,40.88],[32.17,39.61],[32.87,39.07],[32.64,39.28],[33.17,37.61],[31.43,37.82],[32.26,35.61],[30.97,43.49],[31.14,40.47],[32.66,35.55],[30.48,38.68],[30.38,36.8],[30.4,32.89],[29.38,32.78]],"Authored":[[35.47,50.2],[35.16,39.75],[35.28,36.78],[35.99,38.89],[35.98,36.66],[37.62,38.5],[38.47,40.49],[37.73,39.15],[37.33,38.6],[38.2,40.15],[37.68,39.48],[38.53,39.93],[37.89,39.52],[38.5,40.64],[37.85,38.27],[39.19,39.95],[39.17,40.64],[39.73,42.04],[40.01,43.21],[42.72,44.24],[40.05,43.0],[40.92,42.73],[43.13,48.72],[37.35,41.64],[37.6,42.45],[36.75,37.83],[35.53,37.94],[36.19,40.13],[35.28,36.95],[35.17,37.06],[34.61,35.89],[35.39,36.43],[35.01,37.91],[34.49,35.93],[34.9,38.24],[35.11,36.87],[34.65,37.63],[35.57,40.75],[34.41,51.35],[34.48,40.8],[34.34,35.95],[34.2,35.7],[33.98,35.33],[33.61,34.86],[33.95,40.99],[33.35,51.72],[33.49,38.3],[32.93,41.28],[32.4,58.39]]}}};
+let edition="Full";
+function drawGraph(){
+ if(!$('chart').open)return;
+ const c=$('frameGraph'),g=c.getContext("2d"),w=c.clientWidth,h=c.clientHeight;
+ if(w<110||h<80)return;
+ const dpi=Math.min(2,window.devicePixelRatio||1);
+ c.width=Math.round(w*dpi);c.height=Math.round(h*dpi);g.scale(dpi,dpi);
+ const choice=$("sceneChoice").value,lines=traces[edition][choice];
+ const hi=Math.max(50,Math.ceil(Math.max(...Object.values(lines).flat().map(v=>v[1]))/10)*10);
+ const x=t=>48+(w-70)*t/9.8,y=v=>h-29-(h-55)*v/hi;
+ g.font="12px Consolas,monospace";g.fillStyle="#acbec3";g.textAlign="left";g.fillText("ms",15,13);
+ g.fillText(edition+" place",48,13);
+ g.textAlign="right";
+ for(let i=0;i<=hi;i+=(hi>90?20:10)){
+  g.strokeStyle="#2c4149";g.beginPath();g.moveTo(48,y(i));g.lineTo(w-22,y(i));g.stroke();g.fillText(i,37,y(i)+4);
+ }
+ g.setLineDash([3,6]);g.strokeStyle="#71868d";g.beginPath();g.moveTo(48,y(1000/30));g.lineTo(w-22,y(1000/30));g.stroke();g.setLineDash([]);
+ g.textAlign="center";
+ for(const t of (w<530?[0,3,6,9.8]:[0,1,2,3,4,5,6,7,8,9.8]))g.fillText(t+" s",x(t),h-7);
+ for(const [key,color] of [["Authored","#ffc380"],["Live","#72edcc"]]){
+  const r=lines[key];g.strokeStyle=g.fillStyle=color;g.lineWidth=2.1;g.lineJoin="round";g.beginPath();
+  r.forEach((v,i)=>{let a=x((i+.5)*.2);if(i)g.lineTo(a,y(v[0]));else g.moveTo(a,y(v[0]))});g.stroke();g.globalAlpha=.85;
+  r.forEach((v,i)=>{g.beginPath();g.arc(x((i+.5)*.2),y(v[1]),w<530?1.7:2.6,0,Math.PI*2);g.fill()});g.globalAlpha=1;
+ }
+ c.setAttribute("aria-label",edition+" "+choice+". The slowest live frame took "+scores[edition][choice].Live.maxMs+" milliseconds. The slowest scripted frame took "+scores[edition][choice].Authored.maxMs+" milliseconds.");
+}
+$("chart").ontoggle=drawGraph;$("sceneChoice").onchange=drawGraph;
+new ResizeObserver(drawGraph).observe($('frameGraph'));
+function table(k){
+ edition=k;drawGraph();
+ const e=scores[k],h=$('stats');h.replaceChildren();let peak=0;
+ for(const [name,data] of Object.entries(e)){
+   if(!data.Authored)continue;
+   const tr=document.createElement("tr");
+   for(const val of [name,data.Live.peakActive,data.Live.fps.toFixed(2),data.Authored.fps.toFixed(2),data.Live.p95Ms.toFixed(1)+" ms"]){
+     const td=document.createElement("td");td.textContent=val;tr.append(td);}
+   h.append(tr);peak=Math.max(peak,data.Live.maxMs);
+ }
+ $("caption").textContent="Two runs per mode on one PC, sampled for 9.8 seconds after contact. In live mode, 95% of frames took at most the p95 time shown. The slowest frame took "+peak.toFixed(1)+" ms.";
+}
+for(const node of document.querySelectorAll("[data-edition]"))node.onclick=()=>{press("[data-edition]",node);table(node.dataset.edition);};
+table("Full");
+function renderArt(){
+ const [label,blend,guide,line,media]=art[selection];const [img,title]=media[pic];
+ $("name").textContent=label;$("desc").textContent=line;
+ $("blendLink").href=blend;$("guideLink").href=guide;
+ $("large").href=$("art").src=img;$("art").alt=label+" · "+title;
+ $("count").textContent=num(pic+1)+" / "+num(media.length);$("alt").textContent=title;
+}
+art.forEach(([name],i)=>{let b=document.createElement('button');b.textContent=name;b.setAttribute("aria-pressed",i===0);
+ b.onclick=()=>{press("#arts button",b);selection=i;pic=0;renderArt();};$("arts").append(b);});
+function move(d){let n=art[selection][4].length;pic=(pic+d+n)%n;renderArt();}
+$("prev").onclick=()=>move(-1);$("next").onclick=()=>move(1);renderArt();
+function renderPlace(){$("spotLink").href=$("spot").src="Roblox/Review/Starbase/Stop_"+num(site+1)+"_"+kind+".jpg";$("spot").alt=sites[site]+(kind==="Fly"?" from the air":" on foot");}
+sites.forEach((name,i)=>{let b=document.createElement('button');b.innerHTML='<span class="num">'+num(i+1)+'</span>'+name;b.setAttribute("aria-pressed",i===0);b.onclick=()=>{press("#places button",b);site=i;renderPlace();};$("places").append(b);});
+for(const n of document.querySelectorAll("[data-view]"))n.onclick=()=>{press("[data-view]",n);kind=n.dataset.view;renderPlace();};
+renderPlace();
+</script></body></html>

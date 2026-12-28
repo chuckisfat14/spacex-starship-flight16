@@ -54,6 +54,23 @@ def build_edition(n,runs,walk):
                 walk={k:paths(n,k) for k in walk},exits=exits(n),contact=contact(n),
                 impactRegression=impacts(n),telemetry=instrumentation(n),**inputs(n),**mechanics(n))
 
+def city_capture(n):
+    visits=rows(f'flight{n}/Citycity')['views']
+    summary={}
+    for i in range(1,10):
+        walk,fly=(visits[a+str(i)] for a in ('G','A'))
+        assert walk['place']==fly['place'] and walk['support']!='Air'
+        assert walk['state']=='Walk' and fly['state']=='Fly'
+        item=summary[walk['place']]={}
+        for camera,row in [('Walk',walk),('Fly',fly)]:
+            assert row['Status']=='Ready' and row['mcount']>0
+            assert sum(row['LOD'+str(k)] for k in range(3))>0
+            file=f'Review/Starbase/Stop_{i:02d}_{camera}.jpg'
+            assert (rb/file).read_bytes()==(p/f"flight{n}/City{'G' if camera=='Walk' else 'A'}{i}.png").read_bytes()
+            item[camera]=dict(file=file,streamedMeshCount=row['mcount'],lodCounts=[row['LOD'+str(k)] for k in range(3)])
+    assert len(summary)==9
+    return summary
+
 def proof(data):
     editions=data['editions']
     rel=data['release']
@@ -98,6 +115,9 @@ def proof(data):
     md.extend(['',
         'Each run went from T−10 to +252 s without seeking, including the booster catch, loading, road transport, opposite approach and Ship catch. Full continuous runs preceded the last change to the independent city flight controls. A source comparison found only that module changed. Both final editions were then tested with those controls. Results are observations on one PC.','',
         'Six additional impact cases per edition covered both scrapes, two major strikes and two ground impacts. The live debris checks saw motion in all eight horizontal directions on the major strikes. No tested body was lost and reset cleared every free body. [Paired performance tests](Performance.md) and [recorded paths](Paths.html) are retained from the earlier debris build.','',
+        '## Tower, transport and Starbase','',
+        'In each edition the contact checks sampled the booster 243 times from +64 to +122 s, including the lift and transfer. The Ship checks used 90 samples from +232 to +252 s. The measured gaps describe alignment of the simulated anchors with the rails. They do not measure the real tower.','',
+        'The [transporter](../../Transport/Guide.md) retained all 24 wheel banks and 96 tires after Blender and FBX reimport. All nine Starbase destinations loaded in both walking and flying views in Full. The avatar had ground support at every walking stop. The [field guide](OnBoard.html) includes the controls, lighting and night views.','',
         '## Local release and media','',
         f"Both editions share {len(rel['source'])} compiled scripts. Comparing each test file to its release accounted for the mute flag and renumbered instance references. The full Edit scene contains {data['editMode']['meshParts']:,} local mesh parts. The content archive contains {rel['content']['count']:,} checked files. Studio remains unpublished.",'',
         '| Studio recording | Seconds | Frames | Dimensions | Peak amplitude |','| --- | ---: | ---: | ---: | ---: |'])
@@ -117,8 +137,16 @@ def main():
         background='Original impact tests, transport, orbital geometry and magnetic model checks are retained as earlier subsystem tests.')
     d['editions']={'Full':build_edition(69,dict(auto=67,S=67,B=67),['B','lift','stairs']),
                    'Portable':build_edition(70,dict(auto=70),['B','lift'])}
+    d['editions']['Full']['cityVisits']=city_capture(69)
+    for ed in d['editions'].values():
+        for k,count,span in [('B',243,[64,122]),('S',90,[232,252])]:
+            assert ed['contact'][k]['samples']==count and ed['contact'][k]['timeRange']==span
+    for fmt in ('blend','fbx'):
+        pack=d['transportRoundTrip'][fmt]
+        assert pack['wheelBanks']==24 and pack['vehicleTyres']==96
     d['video']={t:rows(t+'_meta') for t in ['Recovery','Deployment','Ride']}
     for name,val in d['video'].items():
+        assert not val['blankViewportSeconds'] and not val['nearBlackSeconds'] and val['peak']<1
         assert val['sha256']==hashlib.sha256((rb/'Review'/(name+'.mp4')).read_bytes()).hexdigest()
     for ed in d['editions'].values():
         for name in ('4S.5','5B'):assert ed['impactRegression'][name]['nonemptyBins']==8

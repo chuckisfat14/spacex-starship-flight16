@@ -2,7 +2,7 @@
 
 Open [Flight16.rbxlx](Flight16.rbxlx) and press **F5**. A ten-second countdown starts the launch. The default 4 minute 22 second sequence follows Booster 23 to the tower, its road convoy and Ship 43’s return. Both Studio files are local and unpublished.
 
-[Watch the recovery](Review/Recovery.mp4) · [Watch the rider demo](Review/Ride.mp4) · [Riding and camera guide](Review/OnBoard.html) · [Compare orbital views](Review/OrbitCompare.html) · [Return to the project viewer](../Start.html)
+[Watch the recovery](Review/Recovery.mp4) · [Watch the 24 satellite releases](Review/Deployment.mp4) · [Watch the rider demo](Review/Ride.mp4) · [Riding and camera guide](Review/OnBoard.html) · [Compare orbital views](Review/OrbitCompare.html) · [Return to the project viewer](../Start.html)
 
 ## Ride the rocket
 
@@ -23,7 +23,7 @@ Select **Scenes** and choose a chapter. Times below use the game's launch clock.
 | Booster catch | +45 s | Super Heavy relights, straightens up and settles onto the arms at +64 s. The carriage lowers it to the mount. |
 | Unload and transfer | +81 s | The booster connections mate for offload, retract and clear the lift. The arms swing the booster onto the stand at +122 s. |
 | Convoy to Mega Bay 1 | +123 s | The arms clear the load and two modular trucks carry the booster to the production site. |
-| Ship in orbit | +68 s | The external camera follows the curved horizon. Press **O** for the onboard angle. |
+| Ship in orbit | +68 s | The external camera follows the curved horizon. Select **Onboard** for the nose camera. |
 | [Starlink deploy](../StarlinkV3/Guide.md) | +80 s | Follow 24 payloads from the rack through the open slot, then watch the solar blankets extend. |
 | Reentry | +159 s | A single engine lights for deorbit. Plasma gathers around the windward side. |
 | Ship catch | +207 s | Ship banks, flips, throttles down and reaches the arms at +232 s. The carriage lowers it to the service connection. |
