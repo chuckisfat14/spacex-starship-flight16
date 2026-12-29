@@ -1,0 +1,166 @@
+{
+  "anchorError": 0,
+  "pausedError": 0,
+  "samples": {
+    "9": {
+      "rise": 1.7796456813812256,
+      "camera": 2,
+      "enabled": 2,
+      "onboard": true,
+      "t": 221.82,
+      "peakAlpha": 0.43233317136764526,
+      "clouds": 26
+    },
+    "1": {
+      "rise": 0,
+      "camera": 0,
+      "enabled": 0,
+      "onboard": true,
+      "t": 0,
+      "peakAlpha": 0,
+      "clouds": 0
+    },
+    "15": {
+      "rise": 0,
+      "camera": 2,
+      "enabled": 0,
+      "onboard": true,
+      "t": 232.4,
+      "peakAlpha": 0,
+      "clouds": 0
+    },
+    "3": {
+      "rise": 0,
+      "camera": 4,
+      "enabled": 0,
+      "onboard": false,
+      "t": 79,
+      "peakAlpha": 0,
+      "clouds": 0
+    },
+    "2": {
+      "rise": 0,
+      "camera": 4,
+      "enabled": 0,
+      "onboard": true,
+      "t": 28,
+      "peakAlpha": 0,
+      "clouds": 0
+    },
+    "5": {
+      "rise": 0,
+      "camera": 2,
+      "enabled": 0,
+      "onboard": true,
+      "t": 214.05,
+      "peakAlpha": 0,
+      "clouds": 0
+    },
+    "4": {
+      "rise": 0,
+      "camera": 2,
+      "enabled": 0,
+      "onboard": true,
+      "t": 212.8,
+      "peakAlpha": 0,
+      "clouds": 0
+    },
+    "7": {
+      "rise": 7.660923480987549,
+      "camera": 2,
+      "enabled": 2,
+      "onboard": true,
+      "t": 216.8,
+      "peakAlpha": 0.8728154748678207,
+      "clouds": 24
+    },
+    "6": {
+      "rise": 10.158342361450195,
+      "camera": 2,
+      "enabled": 2,
+      "onboard": true,
+      "t": 214.78,
+      "peakAlpha": 0.8605832010507584,
+      "clouds": 25
+    },
+    "14": {
+      "rise": 0,
+      "camera": 2,
+      "enabled": 0,
+      "onboard": true,
+      "t": 231.7,
+      "peakAlpha": 0,
+      "clouds": 0
+    },
+    "8": {
+      "rise": 4.691162109375,
+      "camera": 0,
+      "enabled": 2,
+      "onboard": true,
+      "t": 218.6,
+      "peakAlpha": 0.5178886353969574,
+      "clouds": 26
+    },
+    "16": {
+      "rise": 0,
+      "camera": 2,
+      "enabled": 0,
+      "onboard": true,
+      "t": 249.93,
+      "peakAlpha": 0,
+      "clouds": 0
+    },
+    "17": {
+      "rise": 7.660923480987549,
+      "camera": 2,
+      "enabled": 2,
+      "onboard": true,
+      "t": 216.8,
+      "peakAlpha": 0.8728154748678207,
+      "clouds": 24
+    },
+    "13": {
+      "rise": 0.0348946712911129,
+      "camera": 2,
+      "enabled": 2,
+      "onboard": true,
+      "t": 229.01,
+      "peakAlpha": 0.21718144416809082,
+      "clouds": 26
+    },
+    "12": {
+      "rise": 0.0350690558552742,
+      "camera": 2,
+      "enabled": 2,
+      "onboard": true,
+      "t": 228.99,
+      "peakAlpha": 0.2152065634727478,
+      "clouds": 26
+    },
+    "11": {
+      "rise": 0.0836530402302742,
+      "camera": 3,
+      "enabled": 2,
+      "onboard": true,
+      "t": 228.33,
+      "peakAlpha": 0.3110899329185486,
+      "clouds": 24
+    },
+    "10": {
+      "rise": 0.6731131672859192,
+      "camera": 4,
+      "enabled": 2,
+      "onboard": true,
+      "t": 225.14,
+      "peakAlpha": 0.48737668991088867,
+      "clouds": 24
+    }
+  },
+  "peak": 11.9556884765625,
+  "cleared": true,
+  "repeatError": 0,
+  "blocked": 0,
+  "closest": 1000000,
+  "problems": 0,
+  "frames": 29
+}

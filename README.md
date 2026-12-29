@@ -2,7 +2,9 @@
 
 A Roblox recreation of Ship 43, Booster 23 and the second launch tower at Starbase. The default 4 minute 22 second simulation follows liftoff, separation, the booster catch and convoy, a compressed lap with 24 Starlink V3 deployments, then Ship’s return and catch. Separate scenarios cover engine-out crashes, local tower damage and full collapse.
 
-**Current Roblox release** · [Flight16_Publish_v4.rbxlx](Build/Flight16_Publish_v4.rbxlx) · [Controls and previews](Build/PlayerUpdate4/README.md) · [v4 source](Build/PlayerUpdate4/Source/) · [Earlier builds](Build/Publish.md)
+**Current Roblox release · HD v6** · [Flight16_Publish_v6.rbxlx](Build/Flight16_Publish_v6.rbxlx) · [Stage audio and re-entry checks](Build/PlayerUpdate6/README.md) · [v6 source](Build/PlayerUpdate6/Source/) · [Earlier builds](Build/Publish.md)
+
+**Studio build v5** · [Flight16_Publish_v5.rbxlx](Build/Flight16_Publish_v5.rbxlx) · [Controls and previews](Build/PlayerUpdate5/README.md) · [v5 source](Build/PlayerUpdate5/Source/) · [Engine audio](Build/PlayerUpdate5/Previews/Flight16_Engines_v5.wav)
 
 [Studio guide](outputs/Roblox/Guide.md) · [Asset catalogue](outputs/README.md) · [Flight references](outputs/Roblox/References.md) · [Validation](outputs/Roblox/Review/Checks.md)
 
@@ -19,11 +21,11 @@ cd spacex-starship-flight16
 git lfs pull
 ```
 
-To get just the current HD place and the regular Git files, clone with `GIT_LFS_SKIP_SMUDGE=1` set in your shell and run `git lfs pull --include="Build/Flight16_Publish_v4.rbxlx"`. Full package verification requires all LFS files.
+To get just the current HD place and the regular Git files, clone with `GIT_LFS_SKIP_SMUDGE=1` set in your shell and run `git lfs pull --include="Build/Flight16_Publish_v6.rbxlx"`. Full package verification requires all LFS files.
 
 ## Play in Studio
 
-1. **HD v4** is the version published to Roblox. Open [Flight16_Publish_v4.rbxlx](Build/Flight16_Publish_v4.rbxlx), select **Play** and wait for `F16 READY PublishHD-4`. Models load during play. This build includes solid city traffic, the corrected convoy route, the boarding bridge fix, updated sound and the camera menu.
+1. **HD v6** is the version published to Roblox. Open [Flight16_Publish_v6.rbxlx](Build/Flight16_Publish_v6.rbxlx), select **Play** and wait for `F16 READY PublishHD-6`. Models load during play. Each stage has its own engine recordings, and Ship keeps the same hull and materials through re-entry. See the [audio permissions and playback notes](Build/PlayerUpdate6/README.md#engine-audio) if you use a different Roblox account.
 2. **Portable** uses lighter meshes and built-in sounds. Open [Flight16_Portable.rbxlx](outputs/Roblox/Flight16_Portable.rbxlx) in Roblox Studio and select **Play**.
 3. **Original editing edition** includes Edit-mode models and the original sound effects. Follow the [local content instructions](outputs/Roblox/Guide.md#if-a-studio-update-changes-the-content-directory) for [Flight16_Stack.zip](outputs/Roblox/Flight16_Stack.zip) before opening [Flight16.rbxlx](outputs/Roblox/Flight16.rbxlx). The content folder belongs beside Studio's installed assets and can need restoring after an update.
 
@@ -35,10 +37,18 @@ Open [Start.html](outputs/Start.html) locally after a full checkout for the five
 | Follow the payload | **Scenes → Starlink deploy** shows the retracting bay door, feed mechanism and unfolding arrays. |
 | Board the stack | **Scenes → Walk up and ride**. Hold **E** at the hull to attach or detach. Select **Launch**. The upper deck is accessible by stairs or lift. |
 | Read telemetry | **Sensors** and **Coordinates** start hidden. Select either to see stage motion relative to Tower 2. |
-| Explore in v4 | Double-tap **Space** to fly or land. Point the camera and use **WASD** to move. |
+| Fly around Starbase | In **Explore**, double-tap **Space** to fly or land. Point the camera and use **WASD** to move. |
 | Explore and damage the pad | **Explore → Places** opens the city. **Scenes** also contains the individual scrapes, strikes and ground impacts, plus speed and debris settings. |
 
 ## Make changes
+
+### Published HD v6
+
+The [41 v6 scripts](Build/PlayerUpdate6/Source/) and [four engine recordings](Build/PlayerUpdate6/Audio/) accompany the place. Keep the original v5 place available as the build input. From the repository root, run `python Build/PlayerUpdate6/build_update.py` to rebuild v6 and `python Build/PlayerUpdate6/verify_release.py` to check it against the sources and [recorded Studio tests](Build/PlayerUpdate6/README.md#verification).
+
+### Studio build v5
+
+Edit the [41 scripts for v5](Build/PlayerUpdate5/Source/). Run `python Build/PlayerUpdate5/build_update.py` to rebuild the local Studio file from the original HD place. [Verification and playback notes](Build/PlayerUpdate5/README.md) cover the muted test build, release comparison and recorded Studio checks.
 
 ### Published HD v4
 

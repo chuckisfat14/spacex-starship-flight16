@@ -1,6 +1,14 @@
 # Flight 16 in Roblox Player
 
-## Current HD update
+## Published HD v6
+
+Open [Flight16_Publish_v6.rbxlx](Flight16_Publish_v6.rbxlx) and press **Play**. Look for `F16 READY PublishHD-6` in the client console. The four approved engine sounds are already linked to the original Flight 16 experience. See [audio assignments, re-entry previews and tests](PlayerUpdate6/README.md).
+
+## HD v5 Studio build
+
+Open [Flight16_Publish_v5.rbxlx](Flight16_Publish_v5.rbxlx) and press **Play**. The client reports `F16 READY PublishHD-5`. This local build adds the two-stage engine mix, S43 landing vents and the revised viewer. See the [v5 controls, recordings and checks](PlayerUpdate5/README.md). To see the side discharge, select **Scenes → Ship catch**, then **Camera → Onboard**.
+
+## Published HD v4
 
 Open [Flight16_Publish_v4.rbxlx](Flight16_Publish_v4.rbxlx) and press **Play**. This version adds collisions with city traffic, keeps the boarding gantry in place while flying, corrects the convoy's elevation, reorganizes the camera controls and updates the engine and landing sounds. See [v4 controls, previews and test notes](PlayerUpdate4/README.md). The client reports `F16 READY PublishHD-4`.
 
