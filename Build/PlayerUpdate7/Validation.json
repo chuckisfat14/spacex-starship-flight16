@@ -1,0 +1,1407 @@
+{
+  "build": "PublishHD-7.1",
+  "environment": "Unpublished local Roblox Studio client. Audio measured upstream of test mute.",
+  "bytes": 102976564,
+  "sha256": "786a17da8c2743ac87edf6dcacfb73fbf74b12a7cc806f3e1e54cb1b222a64cd",
+  "qaSha256": "eb4cd9aa0f69f6fae54beb9987e55e8d3f27c7072f66d1079efd1d60e5b32f21",
+  "qaByteDifference": 172,
+  "materials": {
+    "ready": 837,
+    "total": 837
+  },
+  "versionComparison": {
+    "v6removals": {
+      "pad": 4,
+      "apron": 16
+    },
+    "v7removals": {
+      "pad": 0,
+      "apron": 0
+    },
+    "v6approach": [
+      {
+        "gameSeconds": 214.5,
+        "downwardMps": 98.12029,
+        "centroidHeightM": 653.7613
+      },
+      {
+        "gameSeconds": 215,
+        "downwardMps": 87.33444,
+        "centroidHeightM": 607.4941
+      },
+      {
+        "gameSeconds": 215.5,
+        "downwardMps": 78.8625,
+        "centroidHeightM": 566.0413
+      },
+      {
+        "gameSeconds": 216,
+        "downwardMps": 72.70444,
+        "centroidHeightM": 528.2459
+      },
+      {
+        "gameSeconds": 216.5,
+        "downwardMps": 68.86028,
+        "centroidHeightM": 492.9511
+      },
+      {
+        "gameSeconds": 217,
+        "downwardMps": 67.33,
+        "centroidHeightM": 459
+      },
+      {
+        "gameSeconds": 217.5,
+        "downwardMps": 66.54778,
+        "centroidHeightM": 425.4968
+      },
+      {
+        "gameSeconds": 218,
+        "downwardMps": 64.95444,
+        "centroidHeightM": 392.5874
+      },
+      {
+        "gameSeconds": 218.5,
+        "downwardMps": 62.55,
+        "centroidHeightM": 360.6775
+      },
+      {
+        "gameSeconds": 219,
+        "downwardMps": 59.33444,
+        "centroidHeightM": 330.1726
+      }
+    ],
+    "v7approach": [
+      {
+        "gameSeconds": 214.5,
+        "downwardMps": 99.96806,
+        "centroidHeightM": 881.2375
+      },
+      {
+        "gameSeconds": 215,
+        "downwardMps": 99.9,
+        "centroidHeightM": 831.269
+      },
+      {
+        "gameSeconds": 215.5,
+        "downwardMps": 99.77243,
+        "centroidHeightM": 781.349
+      },
+      {
+        "gameSeconds": 216,
+        "downwardMps": 99.6,
+        "centroidHeightM": 731.504
+      },
+      {
+        "gameSeconds": 216.5,
+        "downwardMps": 99.28401,
+        "centroidHeightM": 681.751
+      },
+      {
+        "gameSeconds": 217,
+        "downwardMps": 98.2,
+        "centroidHeightM": 632.348
+      },
+      {
+        "gameSeconds": 217.5,
+        "downwardMps": 95.66653,
+        "centroidHeightM": 583.805
+      },
+      {
+        "gameSeconds": 218,
+        "downwardMps": 91.3,
+        "centroidHeightM": 536.987
+      },
+      {
+        "gameSeconds": 218.5,
+        "downwardMps": 85.03302,
+        "centroidHeightM": 492.8635
+      },
+      {
+        "gameSeconds": 219,
+        "downwardMps": 77.8,
+        "centroidHeightM": 452.115
+      }
+    ],
+    "orbitalLighting": {
+      "baselineSha256": "18e50b1df40a09e8a9217516f1c4055e7745354839d298cebf0c96eea5464fb5",
+      "unchangedModule": "Orbit.luau",
+      "identicalSamples": 7,
+      "matchedValues": [
+        {
+          "cam": 4,
+          "t": 45,
+          "exposure": -0.11999999731779099,
+          "FOV": 39,
+          "sky": "0.384314, 0.45098, 0.560784",
+          "tint": "0.501327, 0.678783, 0.833309",
+          "space": true,
+          "clock": 8.734999656677246,
+          "start": 402.8663635253906,
+          "finish": 1571.0150146484375
+        },
+        {
+          "cam": 4,
+          "t": 67.6,
+          "exposure": -0.11999999731779099,
+          "FOV": 39,
+          "sky": "0.384314, 0.45098, 0.560784",
+          "tint": "0.0117647, 0.0196078, 0.0392157",
+          "space": true,
+          "clock": 7.767777919769287,
+          "start": 4900,
+          "finish": 6250
+        },
+        {
+          "cam": 4,
+          "t": 104,
+          "exposure": 0.25,
+          "FOV": 39,
+          "sky": "0.215686, 0.294118, 0.427451",
+          "tint": "0.0117647, 0.0196078, 0.0392157",
+          "space": true,
+          "clock": 7.574999809265137,
+          "start": 4900,
+          "finish": 6250
+        },
+        {
+          "cam": 5,
+          "t": 107,
+          "exposure": 0.25,
+          "FOV": 47,
+          "sky": "0.215686, 0.294118, 0.427451",
+          "tint": "0.0117647, 0.0196078, 0.0392157",
+          "space": true,
+          "clock": 7.574999809265137,
+          "start": 4900,
+          "finish": 6250
+        },
+        {
+          "cam": 2,
+          "t": 157,
+          "exposure": -0.11999999731779099,
+          "FOV": 67,
+          "sky": "0.384314, 0.45098, 0.560784",
+          "tint": "0.0117647, 0.0196078, 0.0392157",
+          "space": true,
+          "clock": 7.8458333015441895,
+          "start": 4900,
+          "finish": 6250
+        },
+        {
+          "cam": 4,
+          "t": 187,
+          "exposure": -0.11999999731779099,
+          "FOV": 46.01222610473633,
+          "sky": "0.384314, 0.45098, 0.560784",
+          "tint": "0.313386, 0.425727, 0.528459",
+          "space": true,
+          "clock": 8.743332862854004,
+          "start": 2129.3037109375,
+          "finish": 3367.2646484375
+        },
+        {
+          "cam": 4,
+          "t": 190.2,
+          "exposure": -0.11999999731779099,
+          "FOV": 45.97325897216797,
+          "sky": "0.384314, 0.45098, 0.560784",
+          "tint": "0.508662, 0.688659, 0.845207",
+          "space": true,
+          "clock": 8.738333702087402,
+          "start": 335.4886474609375,
+          "finish": 1500.9127197265625
+        }
+      ]
+    },
+    "v7BaselineSha256": "694349284e1ae6401e9881d0f2e3e0df328c4ebe0f72785b03707e379a1b7f14",
+    "v71ScriptChanges": [
+      "Flight16.client.luau",
+      "HudTheme.luau",
+      "Instruments.luau",
+      "Overlay.luau",
+      "Soundtrack.luau"
+    ]
+  },
+  "studio": {
+    "landing": {
+      "jets": 94,
+      "checks": 5253,
+      "peakAt": 219,
+      "issues": [],
+      "frames": 1260,
+      "verticalAtPeak": 0.968100905418396,
+      "sideBrake": 0.452728271484375,
+      "maxRate": 31.53790330381905,
+      "peak": 15.40008544921875
+    },
+    "weather": {
+      "clear": 4290,
+      "samples": 17,
+      "maskGradient": 0.5181344449520111,
+      "inside": 4,
+      "issues": [],
+      "ground": 11,
+      "masked": 2134
+    },
+    "propellant": {
+      "studios": 30,
+      "samples": 31442,
+      "reference": 25,
+      "viewport": "2069, 813"
+    },
+    "asset-swap": {
+      "removed": {
+        "pad": 0,
+        "apron": 0
+      },
+      "issues": [],
+      "cuts": [
+        {
+          "pad": 2,
+          "eye": "0, 3.2975001335144043, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 25,
+          "name": "initial",
+          "districts": 16,
+          "apron": 2
+        },
+        {
+          "pad": 2,
+          "eye": "0, 3.297499418258667, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 25,
+          "name": "return 1",
+          "districts": 16,
+          "apron": 2
+        },
+        {
+          "pad": 2,
+          "eye": "0, 3.297499656677246, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 25,
+          "name": "return 4",
+          "districts": 16,
+          "apron": 2
+        },
+        {
+          "pad": 2,
+          "eye": "0, 3.2974979877471924, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 25,
+          "name": "return 7",
+          "districts": 16,
+          "apron": 2
+        },
+        {
+          "pad": 2,
+          "eye": "0, 3.2975001335144043, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 22,
+          "name": "steady",
+          "districts": 16,
+          "apron": 2
+        }
+      ]
+    },
+    "asset-travel": {
+      "lots": 21,
+      "issues": [],
+      "active": 21,
+      "stops": 9
+    },
+    "asset-repair": {
+      "elapsed": 2.0777927999952226,
+      "issues": [],
+      "movement": 1.1323437690734863,
+      "observed": true
+    },
+    "reentry": {
+      "removals": 0,
+      "surfaces": 242,
+      "samples": 11,
+      "peak": 0.3799999952316284,
+      "issues": []
+    },
+    "descent": {
+      "haze": 0.3799999952316284,
+      "dropouts": 0,
+      "endTime": 233.00691715814173,
+      "missing": 0,
+      "burnFrames": 634,
+      "wrongScene": 0,
+      "frames": 1845,
+      "losses": 0
+    },
+    "orbit": {
+      "air": 9,
+      "bad": 0,
+      "space": 10,
+      "samples": [
+        {
+          "gain": 0.4691252261400223,
+          "cam": 4,
+          "characters": 11,
+          "t": 22,
+          "on": 3,
+          "meter": 0.3411819338798523,
+          "orbit": false,
+          "stream": 0.8700000047683716,
+          "engines": 4,
+          "all": 9,
+          "ship": 0.905950129032135,
+          "gated": 1
+        },
+        {
+          "gain": 0.6650819033384323,
+          "cam": 4,
+          "characters": 11,
+          "t": 43.3,
+          "on": 3,
+          "meter": 0.24843330681324005,
+          "orbit": false,
+          "stream": 0.8700000047683716,
+          "engines": 2,
+          "all": 9,
+          "ship": 0.8966469764709473,
+          "gated": 1
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 46.7,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 67.4,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0,
+          "cam": 3,
+          "characters": 12,
+          "t": 71,
+          "on": 0,
+          "meter": 0,
+          "orbit": false,
+          "stream": 0.7099999785423279,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 1
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 73.3,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 74,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0,
+          "cam": 6,
+          "characters": 12,
+          "t": 86.4,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 103,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0.044713255017995834,
+          "cam": 3,
+          "characters": 12,
+          "t": 103,
+          "on": 1,
+          "meter": 0,
+          "orbit": false,
+          "stream": 0.7099999785423279,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 1
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 130,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0.09642105549573898,
+          "cam": 0,
+          "characters": 12,
+          "t": 169,
+          "on": 1,
+          "meter": 0,
+          "orbit": false,
+          "stream": 0.7099999785423279,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 1
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 181.6,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 190.1,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 0.9504454433917999,
+          "cam": 4,
+          "characters": 12,
+          "t": 193,
+          "on": 3,
+          "meter": 0,
+          "orbit": false,
+          "stream": 0.7099999785423279,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 1
+        },
+        {
+          "gain": 0.9146681874990463,
+          "cam": 4,
+          "characters": 12,
+          "t": 215,
+          "on": 3,
+          "meter": 0.16101987659931183,
+          "orbit": false,
+          "stream": 0.7099999785423279,
+          "engines": 2,
+          "all": 9,
+          "ship": 0.47521865367889404,
+          "gated": 1
+        },
+        {
+          "gain": 0.4886673092842102,
+          "cam": 0,
+          "characters": 12,
+          "t": 225,
+          "on": 3,
+          "meter": 0.19033876061439514,
+          "orbit": false,
+          "stream": 0.7099999785423279,
+          "engines": 2,
+          "all": 9,
+          "ship": 0.44847333431243896,
+          "gated": 1
+        },
+        {
+          "gain": 0,
+          "cam": 4,
+          "characters": 12,
+          "t": 67.5,
+          "on": 0,
+          "meter": 0,
+          "orbit": true,
+          "stream": 0,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 12
+        },
+        {
+          "gain": 1.764127567410469,
+          "cam": 0,
+          "characters": 12,
+          "t": -6,
+          "on": 5,
+          "meter": 0,
+          "orbit": false,
+          "stream": 0.7099999785423279,
+          "engines": 0,
+          "all": 9,
+          "ship": 0,
+          "gated": 1
+        }
+      ],
+      "actual": 9
+    },
+    "ranges": {
+      "pad": [
+        {
+          "other": 4,
+          "power": 0,
+          "distance": 12,
+          "roar": 0,
+          "hiss": 0.3369252383708954,
+          "core": 0.7881227135658264,
+          "vent": 0.28827986121177673,
+          "time": -10,
+          "static": 0.2687379717826843,
+          "engineOn": false,
+          "measured": 50000,
+          "edge": 0.6155181527137756,
+          "rms": 0
+        },
+        {
+          "other": 4,
+          "power": 0,
+          "distance": 45,
+          "roar": 0,
+          "hiss": 0.3010198175907135,
+          "core": 0.7881227135658264,
+          "vent": 0.2692873477935791,
+          "time": -10,
+          "static": 0.24009914696216583,
+          "engineOn": false,
+          "measured": 50000,
+          "edge": 0.6155181527137756,
+          "rms": 0
+        },
+        {
+          "other": 4,
+          "power": 0,
+          "distance": 125,
+          "roar": 0,
+          "hiss": 0.17001600563526154,
+          "core": 0.7881227135658264,
+          "vent": 0.18239867687225342,
+          "time": -10,
+          "static": 0.1356080025434494,
+          "engineOn": false,
+          "measured": 50000,
+          "edge": 0.6155181527137756,
+          "rms": 0
+        },
+        {
+          "other": 4,
+          "power": 0,
+          "distance": 350,
+          "roar": 0,
+          "hiss": 0.03846515715122223,
+          "core": 0.7881227135658264,
+          "vent": 0.05158885568380356,
+          "time": -10,
+          "static": 0.030680542811751366,
+          "engineOn": false,
+          "measured": 50000,
+          "edge": 0.6155181527137756,
+          "rms": 0
+        },
+        {
+          "other": 0,
+          "power": 0,
+          "distance": 780,
+          "roar": 0,
+          "hiss": 0,
+          "core": 0.7881227135658264,
+          "vent": 0,
+          "time": -10,
+          "static": 0,
+          "engineOn": false,
+          "measured": 50000,
+          "edge": 0.6155181527137756,
+          "rms": 0
+        },
+        {
+          "other": 0,
+          "power": 0,
+          "distance": 1200,
+          "roar": 0,
+          "hiss": 0,
+          "core": 0.7881227135658264,
+          "vent": 0,
+          "time": -10,
+          "static": 0,
+          "engineOn": false,
+          "measured": 50000,
+          "edge": 0.6155181527137756,
+          "rms": 0
+        },
+        {
+          "other": 0,
+          "power": 0,
+          "distance": 2200,
+          "roar": 0,
+          "hiss": 0,
+          "core": 0.7881227135658264,
+          "vent": 0,
+          "time": -10,
+          "static": 0,
+          "engineOn": false,
+          "measured": 50000,
+          "edge": 0.6155181527137756,
+          "rms": 0
+        }
+      ],
+      "gigabay": {
+        "other": 0,
+        "power": 0,
+        "distance": 0,
+        "roar": 0,
+        "hiss": 0,
+        "core": 0.7881227135658264,
+        "vent": 0,
+        "time": -10,
+        "static": 0,
+        "engineOn": false,
+        "measured": 50000,
+        "edge": 0.6155181527137756,
+        "rms": 0
+      },
+      "explore": "Walk",
+      "launch": [
+        {
+          "other": 5,
+          "power": 33,
+          "distance": 12,
+          "roar": 1.3776357173919678,
+          "hiss": 0.2803315818309784,
+          "core": 0.7279772162437439,
+          "vent": 0.09544247388839722,
+          "time": 1.2682334245182574,
+          "static": 0.22359780967235565,
+          "engineOn": true,
+          "measured": 12,
+          "edge": 0.6856012940406799,
+          "rms": 0.11024563759565353
+        },
+        {
+          "other": 5,
+          "power": 33,
+          "distance": 45,
+          "roar": 1.3512271642684937,
+          "hiss": 0.2524949610233307,
+          "core": 0.7289512157440186,
+          "vent": 0.08925490826368332,
+          "time": 1.3743494995869696,
+          "static": 0.20139479637145996,
+          "engineOn": true,
+          "measured": 45.000008719308035,
+          "edge": 0.6845656037330627,
+          "rms": 0.07701102644205093
+        },
+        {
+          "other": 5,
+          "power": 33,
+          "distance": 125,
+          "roar": 1.1867457628250122,
+          "hiss": 0.16282980144023895,
+          "core": 0.7222169041633606,
+          "vent": 0.06696540117263794,
+          "time": 1.4834652487188578,
+          "static": 0.12987615168094635,
+          "engineOn": true,
+          "measured": 125.00000871930804,
+          "edge": 0.6916666030883789,
+          "rms": 0.10229960083961487
+        },
+        {
+          "other": 5,
+          "power": 33,
+          "distance": 310,
+          "roar": 0.6898499727249146,
+          "hiss": 0.06264404952526093,
+          "core": 0.5208829045295715,
+          "vent": 0.03041824698448181,
+          "time": 1.5935639240778983,
+          "static": 0.04996608570218086,
+          "engineOn": true,
+          "measured": 310,
+          "edge": 0.8536280989646912,
+          "rms": 0.05218157544732094
+        },
+        {
+          "other": 5,
+          "power": 33,
+          "distance": 350,
+          "roar": 0.6065378189086914,
+          "hiss": 0.053020279854536057,
+          "core": 0.45594534277915955,
+          "vent": 0.026074882596731186,
+          "time": 1.7011604495346546,
+          "static": 0.042289987206459045,
+          "engineOn": true,
+          "measured": 350,
+          "edge": 0.8900077939033508,
+          "rms": 0.03737148642539978
+        },
+        {
+          "other": 0,
+          "power": 33,
+          "distance": 780,
+          "roar": 0.18820321559906006,
+          "hiss": 0,
+          "core": 0.2969026267528534,
+          "vent": 0,
+          "time": 1.8079293235205114,
+          "static": 0,
+          "engineOn": true,
+          "measured": 780,
+          "edge": 0.9549077749252319,
+          "rms": 0.013912597671151161
+        },
+        {
+          "other": 0,
+          "power": 33,
+          "distance": 1000,
+          "roar": 0.12096448242664337,
+          "hiss": 0,
+          "core": 0.2940915822982788,
+          "vent": 0,
+          "time": 1.9135257485322654,
+          "static": 0,
+          "engineOn": true,
+          "measured": 1000,
+          "edge": 0.9557772278785706,
+          "rms": 0.011680948548018932
+        },
+        {
+          "other": 0,
+          "power": 33,
+          "distance": 1200,
+          "roar": 0.08631545305252075,
+          "hiss": 0,
+          "core": 0.29404115676879883,
+          "vent": 0,
+          "time": 2.0217806487344205,
+          "static": 0,
+          "engineOn": true,
+          "measured": 1200,
+          "edge": 0.9557927846908569,
+          "rms": 0.005446193739771843
+        },
+        {
+          "other": 0,
+          "power": 33,
+          "distance": 2100,
+          "roar": 0,
+          "hiss": 0,
+          "core": 0.29404115676879883,
+          "vent": 0,
+          "time": 2.1328557496890426,
+          "static": 0,
+          "engineOn": false,
+          "measured": 2100,
+          "edge": 0.9557927846908569,
+          "rms": 0
+        },
+        {
+          "other": 0,
+          "power": 33,
+          "distance": 2200,
+          "roar": 0,
+          "hiss": 0,
+          "core": 0.29404115676879883,
+          "vent": 0,
+          "time": 2.240063298959285,
+          "static": 0,
+          "engineOn": false,
+          "measured": 2200,
+          "edge": 0.9557927846908569,
+          "rms": 0
+        },
+        {
+          "other": 5,
+          "power": 33,
+          "distance": 40,
+          "roar": 1.3565771579742432,
+          "hiss": 0.25672292709350586,
+          "core": 0.728968620300293,
+          "vent": 0.08057498186826706,
+          "time": 2.34802604932338,
+          "static": 0.20476709306240082,
+          "engineOn": true,
+          "measured": 40.000008719308035,
+          "edge": 0.6845471262931824,
+          "rms": 0.10395505279302597
+        }
+      ]
+    },
+    "sound": {
+      "clips": {
+        "07-Thirty-Three": {
+          "asset": "rbxassetid://108580723713846",
+          "length": 12,
+          "stage": "B23",
+          "ready": true
+        },
+        "03-Shock-Front": {
+          "asset": "rbxassetid://103861319953953",
+          "length": 12,
+          "stage": "S43",
+          "ready": true
+        },
+        "01-Flame-Trench": {
+          "asset": "rbxassetid://113638858431950",
+          "length": 12,
+          "stage": "S43",
+          "ready": true
+        },
+        "10-Ground-Shaker": {
+          "asset": "rbxassetid://82309075687597",
+          "length": 12,
+          "stage": "B23",
+          "ready": true
+        }
+      },
+      "samples": {
+        "liftoff": {
+          "pitch": 0.9992931407690939,
+          "power": 1.085882544517517,
+          "peak": 0.8128305077552795,
+          "core": 0.7224467396736145,
+          "both": true,
+          "frames": 446,
+          "low": 0.040491197258234024,
+          "edge": 0.6914265751838684,
+          "rms": 0.07871588946344785
+        },
+        "boosterCatch": {
+          "pitch": 0.9642927212475672,
+          "power": 0.3620862662792206,
+          "peak": 0.22606156766414642,
+          "core": 0.7881227135658264,
+          "both": true,
+          "frames": 26,
+          "low": 0.019193628802895546,
+          "edge": 0.6155181527137756,
+          "rms": 0.025725119003888713
+        },
+        "shipCatch": {
+          "pitch": 0.9969005271855698,
+          "power": 0.6523881554603577,
+          "peak": 0.33770111203193665,
+          "core": 0.8483746647834778,
+          "both": true,
+          "frames": 26,
+          "low": 0.027745453640818596,
+          "edge": 0.5293962955474854,
+          "rms": 0.03985033659027942
+        },
+        "ascent": {
+          "pitch": 1,
+          "power": 0.8938349485397339,
+          "peak": 0.4688739478588104,
+          "core": 0.8428205251693726,
+          "both": true,
+          "frames": 41,
+          "low": 0.042473066598176956,
+          "edge": 0.5381947159767151,
+          "rms": 0.05439149027786036
+        }
+      },
+      "issues": []
+    },
+    "mission": {
+      "readings": [
+        {
+          "t": -6.974034801125526,
+          "S": "100%",
+          "B": "100%"
+        },
+        {
+          "t": 10.012066485360265,
+          "S": "100%",
+          "B": "47%"
+        },
+        {
+          "t": 21.012265978381038,
+          "S": "94%",
+          "B": "9%"
+        },
+        {
+          "t": 28.511694679036736,
+          "S": "79%",
+          "B": "<1%"
+        },
+        {
+          "t": 51.00888096168637,
+          "S": "34%",
+          "B": "<1%"
+        },
+        {
+          "t": 64.50405088253319,
+          "S": "8%",
+          "B": "<1%"
+        },
+        {
+          "t": 70.02041807956994,
+          "S": "1%",
+          "B": "<1%"
+        },
+        {
+          "t": 93.00746409408748,
+          "S": "1%",
+          "B": "<1%"
+        },
+        {
+          "t": 116.01324670426547,
+          "S": "1%",
+          "B": "0%"
+        },
+        {
+          "t": 167.01450379043817,
+          "S": "1%",
+          "B": "0%"
+        },
+        {
+          "t": 193.00154569409787,
+          "S": "1%",
+          "B": "0%"
+        },
+        {
+          "t": 215.00928698517382,
+          "S": "1%",
+          "B": "0%"
+        },
+        {
+          "t": 224.0190643876791,
+          "S": "1%",
+          "B": "0%"
+        },
+        {
+          "t": 232.50761509537696,
+          "S": "1%",
+          "B": "0%"
+        },
+        {
+          "t": 251.00618950128555,
+          "S": "1%",
+          "B": "0%"
+        }
+      ],
+      "seconds": 262.0592211999974,
+      "inspections": 1049,
+      "issues": [],
+      "frames": 9981,
+      "returnState": "Walk",
+      "orbit": 227,
+      "quietFrames": {
+        "S": 810,
+        "B": 4750
+      },
+      "released": 24,
+      "firingChecks": {
+        "S": 1398,
+        "B": 3402
+      },
+      "spaceFog": 227,
+      "passages": 3,
+      "surfaceFog": 539,
+      "finish": 252
+    },
+    "switches": {
+      "poses": 288,
+      "maxError": 0.0002725616504903883,
+      "issues": [],
+      "axes": 16,
+      "studies": 5
+    },
+    "after-orbit": {
+      "removed": {
+        "pad": 0,
+        "apron": 0
+      },
+      "issues": [],
+      "cuts": [
+        {
+          "pad": 2,
+          "eye": "0, 3.2975003719329834, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 21,
+          "name": "initial",
+          "districts": 16,
+          "apron": 2
+        },
+        {
+          "pad": 2,
+          "eye": "0, 3.297498941421509, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 21,
+          "name": "return 1",
+          "districts": 16,
+          "apron": 2
+        },
+        {
+          "pad": 2,
+          "eye": "0, 3.297499418258667, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 21,
+          "name": "return 4",
+          "districts": 16,
+          "apron": 2
+        },
+        {
+          "pad": 2,
+          "eye": "0, 3.297499895095825, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 21,
+          "name": "return 7",
+          "districts": 16,
+          "apron": 2
+        },
+        {
+          "pad": 2,
+          "eye": "0, 3.2975003719329834, 211.38214111328125",
+          "city": "Ready",
+          "active": 21,
+          "lots": 21,
+          "name": "steady",
+          "districts": 16,
+          "apron": 2
+        }
+      ],
+      "hold": {
+        "samples": 163,
+        "seconds": 26,
+        "returned": true
+      }
+    },
+    "haze": {
+      "air": 4,
+      "surface": 13,
+      "issues": [],
+      "peakPan": 21200,
+      "orbit": 7,
+      "highPan": 19261.4140625,
+      "farMetres": 2400,
+      "lowPan": 9496.8759765625,
+      "nearMetres": 300
+    },
+    "indicators": {
+      "readings": {
+        "rewind": {
+          "Airband": 0.163956880569458,
+          "Radio": 0.36628663539886475,
+          "time": 62,
+          "B": 2,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0.29215720295906067,
+          "S": 6
+        },
+        "mount": {
+          "Airband": 0,
+          "time": 83,
+          "B": 0,
+          "Static": 0,
+          "Radio": 0,
+          "S": 0
+        },
+        "service": {
+          "Airband": 0,
+          "time": 249,
+          "B": 0,
+          "Static": 0,
+          "Radio": 0,
+          "S": 0
+        },
+        "groundCamera": {
+          "Airband": 0.028924649581313133,
+          "Radio": 0.06461889296770096,
+          "time": 52.802,
+          "B": 5,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0.05154126137495041,
+          "S": 6
+        },
+        "pad": {
+          "Airband": 0.08972763270139694,
+          "time": -5,
+          "B": 0,
+          "Static": 0.15988701581954956,
+          "Radio": 0.20045535266399384,
+          "S": 0
+        },
+        "both": {
+          "Airband": 0.175818532705307,
+          "Radio": 0.39278608560562134,
+          "time": 21,
+          "B": 33,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0.3132936656475067,
+          "S": 6
+        },
+        "shipCamera": {
+          "Airband": 0,
+          "Radio": 0,
+          "time": 52.802,
+          "B": 5,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0,
+          "S": 6
+        },
+        "boosterFade": {
+          "Airband": 0.08302988111972809,
+          "Radio": 0.18549229204654694,
+          "time": 63.94,
+          "B": 2,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0.14795218408107758,
+          "S": 6
+        },
+        "shipFade": {
+          "Airband": 0.09625499695539474,
+          "time": 231.94,
+          "B": 0,
+          "SColor": "86dfec",
+          "Static": 0.1715182065963745,
+          "Radio": 0.2150377482175827,
+          "S": 1
+        },
+        "onboardCamera": {
+          "Airband": 0,
+          "Radio": 0,
+          "time": 52.802,
+          "B": 5,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0,
+          "S": 6
+        },
+        "restart": {
+          "Airband": 0.10013975203037262,
+          "time": -5,
+          "B": 0,
+          "Static": 0.17844051122665405,
+          "Radio": 0.22371646761894226,
+          "S": 0
+        },
+        "boosterCaught": {
+          "Airband": 0,
+          "Radio": 0,
+          "time": 64,
+          "B": 2,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0,
+          "S": 6
+        },
+        "shipCaught": {
+          "Airband": 0,
+          "time": 232,
+          "B": 0,
+          "SColor": "86dfec",
+          "Static": 0,
+          "Radio": 0,
+          "S": 1
+        },
+        "orbit": {
+          "Airband": 0,
+          "time": 151,
+          "B": 0,
+          "Static": 0,
+          "Radio": 0,
+          "S": 0
+        },
+        "boosterCamera": {
+          "Airband": 0.1643805056810379,
+          "Radio": 0.3672330379486084,
+          "time": 52.802,
+          "B": 5,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0.2929120659828186,
+          "S": 6
+        },
+        "boosterBurn": {
+          "Airband": 0.162776380777359,
+          "Radio": 0.3636493682861328,
+          "time": 63.5,
+          "B": 2,
+          "SColor": "86dfec",
+          "BColor": "ffc26f",
+          "Static": 0.29005366563796997,
+          "S": 6
+        },
+        "shipAscent": {
+          "Airband": 0.22155910730361938,
+          "time": 33,
+          "B": 0,
+          "SColor": "86dfec",
+          "Static": 0.39479947090148926,
+          "Radio": 0.49497246742248535,
+          "S": 6
+        },
+        "convoy": {
+          "Airband": 0,
+          "time": 139,
+          "B": 0,
+          "Static": 0,
+          "Radio": 0,
+          "S": 0
+        },
+        "shipFinal": {
+          "Airband": 0.19243758916854858,
+          "time": 231.5,
+          "B": 0,
+          "SColor": "86dfec",
+          "Static": 0.3429073989391327,
+          "Radio": 0.4299137592315674,
+          "S": 1
+        },
+        "shipBurn": {
+          "Airband": 0.2022845298051834,
+          "time": 218,
+          "B": 0,
+          "SColor": "86dfec",
+          "Static": 0.3604538142681122,
+          "Radio": 0.4519122540950775,
+          "S": 3
+        },
+        "launch": {
+          "Airband": 0.1646956354379654,
+          "time": 3,
+          "B": 33,
+          "Radio": 0.3679370582103729,
+          "BColor": "ffc26f",
+          "Static": 0.29347360134124756,
+          "S": 0
+        }
+      },
+      "colors": {
+        "S": "86dfec",
+        "B": "ffc26f"
+      },
+      "idle": 659,
+      "active": 160,
+      "buttons": {
+        "return": "ffc26f",
+        "launch": "86dfec",
+        "exploreIdle": "f6f9fb",
+        "explore": "ffc26f",
+        "launchIdle": "f6f9fb"
+      },
+      "issues": [],
+      "panels": {
+        "launch": {
+          "menu": "86dfec",
+          "button": "20313e",
+          "choices": 1,
+          "chart": "050d15",
+          "sensors": "f4f8fc",
+          "reset": "f4f8fc"
+        },
+        "explore": {
+          "menu": "ffc26f",
+          "button": "412c1c",
+          "choices": 1,
+          "chart": "100d0b",
+          "sensors": "ffc26f",
+          "reset": "ffc26f"
+        },
+        "return": {
+          "menu": "ffc26f",
+          "button": "412c1c",
+          "choices": 1,
+          "chart": "100d0b",
+          "sensors": "ffc26f",
+          "reset": "ffc26f"
+        }
+      },
+      "checks": 57
+    },
+    "night": {
+      "state": "Walk",
+      "grid": 16,
+      "location": "Mega Bays",
+      "selected": "ffc26f",
+      "axis": 3,
+      "light": "Night"
+    }
+  }
+}

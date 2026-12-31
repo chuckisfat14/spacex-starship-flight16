@@ -2,7 +2,9 @@
 
 A Roblox recreation of Ship 43, Booster 23 and the second launch tower at Starbase. The default 4 minute 22 second simulation follows liftoff, separation, the booster catch and convoy, a compressed lap with 24 Starlink V3 deployments, then Ship’s return and catch. Separate scenarios cover engine-out crashes, local tower damage and full collapse.
 
-**Current Roblox release · HD v6** · [Flight16_Publish_v6.rbxlx](Build/Flight16_Publish_v6.rbxlx) · [Stage audio and re-entry checks](Build/PlayerUpdate6/README.md) · [v6 source](Build/PlayerUpdate6/Source/) · [Earlier builds](Build/Publish.md)
+**Current Roblox release · HD v7.1** · [Flight16_Publish_v7_1.rbxlx](Build/Flight16_Publish_v7_1.rbxlx) · [Flight controls](Build/PlayerUpdate7/Previews/Launch-controls.jpg) · [Changes and previews](Build/PlayerUpdate7/README.md) · [v7.1 source](Build/PlayerUpdate7/Source/) · [Earlier builds](Build/Publish.md)
+
+**Previous Roblox release · HD v6** · [Flight16_Publish_v6.rbxlx](Build/Flight16_Publish_v6.rbxlx) · [Stage audio and re-entry checks](Build/PlayerUpdate6/README.md) · [v6 source](Build/PlayerUpdate6/Source/)
 
 **Studio build v5** · [Flight16_Publish_v5.rbxlx](Build/Flight16_Publish_v5.rbxlx) · [Controls and previews](Build/PlayerUpdate5/README.md) · [v5 source](Build/PlayerUpdate5/Source/) · [Engine audio](Build/PlayerUpdate5/Previews/Flight16_Engines_v5.wav)
 
@@ -21,11 +23,11 @@ cd spacex-starship-flight16
 git lfs pull
 ```
 
-To get just the current HD place and the regular Git files, clone with `GIT_LFS_SKIP_SMUDGE=1` set in your shell and run `git lfs pull --include="Build/Flight16_Publish_v6.rbxlx"`. Full package verification requires all LFS files.
+To get just the current HD place and the regular Git files, clone with `GIT_LFS_SKIP_SMUDGE=1` set in your shell and run `git lfs pull --include="Build/Flight16_Publish_v7_1.rbxlx"`. To rebuild v7.1, also fetch the v6 base with `git lfs pull --include="Build/Flight16_Publish_v6.rbxlx"`. Full package verification requires all LFS files.
 
 ## Play in Studio
 
-1. **HD v6** is the version published to Roblox. Open [Flight16_Publish_v6.rbxlx](Build/Flight16_Publish_v6.rbxlx), select **Play** and wait for `F16 READY PublishHD-6`. Models load during play. Each stage has its own engine recordings, and Ship keeps the same hull and materials through re-entry. See the [audio permissions and playback notes](Build/PlayerUpdate6/README.md#engine-audio) if you use a different Roblox account.
+1. **HD v7.1** is the version published to Roblox. Open [Flight16_Publish_v7_1.rbxlx](Build/Flight16_Publish_v7_1.rbxlx), select **Play** and wait for `F16 READY PublishHD-7.1`. Models load during play. See the [audio permissions and playback notes](Build/PlayerUpdate6/README.md#engine-audio) if you use a different Roblox account.
 2. **Portable** uses lighter meshes and built-in sounds. Open [Flight16_Portable.rbxlx](outputs/Roblox/Flight16_Portable.rbxlx) in Roblox Studio and select **Play**.
 3. **Original editing edition** includes Edit-mode models and the original sound effects. Follow the [local content instructions](outputs/Roblox/Guide.md#if-a-studio-update-changes-the-content-directory) for [Flight16_Stack.zip](outputs/Roblox/Flight16_Stack.zip) before opening [Flight16.rbxlx](outputs/Roblox/Flight16.rbxlx). The content folder belongs beside Studio's installed assets and can need restoring after an update.
 
@@ -33,6 +35,8 @@ Open [Start.html](outputs/Start.html) locally after a full checkout for the five
 
 | Try this | Where to find it |
 | --- | --- |
+| Inspect v7.1 | **Camera → Ground** follows the rocket up to the clouds. **Scenes → Ship catch** shows the revised final burn. Each stage’s static stops at its own catch. [View the test results and previews](Build/PlayerUpdate7/README.md). |
+| Read the colors | Explore panels use orange and Launch panels use blue. Firing engines and propellant bars always use orange for Super Heavy and blue for Starship. |
 | Pause and inspect Ship | **Space** toggles playback. **Free cam** lets you drag around either vehicle, pan with the middle mouse button and zoom by scrolling or pinching. Click **S43 ⇄** or **B23 ⇄** to follow the other stage. |
 | Follow the payload | **Scenes → Starlink deploy** shows the retracting bay door, feed mechanism and unfolding arrays. |
 | Board the stack | **Scenes → Walk up and ride**. Hold **E** at the hull to attach or detach. Select **Launch**. The upper deck is accessible by stairs or lift. |
@@ -41,6 +45,10 @@ Open [Start.html](outputs/Start.html) locally after a full checkout for the five
 | Explore and damage the pad | **Explore → Places** opens the city. **Scenes** also contains the individual scrapes, strikes and ground impacts, plus speed and debris settings. |
 
 ## Make changes
+
+### Published HD v7.1
+
+Edit the [v7.1 scripts](Build/PlayerUpdate7/Source/). [HudTheme](Build/PlayerUpdate7/Source/HudTheme.luau) defines the mode palettes and vehicle colors. Keep the original v6 place as the build input. Run `python Build/PlayerUpdate7/build_update.py` to create the place and `python Build/PlayerUpdate7/verify_release.py` to compare it with the recorded Studio build. [Build and verification notes](Build/PlayerUpdate7/README.md#build-and-verify) cover the reference samples, camera changes and terrain load tests.
 
 ### Published HD v6
 

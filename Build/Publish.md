@@ -1,5 +1,13 @@
 # Flight 16 in Roblox Player
 
+## Published HD v7.1
+
+Open [Flight16_Publish_v7_1.rbxlx](Flight16_Publish_v7_1.rbxlx) and press **Play**. The client reports `F16 READY PublishHD-7.1`. The controls and panels use orange in Explore and blue in Launch. Firing engines always light up orange for Super Heavy and blue for Starship. Each vehicle’s static fades out at its own catch. This release uses the same audio assets as v7. [See the HUD previews](PlayerUpdate7/README.md).
+
+## HD v7 Studio build
+
+Open [Flight16_Publish_v7.rbxlx](Flight16_Publish_v7.rbxlx) and press **Play**. The client reports `F16 READY PublishHD-7`. This version adds a marine cloud layer, light distance fog near the ground and propellant gauges. It revises steering and the landing burn, restores missing scenery when switching back to Explore and reuses the same four engine audio IDs as v6. See the [Studio previews and checks](PlayerUpdate7/README.md).
+
 ## Published HD v6
 
 Open [Flight16_Publish_v6.rbxlx](Flight16_Publish_v6.rbxlx) and press **Play**. Look for `F16 READY PublishHD-6` in the client console. The four approved engine sounds are already linked to the original Flight 16 experience. See [audio assignments, re-entry previews and tests](PlayerUpdate6/README.md).

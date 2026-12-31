@@ -1,0 +1,102 @@
+local P=require("../../Source/Propellant")
+local function noop() end
+local function value(x,y)return {X=x,Y=y} end
+local function udim(s,d)return {Scale=s,Offset=d}end
+local function pair(a,b,c,d)return {X=udim(a,b),Y=udim(c,d)}end
+local UDim2={new=pair,fromOffset=function(x,y)return pair(0,x,0,y) end,fromScale=function(x,y)return pair(x,0,y,0) end}
+local UDim={new=udim}
+local Color3={fromRGB=function(r,g,b) return {R=r,G=g,B=b} end}
+local function theme()
+-- CURRENT THEME
+end
+local NumberSequence,NumberSequenceKeypoint,Vector2={new=value},{new=value},{new=value}
+local Enum=setmetatable({},{__index=function()return {} end})
+local inst={}
+local sign={Connect=noop}
+local methods={GetPropertyChangedSignal=function()return sign end,Clone=function(self)return table.clone(self)end,Destroy=noop,SetAttribute=function(self,k,v)self[k]=v end}
+function inst.new(t)
+ return setmetatable({ClassName=t,Activated=sign},{__index=methods,__newindex=function(o,k,v)
+  rawset(o,k,v)
+  if k=="Parent" then v[o.Name or o.ClassName]=o end
+ end})
+end
+local Instance=inst
+local services={Players={LocalPlayer={WaitForChild=function()return inst.new('ui')end}},UserInputService={KeyboardEnabled=true}}
+local game={GetService=function(_,n)return services[n] end}
+local workspace={CurrentCamera=inst.new("Camera")}
+workspace.CurrentCamera.ViewportSize=value(800,600)
+local F={mode=8,modes={[8]="Double catch"},recovery=true,graze=false,hit={B=312,S=312},boosterOff=19,shipOff=22,start=-10,finish=252,meco=16.6,sep=18,events={},visible=function()return true end,thrust=function()return 0 end,phase=function()return "Ascending" end}
+local script={Parent={
+ Flight=F,Sensors={altitudeSpeed=function()return 275000,7764 end}, Propellant=P,HudTheme=theme(),
+ Recovery={shipPhase=function()return "Starship landing" end},
+ Nozzles={B={{vector.zero}},S={{vector.zero}}}, Places={points={{"Pad 2"},{"Mega Bays"}}}
+}}
+local function require(module) return module end
+local function load()
+-- CURRENT OVERLAY
+
+end
+local V=load()
+local v=V.new()
+v:ready(noop)
+local state={map=true,walk=false,cam=5,audio={},speed=1,lighting=0,focus="S"}
+local function size(w,h,check)
+ workspace.CurrentCamera.ViewportSize=value(w,h)
+ v.resize()
+ v:draw(22.76,state)
+ assert(v.panels.B.amount.Text=="6%" and v.panels.S.amount.Text=="90%")
+ local l,r=v.bottom.Clock,v.rhs
+ local lx,rx=l.UIScale.Scale,r.UIScale.Scale
+ local left=l.Position.X.Offset+398*lx
+ local right=w+r.Position.X.Offset-r.Size.X.Offset*rx
+ local row=l.Position.Y.Offset+95*lx
+ local top=r.Position.Y.Offset
+ local baseline=top+99*rx
+ local padding=math.max(right-left,top-row)
+ local controls=v.wrap.Controls
+ local head=controls.Position.Y.Offset+controls.Size.Y.Offset*controls.UIScale.Scale+10
+ local instrumentRoom=h-head-v.bottom.ReadoutHeight
+ if check then
+  print(w,h,"left",math.round(lx*100),"right",math.round(rx*100),"gap",math.round(padding),"metric",math.round(v.panels.S.caption.TextSize*rx),"available instrument height",math.round(instrumentRoom))
+ end
+ assert(baseline<=-30,"touches timeline")
+ return padding,instrumentRoom
+end
+for _,size0 in {{320,480},{360,800},{390,844},{412,915},{480,480},{480,640},{540,540},{640,360},{766,376},{800,360},{860,390},{960,540},{1024,768},{1366,768},{1920,1080},{2560,1380}} do size(size0[1],size0[2],true)end
+local minGap,minInst,frames=1e3,1e3,0
+for w=320,1200,8 do
+ for h=320,1000,20 do
+  if w/h>.28 and w/h<2.6 and (w>=560 or h>=480) then
+   local gap,room=size(w,h,false)
+   minGap=math.min(minGap,gap)
+   minInst=math.min(minInst,room)
+   frames+=1
+  end
+ end
+end
+print("min gap",minGap,"min available instrument height",minInst,"layouts",frames)
+
+assert(minGap>=8 and minInst>=100 and frames==3453)
+
+-- An engine's color must survive a mode change, even with both panels active.
+local colors=script.Parent.HudTheme
+local function matches(c,r,g,b) return c.R==r and c.G==g and c.B==b end
+assert(matches(colors.stage.B,255,194,111) and matches(colors.stage.S,134,223,236))
+state.menu,state.sensors,state.cam=true,true,0
+state.place="Mega Bays"
+state.physics={mode="Live"}
+F.thrust=function() return 1 end
+for _,walk in {false,true,false,true,false} do
+ state.walk=walk
+ v:draw(22.76,state)
+ local theme=if walk then colors.explore else colors.launch
+ local mark=if walk then colors.stage.B else colors.stage.S
+ assert(v.menu.BackgroundColor3==theme.menu and v.headline.TextColor3==mark)
+ for _,control in {"scenes","sensors","map"} do assert(v.buttons[control].TextColor3==mark) end
+ local row=v.options[if walk then 2 else 8]
+ assert(row[1].BackgroundColor3==theme.choice and row[2].TextColor3==mark)
+ for k,p in v.panels do
+  assert(p.dots[1].BackgroundColor3==colors.stage[k] and p.fill.BackgroundColor3==colors.stage[k])
+ end
+end
+print("Mode palettes and independent stage colors passed")

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Flight 16 · Visibility comparison</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090f15;color:#eff8fb;font:15px/1.5 system-ui,sans-serif}
+main{width:min(94%,166vh,1700px);margin:clamp(18px,4vh,55px) auto}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:.5em}
+header,footer{justify-content:space-between;gap:12px}
+header{margin-bottom:16px}
+small{font-weight:700;color:#7ddcec;letter-spacing:.11em}
+h1{margin:0;font-size:clamp(20px,3.1vw,32px);letter-spacing:-.03em;font-weight:550}
+button{background:#14232e;color:#dae6eb;border:1px solid transparent;border-radius:7px;
+       padding:.7em 1.05em;cursor:pointer;font:inherit;font-size:14px}
+button:hover{background:#213744}
+button[aria-pressed=true]{color:#89e8f4;border-color:#346271;background:#13313e}
+button:focus-visible,figure:focus-within{outline:2px solid #8ee9f5;outline-offset:4px}
+figure{--x:48%;position:relative;isolation:isolate;overflow:hidden;margin:0;background:#101a24;
+       aspect-ratio:1920/903;border-radius:9px}
+img,input{position:absolute;inset:0;width:100%;height:100%;display:block;margin:0}
+#before{clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+strong{position:absolute;bottom:12px;left:12px;font:600 12px/1.4 system-ui;letter-spacing:.04em;
+       color:#edf7fa;background:#071017dd;padding:6px 12px;border-radius:5px}
+strong+strong{left:auto;right:12px;color:#88ebf1}
+i{position:absolute;top:0;bottom:0;left:var(--x);width:2px;background:white;
+  transform:translateX(-1px);box-shadow:0 0 5px #0a121f65}
+i:after{content:'‹   ›';white-space:pre;position:absolute;top:55%;left:50%;transform:translate(-50%,-50%);
+        width:38px;height:38px;text-align:center;border-radius:50%;background:#0e1c25e6;
+        border:2px solid white;color:white;font:600 20px/36px system-ui}
+input{cursor:ew-resize;opacity:0;touch-action:pan-y}
+footer{margin-top:13px;color:#9bafbd;font-size:14px}
+#caption{color:#d6e4ea}
+@media(max-width:650px){button{font-size:13px;padding:.6em .75em}
+strong{bottom:6px;left:6px;font-size:10px;padding:4px 8px}strong+strong{right:6px}
+i:after{width:29px;height:29px;font:600 15px/27px system-ui}}
+</style>
+<main>
+  <header>
+    <div><small>FLIGHT 16 &nbsp; / &nbsp; STUDIO V7</small><h1>Visibility comparison</h1></div>
+    <nav aria-label="View">
+      <button data-scene="Pad-haze" aria-pressed="true">Pad 2</button>
+      <button data-scene="Coast-haze" aria-pressed="false">Coast</button>
+      <button data-scene="City-night-haze" aria-pressed="false">Night</button>
+      <button data-scene="Orbit-view" aria-pressed="false">Orbit</button>
+    </nav>
+  </header>
+  <figure>
+    <img id="after" src="Pad-haze.jpg" alt="Updated Studio view">
+    <img id="before" src="Pad-haze-before.jpg" alt="Original Studio view">
+    <strong>Before</strong><strong>After</strong>
+    <i aria-hidden="true"></i>
+    <input aria-label="Amount of the original view visible" type="range" min="0" max="100" value="48" step=".1">
+  </figure>
+  <footer><span id="caption" aria-live="polite">The tower stays sharp as the distant highway fades.</span>
+    <span>Drag across the image to compare.</span></footer>
+</main>
+<script>
+const notes = {
+  'Pad-haze':'The tower stays sharp as the distant highway fades.',
+  'Coast-haze':'The new haze starts at 300 m and reaches full strength at 2.4 km.',
+  'City-night-haze':'The horizon darkens at night while nearby street lights remain visible.',
+  'Orbit-view':'Orbital ascent at T+01:07.6. Both captures use the same orbital lighting.'
+};
+const slider = document.querySelector('input');
+const update = () => {
+  slider.parentElement.style.setProperty('--x',slider.value+'%');
+  slider.setAttribute('aria-valuetext',Math.round(slider.value)+'% before');
+};
+slider.addEventListener('input',update);
+update();
+const buttons = document.querySelectorAll('button');
+const caption=document.querySelector('#caption');
+let latest;
+for (const button of buttons) {
+  const key=button.dataset.scene;
+  const frames=['-before',''].map(suffix=>{
+    const image=new Image();
+    image.src=key+suffix+'.jpg';
+    return image;
+  });
+  button.onclick=async () => {
+    latest=key;
+    try {
+      await Promise.all(frames.map(image=>image.decode()));
+    } catch {
+      if (latest===key) caption.textContent='Keep this page with its JPG files in the Previews folder.';
+      return;
+    }
+    if (latest!==key) return;
+    for (const item of buttons) item.setAttribute('aria-pressed',String(item===button));
+    document.querySelector('#before').src=frames[0].src;
+    document.querySelector('#after').src=frames[1].src;
+    caption.textContent=notes[key];
+  };
+}
+</script>
+</html>
